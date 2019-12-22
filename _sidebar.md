@@ -1,11 +1,5 @@
 # Wiki pages
 
-<!-- <style>
- p{ display: inline}
- .sum{
-     margin-left: 40px;
- }
-</style> -->
 
 <details>🏡 [**Home / General**](Home)<div class="sum">
 
