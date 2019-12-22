@@ -14,8 +14,8 @@ I'll try updating and improving the uiZ and uiZ designer assets. Weather it is b
 I'm also not a professional website designer so this manual is made in basic html.<br>
 </p>
 <p>
-Manual version: 2.0<br>
-Made for uiZ version: 2.0<br>
+Manual version: 3.0<br>
+Made for uiZ version: 3.0<br>
 Made for uiZ Designer version: 1.1<br>
 </p>
 <p><b>Not (yet) included in the manual:
