@@ -1,0 +1,119 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<meta name="keywords" content="online documentation, web online help, web help, chm2web" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<meta name="generator" content="chm2web Pro 2.85 (unicode)" />
+<meta name="GENERATOR" content="Microsoft® HTML Help Workshop 4.1">
+<title>obj_uiZ_swipicon</title>
+<link rel="stylesheet" href="files/helpindex.css" type="text/css">
+<link rel="stylesheet" href="default.css" type="text/css">
+
+<script type="text/JavaScript" src="files/supply.js"></script>
+<script type="text/JavaScript">
+chmtop.c2wtopf.pageid = "swipicon.htm";
+</script>
+
+</head>
+<body><script type="text/JavaScript"> 
+if (window.name != "content") 
+  document.write(" <table width=\"100%\" bgcolor=\"#e1e1e1\"cellspacing=\"2\" cellpadding=\"0\" style=\"border-collapse: collapse; font-family: sans-serif; font-size: 14px; color: #000000; text-decoration: none;  \"> <tr> <td align=\"center\" style=\"border-bottom: 2px solid gray\" > <br>&nbsp;Click <a href=\"index.html?page=swipicon.htm\">here</a> to show toolbars of the Web Online Help System: <a href=\"index.html?page=swipicon.htm\">show toolbars</a><br>&nbsp;</td></tr></table><br> "); 
+</script>
+<!-- !chm2web! -->
+
+<p><b>obj_uiZ_swipicon</b><br>
+This object is an icon/button that can be moved around by the end
+user.<br>
+Kind of like a windows desktop icon.<br>
+It also has some text under the icon which has a background. This
+background has an out value which will be activated if the icon is
+selected.<br>
+You as a developer can still change the position of it, but right
+after that's done these variables will be changed to:<br>
+posinframex=uiz_static; posinframey=uiz_static;<br>
+uiz_static means that the object will be put in a state where the
+value compute layer of uiz will be removed,<br>
+meaning that the variables x,y,width,height now have to be used for
+manipulating the object which is normally not the way to change the
+object.<br>
+If you do want to change the objects position after you have
+initially set it you can use code like this (a refers to an
+instance of this object):<br>
+[CODE]<br>
+a.posinframex=dp;<br>
+a.posinframey=px;<br>
+a.posvalx=3;<br>
+a.posvaly=50;<br>
+[/CODE]<br>
+If you want to change the width/height of the object a code like
+this should be used:<br>
+[CODE]<br>
+a.posinframex=px;<br>
+a.posinframey=px;<br>
+a.posvalx=a.x;<br>
+a.posvaly=a.y;<br>
+a.posvalwtype=dp;<br>
+a.posvalhtype=fc;<br>
+a.posvalw=0.5;<br>
+a.posvalh=0.5;<br>
+[/CODE]<br></p>
+
+<p><b>Settings</b><br>
+-sprite[spr_uiZ_buttons]: The sprite to use as the icon. Image 0
+should be the normal icon. Image 1 should be the mouse over icon
+and Image 2 should be the move icon.<br>
+-keepratio[true]: Whether to keep the same ratio for the sprite
+even if the object has a different ratio. The sprite will not draw
+outside the object.<br>
+-color[c_white]: The color blend of the icon.<br>
+-spraddto[0]: The amount to add to the image index of the sprite
+(if this would be 3 then image 3 would be used in place of image
+0)<br>
+-text[""]: If you want text under the icon.<br>
+-textcolor[c_black]: The color of the text.<br>
+-textselectcolor[c_black]: The color of the text when the icon is
+selected.<br>
+-font[-1]: What font to use for the text. If -1 is used then the
+font is ignored.<br>
+-keepinsidemode[1]: The mode to use to contain the icon: 0 for free
+swiping even outside the parent's area. 1 for containing the icon
+inside the whole parent. 2 for containing the icon inside the
+visible parts of the parent.(So disallow placement in parts where
+the parent is outside the parent's parent.)<br>
+<i>This object has a background, and all it's associated variables
+about which you can learn more <a href=
+"backgrounds.htm">here</a></i> These background values are
+different from the default:<br>
+-margin_normal[1]; -color_out[c_blue];</p>
+
+<p><b>Readable variables</b><br>
+-kmouseover: The state of the mouse.<br>
+-selected: If the object is selected.<br>
+-hasmouse: If the icon is being moved.(Manually changing this value
+will give problems with the mouse being frozen)<br>
+-update: same as hasmouse.<br>
+-updated: Whenever the item is double clicked on. Only true for a
+single step at a time<br></p>
+
+<script type="text/JavaScript">
+var fe = FindFrame("toc", top);
+if ((fe != null) && (chmtop.c2wtopf.jstree != null)) {
+  if (chmtop.c2wtopf.FITEMS[chmtop.c2wtopf.pagenum] != chmtop.c2wtopf.pageid)
+    chmtop.c2wtopf.jstree.OpenTreeNode("" + chmtop.c2wtopf.pageid);
+}
+</script>
+
+<!-- CHM2WEB -->
+<!-- DO NOT DELETE OR MODIFY THIS CODE WITHOUT 
+     WRITTEN PERMISSION OF A!K RESEARCH LABS -->
+<table width="100%" cellspacing="0" cellpadding="0" 
+style="margin-top: 0pt; border-collapse: collapse;"> 
+<tr> <td align="right" style="background-color:white; border-top: 1px solid gray;"> 
+<a href="http://chm2web.aklabs.com" target="_blank" style="font-family: sans-serif;  font-size: 11px; text-decoration: none;"><font color="gray">Converted from CHM to HTML with <b>chm2web Pro 2.85 (unicode)</b></font></a>
+</td></tr></table> 
+<!-- /CHM2WEB -->
+
+</body>
+</html>
