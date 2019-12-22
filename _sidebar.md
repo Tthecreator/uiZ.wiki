@@ -1,10 +1,16 @@
 # Wiki pages
 
+<!-- <style>
+ p{ display: inline}
+ .sum{
+     margin-left: 40px;
+ }
+</style> -->
+
 <details><summary>
-<!--style>p{ display: inline} .sum{margin-left: 40px;}</style-->
-<span>
- :house\_with\_garden: [**Home / General**](Home)
-</span>
+
+🏡 [**Home / General**](Home)
+
 </summary><div class="sum">
 
 [**Welcome**](Home)  
