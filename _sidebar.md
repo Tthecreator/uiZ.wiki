@@ -1,7 +1,7 @@
 # Wiki pages
 
 
-<details>🏡 [**Home / General**](Home)<div class="sum">
+<details>🏡 [**Home / General**](Home)</details><div class="sum">
 
 [**Welcome**](Home)  
 [**Contact Me**](contact)  
@@ -22,7 +22,7 @@
 
 <details>
 📃 [**Templates**](template)  
-<div class="sum">
+</details><div class="sum">
 
 [**obj_uiZ_template**](template)  
 [**obj_uiZ_template_mouse**](template_mouse)  
@@ -35,7 +35,7 @@
 
 <details>
 ↕️ [**Positioning**](Positioning)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_getpositionvalue**](getpositionvalue)  
 [**uiz_getpositionvalue_range**](getpositionvalue_range)  
@@ -53,7 +53,7 @@
 
 <details>
 🌆 [**Background**](Background)
-<div class="sum">
+</details><div class="sum">
 
 [**Object background & stitching**](backgrounds)  
 [**back scripts with extra prefixes**](backprefix)  
@@ -67,7 +67,7 @@
 
 <details>
 💻 [**Functionbar**](Functionbar)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_functionbar_additem**](functionbar_additem)  
 [**uiz_functionbar_setcolor_fortext**](functionbar_setcolor_fortext)  
@@ -84,7 +84,7 @@
 
 <details>
 🎈 [**Objects**](Objects)  
-<div class="sum">
+</details><div class="sum">
 
 [**obj_uiZ_3waybutton**](3waybutton)  
 [**obj_uiZ_button**](button)  
@@ -142,7 +142,7 @@
 
 <details>
 🎈 [**Other object scripts**](Other_object_scripts)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_frame_disablescroll_x/y**](frame_disablescroll)  
 [**uiz_tabslider_setvalue**](tabslider_setvalue)  
@@ -169,7 +169,7 @@
 
 <details>
 🎈 [**Object_functions**](Object_functions)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_beginstep_nomouse**](beginstep_nomouse)  
 [**uiz_beginstep**](beginstep)  
@@ -180,7 +180,7 @@
 
 <details>
 🚫 [**Destroy**](Destroy)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_setdestroyanimation**](setdestroyanimation)  
 [**uiz_destroyobject_animation_default**](destroyobject_animation_default)  
@@ -193,7 +193,7 @@
 
 <details>
 🐭 [**Mouse**](Mouse)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_mouse_isonobject_leftcheck**](mouse_inonobject_leftcheck)  
 [**uiz_spawnmousemenu**](spawnmousemenui)  
@@ -210,7 +210,7 @@
 
 <details>
 💻 [**Windows (uiz)**](Windows_uiz)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_window_create**](window_create)  
 [**uiz_window_create_animation**](window_create_animation)  
@@ -221,7 +221,7 @@
 
 <details>
 🌌 [**Animations**](Animations)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_setopeninganimation**](setopeninganimation)  
 [**uiz_animation_objectresize**](animation_objectresize)  
@@ -233,7 +233,7 @@
 
 <details>
 📒  [**Numbers**](Numbers)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_pxtodp x/y**](pxtodp)  
 [**uiz_getnumbers**](getnumbers)  
@@ -253,7 +253,7 @@
 
 <details>
 📒  [**Strings**](Strings)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_removechars**](removechars)  
 [**uiz_getlines**](getlines)  
@@ -282,7 +282,7 @@
 
 <details>
  ❓  [**General**](General)
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_getpos x/y _simple**](getpos_simple)  
 [**uiz_getpos x/y**](getpos)  
@@ -306,7 +306,7 @@
 
 <details>
 💻 [**Windows (os)**](Windows_os)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_window_center**](window_center)  
 [**uiz_resetwindowsize**](resetwindowsize)  
@@ -317,7 +317,7 @@
 
 <details>
 👪 [**Parent**](Parent)
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_children_adopt**](children_adopt)  
 [**uiz_hasparentinchain**](hasparentinchain)  
@@ -329,7 +329,7 @@
 
 <details>
 ✏️ [**Draw**](Draw)  
-<div class="sum">
+</details><div class="sum">
 
 [**draw_sprite_points**](draw_sprite_points)  
 [**uiz_htmltocolor**](uiz_htmltocolor)  
@@ -356,7 +356,7 @@
 
 <details>
 🌌 [**Sprite_animation_button**](Sprite_animation_button)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_spriteanimationbutton_setvalue**](spriteanimationbutton_setvalue)  
 [**uiz_spriteanimationbutton_getintervalue_animation**](uiz_spriteanimationbutton_getintervalue_animation)  
@@ -368,7 +368,7 @@
 
 <details>
  🚩 [**Popup**](Popup)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_popup_yesno**](popup_yesno)  
 [**uiz_popup_string**](popup_string)  
@@ -379,7 +379,7 @@
 
 <details>
 📂 [**Files**](Files)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_fixfilename**](fixfilename)  
 [**uiz_checkpath**](checkpath)  
@@ -390,7 +390,7 @@
 
 <details>
 📑 [**Stringbox**](Stringbox)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_stringbox_setvalue**](stringbox_setvalue)  
 [**uiz_stringbox_getselectionstring**](stringbox_getselectionstring)
@@ -400,7 +400,7 @@
 
 <details>
 📇 [**Frameset**](Frameset)
-<div class="sum">
+</details><div class="sum">
 
 [**Framesets in general**](frameset)  
 [**uiz_framedivision_part**](framedivision_part)  
@@ -419,7 +419,7 @@
 
 <details>
 📇 [**Grid**](Grid)  
-<div class="sum">
+</details><div class="sum">
 
 [**uiz_grid_cells w/h**](uiz_grid_cells)  
 [**uiz_setgrid_custom**](setgrid_custom)  
