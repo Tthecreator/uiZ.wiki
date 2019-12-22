@@ -1,10 +1,16 @@
 #### Wiki pages
 
 <details>
-<summary>:house\_with\_garden: [**Home**](Home)</summary>
+<summary>
+
+:house\_with\_garden: [**Home**](Home)
+
+</summary>
  test
 
 </details>  
+
+
 :page\_with\_curl: [**Templates**](Templates)  
 :arrow\_up\_down: [**Positioning**](Positioning)  
 :city_sunset: [**Background**](Background)  
