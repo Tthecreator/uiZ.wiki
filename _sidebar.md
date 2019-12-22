@@ -8,9 +8,7 @@
 </style> -->
 
 <details><summary>
-
 🏡 [**Home / General**](Home)
-
 </summary><div class="sum">
 
 [**Welcome**](Home)  
