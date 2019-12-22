@@ -1,19 +1,7 @@
-{::options parse_block_html="true" /}
 # Wiki pages
 
-
-
-
-
-<style>
- p{ display: inline}
- .sum{
-     margin-left: 40px;
- }
-</style>
-
-
 <details><summary>
+<!--style>p{ display: inline} .sum{margin-left: 40px;}</style-->
 
 :house\_with\_garden: [**Home / General**](Home)
 
@@ -499,3 +487,5 @@
 
 </div>
 </details>
+
+
