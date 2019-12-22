@@ -3,17 +3,17 @@
 
 <details><summary>🏡 [**Home / General**](Home)</summary><div style="margin-left: 40px;">
 
-[**  Welcome**](Home)  
-[**  Contact Me**](contact)  
-[**  built in object-variables and functions**](builtinvariables)  
-[**  posinframe x/y**](posinframe)  
-[**  posval w/h type**](posvaltype)  
-[**  uiz_c**](uiz_c)  
-[**  Game Maker Studio 2.x Importing**](import)  
-[**  Containment in general**](containment)  
-[**  uiz_pxtoval x/y**](pxtoval)  
-[**  Tips for color palettes**](colortips)  
-[**  Texture modes**](texturemodes)  
+&nbsp;&nbsp;&nbsp;&nbsp;[**   Welcome**](Home)  
+[**Contact Me**](contact)  
+[**built in object-variables and functions**](builtinvariables)  
+[**posinframe x/y**](posinframe)  
+[**posval w/h type**](posvaltype)  
+[**uiz_c**](uiz_c)  
+[**Game Maker Studio 2.x Importing**](import)  
+[**Containment in general**](containment)  
+[**uiz_pxtoval x/y**](pxtoval)  
+[**Tips for color palettes**](colortips)  
+[**Texture modes**](texturemodes)  
 
 </div>
 
