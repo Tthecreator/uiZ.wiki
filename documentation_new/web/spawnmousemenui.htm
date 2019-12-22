@@ -1,0 +1,82 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<meta name="keywords" content="online documentation, web online help, web help, chm2web" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<meta name="generator" content="chm2web Pro 2.85 (unicode)" />
+<meta name="GENERATOR" content="Microsoft® HTML Help Workshop 4.1">
+<title>uiz_spawnmousemenu</title>
+<link rel="stylesheet" href="files/helpindex.css" type="text/css">
+<link rel="stylesheet" href="default.css" type="text/css">
+
+<script type="text/JavaScript" src="files/supply.js"></script>
+<script type="text/JavaScript">
+chmtop.c2wtopf.pageid = "spawnmousemenui.htm";
+</script>
+
+</head>
+<body><script type="text/JavaScript"> 
+if (window.name != "content") 
+  document.write(" <table width=\"100%\" bgcolor=\"#e1e1e1\"cellspacing=\"2\" cellpadding=\"0\" style=\"border-collapse: collapse; font-family: sans-serif; font-size: 14px; color: #000000; text-decoration: none;  \"> <tr> <td align=\"center\" style=\"border-bottom: 2px solid gray\" > <br>&nbsp;Click <a href=\"index.html?page=spawnmousemenui.htm\">here</a> to show toolbars of the Web Online Help System: <a href=\"index.html?page=spawnmousemenui.htm\">show toolbars</a><br>&nbsp;</td></tr></table><br> "); 
+</script>
+<!-- !chm2web! -->
+
+<p><b>uiz_spawnmousemenu(ds_list,destroylist,[optional
+actionlist],[optional openinganimation xfunction,openinganimation
+yfunction, openinganimation alphafunction, openingtime])</b><br>
+Spawns in a obj_uiZ_mousemenu object and destroys any that already
+exist.<br>
+If have argument 3 or higher filled in you will NEED to fill
+everything up until argument6 (openingtime).<br>
+Some optional arguments of this object look like those of the
+<a href="setopeninganimation.htm">uiz_setopeninganimation</a>
+function.<br>
+0-ds_list: A ds list containing all items that should be inside the
+menu.<br>
+1-destroylist: Boolean value whether the given ds list(s) should be
+automatically destroyed when the mousemenu get destroyed.<br>
+2-actionlist: A ds list containing scripts that should be executed
+when pressing an item on the menu. Leave this at -1 or empty if you
+don't want this.<br>
+3-xfunction: The function for the width and x of the animation when
+the mousemenu is created.<br>
+4-yfunction: The function for the height and y of the animation
+when the mousemenu is created.<br>
+5-alphafunction: The function for the alpha of the animation when
+the mousemenu is created.<br>
+6-openingtime: The time in seconds these above functions take to be
+executed.<br></p>
+
+<p><b>Visuals</b><br>
+Here is some example code:<br>
+<br>
+var a=ds_list_create();<br>
+ds_list_add(a,"hi","how","are","you?")<br>
+uiz_spawnmousemenu(a,true)<br>
+<br>
+<br>
+<br>
+<img src="objects/mousemenu.png"></p>
+
+<script type="text/JavaScript">
+var fe = FindFrame("toc", top);
+if ((fe != null) && (chmtop.c2wtopf.jstree != null)) {
+  if (chmtop.c2wtopf.FITEMS[chmtop.c2wtopf.pagenum] != chmtop.c2wtopf.pageid)
+    chmtop.c2wtopf.jstree.OpenTreeNode("" + chmtop.c2wtopf.pageid);
+}
+</script>
+
+<!-- CHM2WEB -->
+<!-- DO NOT DELETE OR MODIFY THIS CODE WITHOUT 
+     WRITTEN PERMISSION OF A!K RESEARCH LABS -->
+<table width="100%" cellspacing="0" cellpadding="0" 
+style="margin-top: 0pt; border-collapse: collapse;"> 
+<tr> <td align="right" style="background-color:white; border-top: 1px solid gray;"> 
+<a href="http://chm2web.aklabs.com" target="_blank" style="font-family: sans-serif;  font-size: 11px; text-decoration: none;"><font color="gray">Converted from CHM to HTML with <b>chm2web Pro 2.85 (unicode)</b></font></a>
+</td></tr></table> 
+<!-- /CHM2WEB -->
+
+</body>
+</html>

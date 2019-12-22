@@ -1,0 +1,135 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<meta name="keywords" content="online documentation, web online help, web help, chm2web" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<meta name="generator" content="chm2web Pro 2.85 (unicode)" />
+<meta name="GENERATOR" content="Microsoft® HTML Help Workshop 4.1">
+<title>obj_uiZ_gridlist</title>
+<link rel="stylesheet" href="files/helpindex.css" type="text/css">
+<link rel="stylesheet" href="default.css" type="text/css">
+
+<script type="text/JavaScript" src="files/supply.js"></script>
+<script type="text/JavaScript">
+chmtop.c2wtopf.pageid = "gridlist.htm";
+</script>
+
+</head>
+<body><script type="text/JavaScript"> 
+if (window.name != "content") 
+  document.write(" <table width=\"100%\" bgcolor=\"#e1e1e1\"cellspacing=\"2\" cellpadding=\"0\" style=\"border-collapse: collapse; font-family: sans-serif; font-size: 14px; color: #000000; text-decoration: none;  \"> <tr> <td align=\"center\" style=\"border-bottom: 2px solid gray\" > <br>&nbsp;Click <a href=\"index.html?page=gridlist.htm\">here</a> to show toolbars of the Web Online Help System: <a href=\"index.html?page=gridlist.htm\">show toolbars</a><br>&nbsp;</td></tr></table><br> "); 
+</script>
+<!-- !chm2web! -->
+
+<p><br>
+A simple way of displaying lists with multiple sets of data.<br>
+There are two ways of defining data in the list:<br>
+The first is to have a single ds list with the names of the column
+rows (will appear in a top bar),<br>
+and then have a ds_grid to hold your information where the width
+defines columns and the height the rows.<br>
+The second one is to have every column defined in a separate
+ds_list, and there are 2 ds_lists binding these other ds_lists
+together:<br>
+the mainlist which holds the names of the columns and the listlist
+which holds the list id indexes of all the column ds_lists.<br>
+The first option is preferred over the second and a grid will be
+used over grids if you defined both.<br>
+If should put strings inside your ds_lists and ds_grids, it will
+draw text in a certain cell. If you put a number inside your
+ds_list/ds_grid then it will attempt to draw a sprite in that
+specific cell.<br>
+If you put a real number 0 inside a cell, then it won't draw
+anything there. And if you put a real number 1 inside a cell then
+it will attempt to draw the same thing that is in the mainlist.<br>
+(make sure that you don't have any sprites with index 0 or 1 to
+draw in the grid)</p>
+
+<p><b>Settings</b><br>
+-mainlist[-1]: The ds_list holding the names of your columns which
+will be displayed at the top.<br>
+-maingrid[-1]: The ds_grid holding all cell information, but not
+column names.<br>
+-listlist[-1]: A ds_list holding the ds_list indexes to your
+ds_lists which hold the data for what should be inside your
+columns. You need to manage this lists yourself.<br>
+-destroylists[true]: Whether to destroy all the ds lists and grids,
+when destroying the gridlist object or when the game/room ends.<br>
+-barsize[20]: The size of top bar above a column.<br>
+-barsizetype[px]: The size type of top bar above a column.<br>
+-textmargin[3]: A pixel value holding the distance between the left
+of a column divider and the text in a cell.<br>
+-minbarsize[20]: The minimum size a column can be.<br>
+-minbarsizetype[px]: The type of the minimum size a column can
+be.<br>
+-listheightmargin[2]: Pixel value how much extra height you want to
+cell to have, besides the text height.<br>
+-drawdivider[true]: Wether to draw a divider on the top bar between
+two columns. Independent of drawdivider.<br>
+-dividercolor[c_black]: The color the little topbar column divider
+line should have.<br>
+-enabledivider[true]: Whether the mouse should be able to interact
+with the divider. Independent of drawdivider.<br>
+-cellcolor[c_ltgray]: The color of the lines that make the
+grid.<br>
+-textcolor[c_black]: The color of your text. Works on all text in
+the object.<br>
+-font[-1]: the font to use for all text in the object, a value of
+-1 means font will be ignored.<br>
+-selectiononcolor[c_ltgray]: The color of a cell which has the
+mouse over it.<br>
+-selectiononcolor[c_gray]: The color of a cell which has the mouse
+clicked.<br>
+-selectionmode[2]: What should be selected when the mouse hovers
+over the object.<br>
+You can choose for the following modes:<br>
+-0: Nothing will be selected.<br>
+-1: A single cell will be selected.<br>
+-2: A single row will be selected.<br>
+-3: A single column will be selected.<br>
+<i>This object has a background, and all it's associated variables
+about which you can learn more <a href=
+"backgrounds.htm">here</a></i></p>
+
+<p><b>Readable variables</b><br>
+-selectedx: The column of the selected cell, starting from 0.<br>
+-selectedy: The row of the selected cell, starting from 0.<br>
+-kmouseover: Info about the mouse.<br></p>
+
+<p><b>Example &amp; Visuals</b><br>
+Here is some example code:<br>
+[CODE]<br>
+list=uiz_c(obj_uiZ_gridlist) list.posinframex=uiz_fill
+list.posinframey=uiz_fill list.mainlist=ds_list_create()
+ds_list_add(list.mainlist,"HELLOW!!","something else","other
+information") list.listlist=ds_list_create()
+ds_list_add(list.listlist,ds_list_create(),ds_list_create(),ds_list_create())
+ds_list_add(list.listlist[| 0],"opetion1","2","3","4")
+ds_list_add(list.listlist[|
+1],"unoopetion1","dos","tres","amievenspellingthisright?")
+ds_list_add(list.listlist[| 2],"1 panty","2 panties","3 panties","4
+panties") uiz_fixgeneralpos(list) [/CODE]<br>
+<img src="objects/gridlist.png"></p>
+
+<script type="text/JavaScript">
+var fe = FindFrame("toc", top);
+if ((fe != null) && (chmtop.c2wtopf.jstree != null)) {
+  if (chmtop.c2wtopf.FITEMS[chmtop.c2wtopf.pagenum] != chmtop.c2wtopf.pageid)
+    chmtop.c2wtopf.jstree.OpenTreeNode("" + chmtop.c2wtopf.pageid);
+}
+</script>
+
+<!-- CHM2WEB -->
+<!-- DO NOT DELETE OR MODIFY THIS CODE WITHOUT 
+     WRITTEN PERMISSION OF A!K RESEARCH LABS -->
+<table width="100%" cellspacing="0" cellpadding="0" 
+style="margin-top: 0pt; border-collapse: collapse;"> 
+<tr> <td align="right" style="background-color:white; border-top: 1px solid gray;"> 
+<a href="http://chm2web.aklabs.com" target="_blank" style="font-family: sans-serif;  font-size: 11px; text-decoration: none;"><font color="gray">Converted from CHM to HTML with <b>chm2web Pro 2.85 (unicode)</b></font></a>
+</td></tr></table> 
+<!-- /CHM2WEB -->
+
+</body>
+</html>

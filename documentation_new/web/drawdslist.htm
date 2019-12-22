@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<meta name="keywords" content="online documentation, web online help, web help, chm2web" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<meta name="generator" content="chm2web Pro 2.85 (unicode)" />
+<meta name="GENERATOR" content="Microsoft® HTML Help Workshop 4.1">
+<title>obj_uiZ_drawdslist</title>
+<link rel="stylesheet" href="files/helpindex.css" type="text/css">
+<link rel="stylesheet" href="default.css" type="text/css">
+
+<script type="text/JavaScript" src="files/supply.js"></script>
+<script type="text/JavaScript">
+chmtop.c2wtopf.pageid = "drawdslist.htm";
+</script>
+
+</head>
+<body><script type="text/JavaScript"> 
+if (window.name != "content") 
+  document.write(" <table width=\"100%\" bgcolor=\"#e1e1e1\"cellspacing=\"2\" cellpadding=\"0\" style=\"border-collapse: collapse; font-family: sans-serif; font-size: 14px; color: #000000; text-decoration: none;  \"> <tr> <td align=\"center\" style=\"border-bottom: 2px solid gray\" > <br>&nbsp;Click <a href=\"index.html?page=drawdslist.htm\">here</a> to show toolbars of the Web Online Help System: <a href=\"index.html?page=drawdslist.htm\">show toolbars</a><br>&nbsp;</td></tr></table><br> "); 
+</script>
+<!-- !chm2web! -->
+
+<p><b>obj_uiZ_drawdslist</b><br>
+Draws a ds_list out into a little scrollable area as a list.<br>
+This object isn't a structure, yet you still can't give it a manual
+position due to the inner workings of the object.<br>
+It will always default to: "posinframex/y=uiz_fill". If you want
+this to be in a specific position, you'll need to put it into a
+frame.<br>
+You can't disable the scroll bar.<br>
+This object cannot be fully utilized from the designer.<br>
+An object made very early on, that's why it might not follow all
+the naming schemes that are applied to other objects.<br></p>
+
+<p><b>Settings</b><br>
+-uselist[-1]: What ds list to use for drawing the text items. This
+is your main list, and the number of items in the final list will
+depend on the items in your uselist. -1 means no list.<br>
+-usesprlist[-1]: This list adds little sprites on the left of your
+items. This list HAS to be the same size (or bigger) as the normal
+uselist. -1 means no list, and no sprites will be drawn. If a
+single item is -1 then no sprite will be drawn for that item.<br>
+-useimglist[-1]: This list defines the image index of the little
+sprites on the left of your items. This list HAS to be the same
+size (or bigger) as the normal uselist. -1 means no list, and all
+image indexes will be 0.<br>
+-color[c_white]: the default color of every item in the list.<br>
+-oncolor[c_white]: the color of an item in the list when the mouse
+is over it.<br>
+-clickcolor[c_white]: the color of an item in the list when the
+mouse clicks it.<br>
+-margin[2]: The space in pixels between 2 items.<br>
+-scrollbarwidth[16]: The width in pixels of the scrollbar.<br>
+-scrollbarsprite[spr_uiZ_scrollbar]: The sprite to use for the
+scroll bar, see uiz_drawscrollbar_ for more information.<br>
+-scrollbarbacktextmode[uiz_texturemode_fill]: How to draw the
+background. You can choose from uiz_texturemode_fill,
+texturemode_tile and texturemode_tilefit. See uiz_drawscrollbar_
+for more information.<br>
+-countspeed[0.1]: Time in seconds of how long the "snap animation"
+should take when scrolling.<br>
+-graph[uiz_sin_inout]: What animation type to use for the "snap
+animation" when scrolling.<br>
+-keepselection[false]: Whether to keep something selected when the
+mouse releases something.<br>
+-scrollspeed[100]: How many pixels to scroll every time you scroll
+the scroll wheel or press the scrollbar buttons.<br>
+<br></p>
+
+<p><b>Readable variables</b><br>
+-sel: A number giving what item the mouse is pressing. -1 if
+nothing is selected.<br>
+-selected: A number giving what item the mouse has pressed last. -1
+if nothing has ever been selected.<br></p>
+
+<p><b>Visuals</b><br>
+Here is some example code:<br>
+<br>
+<br>
+f=uiz_c(obj_uiZ_frame)<br>
+f.posinframex=px<br>
+f.posinframey=px<br>
+f.posvalx=100<br>
+f.posvaly=100<br>
+f.posvalw=100<br>
+f.posvalh=400<br>
+f.posvalwtype=px<br>
+f.posvalhtype=px<br>
+uiz_fixgeneralpos(f)<br>
+o=uiz_c(obj_uiZ_drawdslist)<br>
+uiz_setparent(o,f)<br>
+o.posinframex=uiz_fill<br>
+o.posinframey=uiz_fill<br>
+<br>
+uselist=ds_list_create()<br>
+ds_list_add(uselist,"hello","this","is","an","item")<br>
+o.uselist=uselist<br>
+<br>
+usesprlist=ds_list_create()<br>
+ds_list_add(usesprlist,spr_uiZ_button,spr_uiZ_buttons_load,spr_uiZ_folder,-1,spr_uiZ_buttons_switch)<br>
+
+o.usesprlist=usesprlist<br>
+<br>
+uiz_fixgeneralpos(o)<br>
+<br>
+<br>
+<br>
+<img src="objects/drawdslist.png"></p>
+
+<script type="text/JavaScript">
+var fe = FindFrame("toc", top);
+if ((fe != null) && (chmtop.c2wtopf.jstree != null)) {
+  if (chmtop.c2wtopf.FITEMS[chmtop.c2wtopf.pagenum] != chmtop.c2wtopf.pageid)
+    chmtop.c2wtopf.jstree.OpenTreeNode("" + chmtop.c2wtopf.pageid);
+}
+</script>
+
+<!-- CHM2WEB -->
+<!-- DO NOT DELETE OR MODIFY THIS CODE WITHOUT 
+     WRITTEN PERMISSION OF A!K RESEARCH LABS -->
+<table width="100%" cellspacing="0" cellpadding="0" 
+style="margin-top: 0pt; border-collapse: collapse;"> 
+<tr> <td align="right" style="background-color:white; border-top: 1px solid gray;"> 
+<a href="http://chm2web.aklabs.com" target="_blank" style="font-family: sans-serif;  font-size: 11px; text-decoration: none;"><font color="gray">Converted from CHM to HTML with <b>chm2web Pro 2.85 (unicode)</b></font></a>
+</td></tr></table> 
+<!-- /CHM2WEB -->
+
+</body>
+</html>

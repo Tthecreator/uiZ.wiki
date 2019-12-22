@@ -1,0 +1,87 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<meta name="keywords" content="online documentation, web online help, web help, chm2web" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<meta name="generator" content="chm2web Pro 2.85 (unicode)" />
+<meta name="GENERATOR" content="Microsoft® HTML Help Workshop 4.1">
+<title>Containment in general</title>
+<link rel="stylesheet" href="files/helpindex.css" type="text/css">
+<link rel="stylesheet" href="default.css" type="text/css">
+
+<script type="text/JavaScript" src="files/supply.js"></script>
+<script type="text/JavaScript">
+chmtop.c2wtopf.pageid = "containment.htm";
+</script>
+
+</head>
+<body><script type="text/JavaScript"> 
+if (window.name != "content") 
+  document.write(" <table width=\"100%\" bgcolor=\"#e1e1e1\"cellspacing=\"2\" cellpadding=\"0\" style=\"border-collapse: collapse; font-family: sans-serif; font-size: 14px; color: #000000; text-decoration: none;  \"> <tr> <td align=\"center\" style=\"border-bottom: 2px solid gray\" > <br>&nbsp;Click <a href=\"index.html?page=containment.htm\">here</a> to show toolbars of the Web Online Help System: <a href=\"index.html?page=containment.htm\">show toolbars</a><br>&nbsp;</td></tr></table><br> "); 
+</script>
+<!-- !chm2web! -->
+
+<p><b>What is containment?</b><br>
+Containment in uiz is making sure that objects don't draw outside
+the locations they are supposed to draw.<br>
+<br>
+For example, you might have an object with a size of 500x500,
+inside a frame that is only 100x100.<br>
+Uiz will then detect that there is a bigger object inside another
+smaller object.<br>
+It will then make sure that the big object won't draw outside the
+canvas of the frame.<br></p>
+
+<p><b>How does containment work?</b><br>
+First uiz checks if an object exceeds any boundaries. This check is
+partly done in the uiz_fix functions.<br>
+If the object is completely outside of boundaries and shouldn't be
+visible, the drawing of the object is disabled.<br>
+If the object is partly within boundaries, and partly outside of
+them, a containment method will be used.<br>
+There are 2 ways of containing something in uiz: shaders and
+surfaces.<br>
+Shaders are the default way to handle containment as it is faster
+and doesn't use any extra ram.<br>
+However, some systems don't support shaders or you are using code
+that isn't compatible with shaders.<br>
+In such cases uiz will use surfaces instead of shaders to contain
+objects.<br>
+For containment to work, the code "if uiz_cntn() then{" at the
+beginning, and "uiz_containend()}" at the end of the draw event of
+an uiz object is needed.<br>
+Please don't put any if statements higher up, as there is still
+some important code within the uiz_cntn() that could conflict with
+other objects if not called.<br></p>
+
+<p><b>Manipulating containment.</b><br>
+Sometimes you are using shaders yourself and you don't want a
+certain object to use shaders.<br>
+In that case you can set the variable uiz_shader to 0. This
+variable must be set on an object and will only apply to that
+object, not it's children.<br>
+You can also force containment using the variable forcecontain on
+any uiz object.<br></p>
+
+<script type="text/JavaScript">
+var fe = FindFrame("toc", top);
+if ((fe != null) && (chmtop.c2wtopf.jstree != null)) {
+  if (chmtop.c2wtopf.FITEMS[chmtop.c2wtopf.pagenum] != chmtop.c2wtopf.pageid)
+    chmtop.c2wtopf.jstree.OpenTreeNode("" + chmtop.c2wtopf.pageid);
+}
+</script>
+
+<!-- CHM2WEB -->
+<!-- DO NOT DELETE OR MODIFY THIS CODE WITHOUT 
+     WRITTEN PERMISSION OF A!K RESEARCH LABS -->
+<table width="100%" cellspacing="0" cellpadding="0" 
+style="margin-top: 0pt; border-collapse: collapse;"> 
+<tr> <td align="right" style="background-color:white; border-top: 1px solid gray;"> 
+<a href="http://chm2web.aklabs.com" target="_blank" style="font-family: sans-serif;  font-size: 11px; text-decoration: none;"><font color="gray">Converted from CHM to HTML with <b>chm2web Pro 2.85 (unicode)</b></font></a>
+</td></tr></table> 
+<!-- /CHM2WEB -->
+
+</body>
+</html>

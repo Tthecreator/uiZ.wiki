@@ -1,0 +1,103 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<meta name="keywords" content="online documentation, web online help, web help, chm2web" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<meta name="generator" content="chm2web Pro 2.85 (unicode)" />
+<meta name="GENERATOR" content="Microsoft® HTML Help Workshop 4.1">
+<title>uiz_popup_string</title>
+<link rel="stylesheet" href="files/helpindex.css" type="text/css">
+<link rel="stylesheet" href="default.css" type="text/css">
+
+<script type="text/JavaScript" src="files/supply.js"></script>
+<script type="text/JavaScript">
+chmtop.c2wtopf.pageid = "popup_string.htm";
+</script>
+
+</head>
+<body><script type="text/JavaScript"> 
+if (window.name != "content") 
+  document.write(" <table width=\"100%\" bgcolor=\"#e1e1e1\"cellspacing=\"2\" cellpadding=\"0\" style=\"border-collapse: collapse; font-family: sans-serif; font-size: 14px; color: #000000; text-decoration: none;  \"> <tr> <td align=\"center\" style=\"border-bottom: 2px solid gray\" > <br>&nbsp;Click <a href=\"index.html?page=popup_string.htm\">here</a> to show toolbars of the Web Online Help System: <a href=\"index.html?page=popup_string.htm\">show toolbars</a><br>&nbsp;</td></tr></table><br> "); 
+</script>
+<!-- !chm2web! -->
+
+<p><b>uiz_popup_string(text,windowtext,blockbackground,default
+string,[optional]font)</b><br>
+Takes either 3 or 4 arguments.<br>
+Allows you to create a quick popup message with an "ok" button.<br>
+The size of the popup will be automaticly adjusted depending on the
+string.<br>
+Returns the id of a windowid or frameid, depending on the value of
+argument 2(block background). 0-text: The text to be displayed
+withing the message.<br>
+1-windowtext: the name of the window displayed in the left top.<br>
+2-block background: bool whether to create a halp opaque gray pane
+preventing any mouseclicks in the background.<br>
+3-a default string to be put into the obj_uiZ_stringbox object.<br>
+4-font: optional. Set the font of argument 0(text).<br></p>
+
+<p><b>How to customize even further?</b><br>
+The window exists out of the following objects:<br>
+-obj_uiZ_windowholder;<br>
+-obj_uiZ_drawtextlines;<br>
+-obj_uiZ_popupok;<br>
+-obj_uiZ_square if block background is on.<br>
+-obj_uiZ_stringbox.<br>
+<br>
+In the examples below, "r" refers to the returned item by
+uiz_popup_ok().<br>
+The obj_uiZ_windowholder object can always be accessed trough
+"r.window".<br>
+The obj_uiZ_drawtextlines object can always be accessed trough
+"r.textlines".<br>
+The obj_uiZ_popupok object can always be accessed trough
+"r.popup"<br>
+The obj_uiZ_square can be accessed trough "r.square", but only if
+argument2 is true.<br>
+The obj_uiZ_stringbox can be accessed trough "r.stringbox" and when
+ok has been pressed the value r.str will be set to the contents of
+the stringbox.<br>
+The mainframe of the window can always be accessed trough
+"r.window.mainframe"<br>
+Look at the other articles on how these objects work, and how they
+can be customized.<br>
+obj_uiZ_popupok acts as the ok button has the following
+customizabilities:<br>
+-color: the image blend of the sprite used for the button;<br>
+-sprite: the sprite used for the button (img
+0=normal,1=mouseover,2=mousein)<br>
+-spraddto: if you have a sprite with multiple buttons in it you can
+set this to "3" for example to make: (img
+3=normal,4=mouseover,5=mousein);<br>
+-text: The text on the button, not in the window;<br>
+-textcolor: the color of the text in the button;<br></p>
+
+<p><b>Detecting when "ok" has been pressed</b><br>
+this can be done using the following if statement in a step
+event:<br>
+"if instance_exists(r) and r.indestroy=1 then{ string=r.str; }"<br>
+One thing to note is that the window needs to have an animation
+that takes at least one step, which is true by default.<br></p>
+
+<script type="text/JavaScript">
+var fe = FindFrame("toc", top);
+if ((fe != null) && (chmtop.c2wtopf.jstree != null)) {
+  if (chmtop.c2wtopf.FITEMS[chmtop.c2wtopf.pagenum] != chmtop.c2wtopf.pageid)
+    chmtop.c2wtopf.jstree.OpenTreeNode("" + chmtop.c2wtopf.pageid);
+}
+</script>
+
+<!-- CHM2WEB -->
+<!-- DO NOT DELETE OR MODIFY THIS CODE WITHOUT 
+     WRITTEN PERMISSION OF A!K RESEARCH LABS -->
+<table width="100%" cellspacing="0" cellpadding="0" 
+style="margin-top: 0pt; border-collapse: collapse;"> 
+<tr> <td align="right" style="background-color:white; border-top: 1px solid gray;"> 
+<a href="http://chm2web.aklabs.com" target="_blank" style="font-family: sans-serif;  font-size: 11px; text-decoration: none;"><font color="gray">Converted from CHM to HTML with <b>chm2web Pro 2.85 (unicode)</b></font></a>
+</td></tr></table> 
+<!-- /CHM2WEB -->
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<meta name="keywords" content="online documentation, web online help, web help, chm2web" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<meta name="generator" content="chm2web Pro 2.85 (unicode)" />
+<meta name="GENERATOR" content="Microsoft® HTML Help Workshop 4.1">
+<title>grids</title>
+<link rel="stylesheet" href="files/helpindex.css" type="text/css">
+<link rel="stylesheet" href="default.css" type="text/css">
+
+<script type="text/JavaScript" src="files/supply.js"></script>
+<script type="text/JavaScript">
+chmtop.c2wtopf.pageid = "grids.htm";
+</script>
+
+</head>
+<body><script type="text/JavaScript"> 
+if (window.name != "content") 
+  document.write(" <table width=\"100%\" bgcolor=\"#e1e1e1\"cellspacing=\"2\" cellpadding=\"0\" style=\"border-collapse: collapse; font-family: sans-serif; font-size: 14px; color: #000000; text-decoration: none;  \"> <tr> <td align=\"center\" style=\"border-bottom: 2px solid gray\" > <br>&nbsp;Click <a href=\"index.html?page=grids.htm\">here</a> to show toolbars of the Web Online Help System: <a href=\"index.html?page=grids.htm\">show toolbars</a><br>&nbsp;</td></tr></table><br> "); 
+</script>
+<!-- !chm2web! -->
+
+<p><b>Grids</b><br>
+Framesets are flexible structures in uiz that allow you to have a
+structured ui.<br>
+Grids are like tables in html, word or a lot of different programs
+that use tables.<br>
+They are structures with a certain amount of rows(horizontal) and
+columns(vertical).<br>
+Grids are less flexible than framesets since they only allow a size
+to be set for an entire row/col, not for a singe cell.<br>
+The cells grids create are just obj_uiZ_frame, which you can get
+using uiz_gridobject().<br></p>
+
+<p><b>Setup</b><br>
+Setup is fairly easy and you need to do the following:<br>
+-create grid base/controller object.<br>
+-create all the objects/frames that make up the grid.<br>
+-decide how big all the objects/frames that make up the grid should
+be.<br>
+-fix the grid.<br>
+<br>
+-To create the base object use uiz_grid_create().<br>
+-To create all the objects/frames in the grid you need to either
+use the script uiz_setgridframes(), uiz_setgridobject() or
+uiz_setgrid_custom().<br>
+-To resize items in the grid use uiz_gridsize_row() and
+uiz_gridsize_row().<br>
+-Fix the grid using uiz_fixgridpos() or
+uiz_fixgeneralpos().<br></p>
+
+<p><b>Setup</b><br>
+Grids have the following variables build in:<br>
+-marginl[0]: A pixel value of margins to add to the left side of
+the grid (not the individual cells themselves.) -marginr[0]: A
+pixel value of margins to add to the right side of the grid (not
+the individual cells themselves.) -margint[0]: A pixel value of
+margins to add to the top side of the grid (not the individual
+cells themselves.) -marginb[0]: A pixel value of margins to add to
+the bottom side of the grid (not the individual cells themselves.)
+-margincellw[0]: A pixel value of margins give the cell size both
+on the left and right. (so a value of 3 will add a margin to the
+left and right size.)<br>
+-margincellh[0]: A pixel value of margins give the cell size both
+on the top and bottom. (so a value of 3 will add a margin to the
+top and bottom size.)<br>
+-marginsonsideslr[false]: Whether there should be margins on the
+left side of the very left cell and margins on the right side of
+the very right cell of the grid.<br>
+-marginsonsidestb[false]: Whether there should be margins on the
+top side of the very top cell and margins on the bottom side of the
+very bottom cell of the grid.<br></p>
+
+<script type="text/JavaScript">
+var fe = FindFrame("toc", top);
+if ((fe != null) && (chmtop.c2wtopf.jstree != null)) {
+  if (chmtop.c2wtopf.FITEMS[chmtop.c2wtopf.pagenum] != chmtop.c2wtopf.pageid)
+    chmtop.c2wtopf.jstree.OpenTreeNode("" + chmtop.c2wtopf.pageid);
+}
+</script>
+
+<!-- CHM2WEB -->
+<!-- DO NOT DELETE OR MODIFY THIS CODE WITHOUT 
+     WRITTEN PERMISSION OF A!K RESEARCH LABS -->
+<table width="100%" cellspacing="0" cellpadding="0" 
+style="margin-top: 0pt; border-collapse: collapse;"> 
+<tr> <td align="right" style="background-color:white; border-top: 1px solid gray;"> 
+<a href="http://chm2web.aklabs.com" target="_blank" style="font-family: sans-serif;  font-size: 11px; text-decoration: none;"><font color="gray">Converted from CHM to HTML with <b>chm2web Pro 2.85 (unicode)</b></font></a>
+</td></tr></table> 
+<!-- /CHM2WEB -->
+
+</body>
+</html>
