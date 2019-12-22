@@ -7,11 +7,7 @@
  }
 </style> -->
 
-<details><summary>
-
-🏡 [**Home / General**](Home)
-
-</summary><div class="sum">
+<details>🏡 [**Home / General**](Home)<div class="sum">
 
 [**Welcome**](Home)  
 [**Contact Me**](contact)  
@@ -30,11 +26,9 @@
 
 </details>
 
-<details><summary>
-
-:page\_with\_curl: [**Templates**](template)  
-
-</summary><div class="sum">
+<details>
+📃 [**Templates**](template)  
+<div class="sum">
 
 [**obj_uiZ_template**](template)  
 [**obj_uiZ_template_mouse**](template_mouse)  
@@ -45,11 +39,9 @@
 
 </details>
 
-<details><summary>
-
-:arrow\_up\_down: [**Positioning**](Positioning)  
-
-</summary><div class="sum">
+<details>
+↕️ [**Positioning**](Positioning)  
+<div class="sum">
 
 [**uiz_getpositionvalue**](getpositionvalue)  
 [**uiz_getpositionvalue_range**](getpositionvalue_range)  
@@ -65,11 +57,9 @@
 
 </details>
 
-<details><summary>
-
-:city_sunset: [**Background**](Background)
-
-</summary><div class="sum">
+<details>
+🌆 [**Background**](Background)
+<div class="sum">
 
 [**Object background & stitching**](backgrounds)  
 [**back scripts with extra prefixes**](backprefix)  
@@ -81,11 +71,9 @@
 
 </details>
 
-<details><summary>
-
-:computer: [**Functionbar**](Functionbar)  
-
-</summary><div class="sum">
+<details>
+💻 [**Functionbar**](Functionbar)  
+<div class="sum">
 
 [**uiz_functionbar_additem**](functionbar_additem)  
 [**uiz_functionbar_setcolor_fortext**](functionbar_setcolor_fortext)  
@@ -100,11 +88,9 @@
 
 </details>
 
-<details><summary>
-
-:balloon: [**Objects**](Objects)  
-
-</summary><div class="sum">
+<details>
+🎈 [**Objects**](Objects)  
+<div class="sum">
 
 [**obj_uiZ_3waybutton**](3waybutton)  
 [**obj_uiZ_button**](button)  
@@ -160,11 +146,9 @@
 
 </details>
 
-<details><summary>
-
-:balloon: [**Other object scripts**](Other_object_scripts)  
-
-</summary><div class="sum">
+<details>
+🎈 [**Other object scripts**](Other_object_scripts)  
+<div class="sum">
 
 [**uiz_frame_disablescroll_x/y**](frame_disablescroll)  
 [**uiz_tabslider_setvalue**](tabslider_setvalue)  
@@ -189,11 +173,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:balloon: [**Object_functions**](Object_functions)  
-
-</summary><div class="sum">
+<details>
+🎈 [**Object_functions**](Object_functions)  
+<div class="sum">
 
 [**uiz_beginstep_nomouse**](beginstep_nomouse)  
 [**uiz_beginstep**](beginstep)  
@@ -202,11 +184,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:no_entry_sign: [**Destroy**](Destroy)  
-
-</summary><div class="sum">
+<details>
+🚫 [**Destroy**](Destroy)  
+<div class="sum">
 
 [**uiz_setdestroyanimation**](setdestroyanimation)  
 [**uiz_destroyobject_animation_default**](destroyobject_animation_default)  
@@ -217,11 +197,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:mouse: [**Mouse**](Mouse)  
-
-</summary><div class="sum">
+<details>
+🐭 [**Mouse**](Mouse)  
+<div class="sum">
 
 [**uiz_mouse_isonobject_leftcheck**](mouse_inonobject_leftcheck)  
 [**uiz_spawnmousemenu**](spawnmousemenui)  
@@ -236,11 +214,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:computer: [**Windows (uiz)**](Windows_uiz)  
-
-</summary><div class="sum">
+<details>
+💻 [**Windows (uiz)**](Windows_uiz)  
+<div class="sum">
 
 [**uiz_window_create**](window_create)  
 [**uiz_window_create_animation**](window_create_animation)  
@@ -249,11 +225,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:milky_way: [**Animations**](Animations)  
-
-</summary><div class="sum">
+<details>
+🌌 [**Animations**](Animations)  
+<div class="sum">
 
 [**uiz_setopeninganimation**](setopeninganimation)  
 [**uiz_animation_objectresize**](animation_objectresize)  
@@ -263,11 +237,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:ledger: [**Numbers**](Numbers)  
-
-</summary><div class="sum">
+<details>
+📒  [**Numbers**](Numbers)  
+<div class="sum">
 
 [**uiz_pxtodp x/y**](pxtodp)  
 [**uiz_getnumbers**](getnumbers)  
@@ -285,11 +257,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:ledger: [**Strings**](Strings)  
-
-</summary><div class="sum">
+<details>
+📒  [**Strings**](Strings)  
+<div class="sum">
 
 [**uiz_removechars**](removechars)  
 [**uiz_getlines**](getlines)  
@@ -316,11 +286,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:question: [**General**](General)
-
-</summary><div class="sum">
+<details>
+ ❓  [**General**](General)
+<div class="sum">
 
 [**uiz_getpos x/y _simple**](getpos_simple)  
 [**uiz_getpos x/y**](getpos)  
@@ -342,11 +310,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:computer: [**Windows (os)**](Windows_os)  
-
-</summary><div class="sum">
+<details>
+💻 [**Windows (os)**](Windows_os)  
+<div class="sum">
 
 [**uiz_window_center**](window_center)  
 [**uiz_resetwindowsize**](resetwindowsize)  
@@ -355,11 +321,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:family: [**Parent**](Parent)
-
-</summary><div class="sum">
+<details>
+👪 [**Parent**](Parent)
+<div class="sum">
 
 [**uiz_children_adopt**](children_adopt)  
 [**uiz_hasparentinchain**](hasparentinchain)  
@@ -369,11 +333,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:pencil2: [**Draw**](Draw)  
-
-</summary><div class="sum">
+<details>
+✏️ [**Draw**](Draw)  
+<div class="sum">
 
 [**draw_sprite_points**](draw_sprite_points)  
 [**uiz_htmltocolor**](uiz_htmltocolor)  
@@ -398,11 +360,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:milky_way: [**Sprite_animation_button**](Sprite_animation_button)  
-
-</summary><div class="sum">
+<details>
+🌌 [**Sprite_animation_button**](Sprite_animation_button)  
+<div class="sum">
 
 [**uiz_spriteanimationbutton_setvalue**](spriteanimationbutton_setvalue)  
 [**uiz_spriteanimationbutton_getintervalue_animation**](uiz_spriteanimationbutton_getintervalue_animation)  
@@ -412,11 +372,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:triangular_flag_on_post: [**Popup**](Popup)  
-
-</summary><div class="sum">
+<details>
+ 🚩 [**Popup**](Popup)  
+<div class="sum">
 
 [**uiz_popup_yesno**](popup_yesno)  
 [**uiz_popup_string**](popup_string)  
@@ -425,11 +383,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:open_file_folder: [**Files**](Files)  
-
-</summary><div class="sum">
+<details>
+📂 [**Files**](Files)  
+<div class="sum">
 
 [**uiz_fixfilename**](fixfilename)  
 [**uiz_checkpath**](checkpath)  
@@ -438,11 +394,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:bookmark_tabs: [**Stringbox**](Stringbox)  
-
-</summary><div class="sum">
+<details>
+📑 [**Stringbox**](Stringbox)  
+<div class="sum">
 
 [**uiz_stringbox_setvalue**](stringbox_setvalue)  
 [**uiz_stringbox_getselectionstring**](stringbox_getselectionstring)
@@ -450,11 +404,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:card_index: [**Frameset**](Frameset)
-
-</summary><div class="sum">
+<details>
+📇 [**Frameset**](Frameset)
+<div class="sum">
 
 [**Framesets in general**](frameset)  
 [**uiz_framedivision_part**](framedivision_part)  
@@ -471,11 +423,9 @@
 </div>
 </details>
 
-<details><summary>
-
-:card_index: [**Grid**](Grid)  
-
-</summary><div class="sum">
+<details>
+📇 [**Grid**](Grid)  
+<div class="sum">
 
 [**uiz_grid_cells w/h**](uiz_grid_cells)  
 [**uiz_setgrid_custom**](setgrid_custom)  
