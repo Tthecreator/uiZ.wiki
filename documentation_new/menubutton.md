@@ -16,7 +16,7 @@ Can draw some optional text
 -text[""]: What text to draw. Leave this empty if you don't want text.<br>
 -menutemplate[-1]: Give a script which can act to change the style of the mousemenu if you desire this. One argument will be passed which is the instance id of the menuobject. Leave at -1 for no script and the default look of the mousemenu.<br>
 <br><br>
-<i>This object has a background, and all it's associated variables about which you can learn more <a href="backgrounds.htm">here</a><br>
+<i>This object has a background, and all it's associated variables about which you can learn more <a href="backgrounds.md">here</a><br>
 These default values are used in this object:</i>
 texturescript=uiz_back_sprite<br>
 texturescript_over=-1<br>

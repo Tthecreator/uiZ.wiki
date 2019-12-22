@@ -42,11 +42,11 @@ This script needs to be called every step while the mouse should be frozen, and 
 </b><br>
 Uiz sometime needs to change the mouse to something like a hand when the mouse hovers over a button.<br>
 However, in your game you might have different sprites for your mouse. <br>
-Therefore the script <a href="set_cursor.htm">uiz_set_cursor(constant)</a> was made.<br>
+Therefore the script <a href="set_cursor.md">uiz_set_cursor(constant)</a> was made.<br>
 It takes the same constants as  "window_set_cursor" (refer to game maker manual).<br>
 You can set a type of sprite for each constants using: global.uiz_cr_constanct_name.<br>
 Uiz reset the mouse to cr_default in the beginning of every step.<br>
-See <a href="set_cursor.htm">uiz_set_cursor(constant)</a> for more info.<br>
+See <a href="set_cursor.md">uiz_set_cursor(constant)</a> for more info.<br>
 </p>
 </BODY>
 </HTML>

@@ -32,9 +32,9 @@ Because of this, you will need some extra code that recreates frames that have b
 -linearvalue: How far the switch animation is activated. Ranges from 0 to 1.<br>
 </p>
 <p><b>Functions</b><br>
--<a href="sliderstruct_docheck.htm">uiz_sliderstruct_docheck(instance id)</a>
--<a href="sliderstruct_getnewframe.htm">uiz_sliderstruct_getnewframe(instance id)</a>
--<a href="sliderstruct_setframe.htm">uiz_sliderstruct_setframe(instance id, new frame number)</a>
+-<a href="sliderstruct_docheck.md">uiz_sliderstruct_docheck(instance id)</a>
+-<a href="sliderstruct_getnewframe.md">uiz_sliderstruct_getnewframe(instance id)</a>
+-<a href="sliderstruct_setframe.md">uiz_sliderstruct_setframe(instance id, new frame number)</a>
 -uiz_sliderstruct_setanimation(instanceid,animation[uiz_exponential_inout],time[0.25])<br>
 -uiz_sliderstruct_setorientation(instanceid,horizonal[true])<br>
 -uiz_sliderstruct_setmouse(instanceid,mouseslide[true],slideonwholeframe[false],slidesize[0.3],slidesizetype[dp],slidedist[1],slidedisttype[dp])<br>

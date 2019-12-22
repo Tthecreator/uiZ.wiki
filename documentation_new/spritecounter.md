@@ -10,7 +10,7 @@ Your sprite needs to have 10 images where image 0 contains a 0 and image 9 conta
 -sprite[spr_uiZ_win31_counter]: What sprite to use.<br>
 -value[0]: The value on the display.<br>
 -color[c_white]: The color blend of the sprite(s).<br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Readable variables
 </b><br>

@@ -3,7 +3,7 @@
 </b><br>
 Spawns in a obj_uiZ_mousemenu object and destroys any that already exist.<br>
 If have argument 3 or higher filled in you will NEED to fill everything up until argument6 (openingtime).<br>
-Some optional arguments of this object look like those of the <a href="setopeninganimation.htm">uiz_setopeninganimation</a> function.<br>
+Some optional arguments of this object look like those of the <a href="setopeninganimation.md">uiz_setopeninganimation</a> function.<br>
 0-ds_list: A ds list containing all items that should be inside the menu.<br>
 1-destroylist: Boolean value whether the given ds list(s) should be automatically destroyed when the mousemenu get destroyed.<br>
 2-actionlist: A ds list containing scripts that should be executed when pressing an item on the menu. Leave this at -1 or empty if you don't want this.<br>

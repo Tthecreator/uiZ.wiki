@@ -14,7 +14,7 @@ A uiz background will be drawn behind the text.<br>
 -halign[fa_left]: How to draw the text. A halign of fa_left means that the object will be on the left side of the object, fa_middle/center means the text is centered on the middle of the object and fa_right means that the object will be drawn from the right of the object.<br>
 -valign[fa_left]: How to draw the text. A halign of fa_top means that the object will be on the top side of the object, fa_middle/center means the text is centered on the middle of the object and fa_bottom means that the object will be drawn from the bottom of the object.<br>
 -font[-1]: the font to use, a value of -1 means font will be ignored.<br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Readable variables
 </b><br>

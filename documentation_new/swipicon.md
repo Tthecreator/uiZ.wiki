@@ -40,7 +40,7 @@ a.posvalh=0.5;<br>
 -textselectcolor[c_black]: The color of the text when the icon is selected.<br>
 -font[-1]: What font to use for the text. If -1 is used then the font is ignored.<br>
 -keepinsidemode[1]: The mode to use to contain the icon: 0 for free swiping even outside the parent's area. 1 for containing the icon inside the whole parent. 2 for containing the icon inside the visible parts of the parent.(So disallow placement in parts where the parent is outside the parent's parent.)<br>
-<i>This object has a background, and all it's associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all it's associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 These background values are different from the default:<br>
 -margin_normal[1];
 -color_out[c_blue];

@@ -5,7 +5,7 @@
 This is a simple android style tab slider.<br>
 It has a little bar on the bottom showing what tab is selected.<br>
 Only works horizontally.<br>
-Can be combined with a <a href="sliderstruct.htm">obj_uiZ_sliderstruct</a>.<br>
+Can be combined with a <a href="sliderstruct.md">obj_uiZ_sliderstruct</a>.<br>
 This object doesn't have any type of background meaning that it is fully opaque in some places.<br>
 </p>
 <p><b>Settings
@@ -33,7 +33,7 @@ This object doesn't have any type of background meaning that it is fully opaque 
 -updated: When a tab has been clicked.<br>
 </p>
 <p><b>Functions</b><br>
--<a href="tabslider_setvalue.htm">uiz_tabslider_setvalue(instance id,newvalue,[optional inanimation],[optional isdragging])</a>
+-<a href="tabslider_setvalue.md">uiz_tabslider_setvalue(instance id,newvalue,[optional inanimation],[optional isdragging])</a>
 -uiz_tabslider_settablist(instanceid,ds list[-1])<br>
 -uiz_tabslider_settextsettings(instanceid,color[c_black],font[-1],halign[fa_center],valign[fa_center])<br>
 -uiz_tabslider_setanimation(instanceid,place[uiz_circular_in],width[uiz_spring],time[0.25])<br>

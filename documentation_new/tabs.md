@@ -12,7 +12,7 @@ Every tab get's it's own background.<br>
 -halign[fa_left]: Horizontal text alignment inside the tabs.<br>
 -font[-1]: What font to use for the text. Values of -1 will be ignored.<br>
 <br><br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Readable variables
 </b><br>

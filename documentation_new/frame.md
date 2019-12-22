@@ -30,7 +30,7 @@ This object also react slightly different to the global mouse variables as other
 -autoupdatescrollx[false]: Whether to automatically check the amount that the frame is able to scroll horizontally every step. If this is false you will need to "fix" the frame once after changing any object (or a set of objects at once) in the frame.<br>
 -scrollbarsize[0.2]: The size both horizontal and vertical bars should be.<br>
 -scrollbarsizetype[dp]: The size type both horizontal and vertical bars should be.<br>
--scrollbarsprite[spr_uiZ_scrollbar]: The sprite to use for the scrollbar. (See <a href="scrollbar.htm">obj_uiZ_scrollbar</a> for more information.)
+-scrollbarsprite[spr_uiZ_scrollbar]: The sprite to use for the scrollbar. (See <a href="scrollbar.md">obj_uiZ_scrollbar</a> for more information.)
 -scrollbarcolor[c_white]: which color blend the sprite should get.(may not apply to all parts)<br>
 -scrollbacktexturemode[uiz_texturemode_fill]: How sprites should be stretched/tiled. You can choose the constants: uiz_texturemode_fill, uiz_texturemode_fill_edgeless, uiz_texturemode_tile, uiz_texturemode_tilefit.<br>
 

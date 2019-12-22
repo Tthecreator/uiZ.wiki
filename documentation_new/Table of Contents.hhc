@@ -10,47 +10,47 @@
 <UL>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="Welcome">
-		<param name="Local" value="main.htm">
+		<param name="Local" value="main.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="Contact Me">
-		<param name="Local" value="contact.htm">
+		<param name="Local" value="contact.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="built in object-variables and functions">
-		<param name="Local" value="builtinvariables.htm">
+		<param name="Local" value="builtinvariables.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="posinframe x/y">
-		<param name="Local" value="posinframe.htm">
+		<param name="Local" value="posinframe.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="posval w/h type">
-		<param name="Local" value="posvaltype.htm">
+		<param name="Local" value="posvaltype.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="uiz_c">
-		<param name="Local" value="uiz_c.htm">
+		<param name="Local" value="uiz_c.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="Game Maker Studio 2.x Importing">
-		<param name="Local" value="import.htm">
+		<param name="Local" value="import.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="Containment in general">
-		<param name="Local" value="containment.htm">
+		<param name="Local" value="containment.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="uiz_pxtoval x/y">
-		<param name="Local" value="pxtoval.htm">
+		<param name="Local" value="pxtoval.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="Tips for color palettes">
-		<param name="Local" value="colortips.htm">
+		<param name="Local" value="colortips.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="Texture modes">
-		<param name="Local" value="texturemodes.htm">
+		<param name="Local" value="texturemodes.md">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="templates">
@@ -58,15 +58,15 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_template">
-			<param name="Local" value="template.htm">
+			<param name="Local" value="template.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_template_mouse">
-			<param name="Local" value="template_mouse.htm">
+			<param name="Local" value="template_mouse.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_template_tiles">
-			<param name="Local" value="obj_uiZ_template_tiles.htm">
+			<param name="Local" value="obj_uiZ_template_tiles.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -75,35 +75,35 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getpositionvalue">
-			<param name="Local" value="getpositionvalue.htm">
+			<param name="Local" value="getpositionvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getpositionvalue_range">
-			<param name="Local" value="getpositionvalue_range.htm">
+			<param name="Local" value="getpositionvalue_range.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getpositionvalue_margins">
-			<param name="Local" value="getpositionvalue_margins.htm">
+			<param name="Local" value="getpositionvalue_margins.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getpositionvalue_marginrange">
-			<param name="Local" value="getpositionvalue_marginrange.htm">
+			<param name="Local" value="getpositionvalue_marginrange.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getdivisionmiddles">
-			<param name="Local" value="getdivisionframes.htm">
+			<param name="Local" value="getdivisionframes.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getdivisionmiddles_range">
-			<param name="Local" value="getdivisionframes_range.htm">
+			<param name="Local" value="getdivisionframes_range.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getdivisionmiddles_margin">
-			<param name="Local" value="getdivisionframes_margin.htm">
+			<param name="Local" value="getdivisionframes_margin.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getdivisionmiddles_marginrange">
-			<param name="Local" value="getdivisionframes_marginrange.htm">
+			<param name="Local" value="getdivisionframes_marginrange.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -112,19 +112,19 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="Object background &amp; stitching">
-			<param name="Local" value="backgrounds.htm">
+			<param name="Local" value="backgrounds.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="back scripts with extra prefixes">
-			<param name="Local" value="backprefix.htm">
+			<param name="Local" value="backprefix.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_back_at">
-			<param name="Local" value="back_at.htm">
+			<param name="Local" value="back_at.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_back">
-			<param name="Local" value="back.htm">
+			<param name="Local" value="back.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -133,31 +133,31 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_functionbar_additem">
-			<param name="Local" value="functionbar_additem.htm">
+			<param name="Local" value="functionbar_additem.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_functionbar_setcolor_fortext">
-			<param name="Local" value="functionbar_setcolor_fortext.htm">
+			<param name="Local" value="functionbar_setcolor_fortext.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_functionbar_setenabled_fortext">
-			<param name="Local" value="functionbar_setenabled_fortext.htm">
+			<param name="Local" value="functionbar_setenabled_fortext.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_functionbar_setmenu_fortext">
-			<param name="Local" value="functionbar_setmenu_fortext.htm">
+			<param name="Local" value="functionbar_setmenu_fortext.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_functionbar_setclicked_fortext">
-			<param name="Local" value="functionbar_setclicked_fortext.htm">
+			<param name="Local" value="functionbar_setclicked_fortext.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_functionbar_setsprite_fortext">
-			<param name="Local" value="functionbar_setsprite_fortext.htm">
+			<param name="Local" value="functionbar_setsprite_fortext.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_functionbar_settext_fortext">
-			<param name="Local" value="functionbar_settext_fortext.htm">
+			<param name="Local" value="functionbar_settext_fortext.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -166,195 +166,195 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_3waybutton">
-			<param name="Local" value="3waybutton.htm">
+			<param name="Local" value="3waybutton.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_button">
-			<param name="Local" value="button.htm">
+			<param name="Local" value="button.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_checkbox">
-			<param name="Local" value="checkbox.htm">
+			<param name="Local" value="checkbox.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_clock">
-			<param name="Local" value="clock.htm">
+			<param name="Local" value="clock.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_colorbox">
-			<param name="Local" value="colorbox.htm">
+			<param name="Local" value="colorbox.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_cover">
-			<param name="Local" value="cover.htm">
+			<param name="Local" value="cover.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_drawdslist">
-			<param name="Local" value="drawdslist.htm">
+			<param name="Local" value="drawdslist.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_drawloadingcirc">
-			<param name="Local" value="drawloadingcirc.htm">
+			<param name="Local" value="drawloadingcirc.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_drawsprite">
-			<param name="Local" value="drawsprite.htm">
+			<param name="Local" value="drawsprite.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_drawtext">
-			<param name="Local" value="drawtext.htm">
+			<param name="Local" value="drawtext.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_drawtextlines">
-			<param name="Local" value="drawtextlines.htm">
+			<param name="Local" value="drawtextlines.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_dropdown">
-			<param name="Local" value="dropdown.htm">
+			<param name="Local" value="dropdown.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_easybutton">
-			<param name="Local" value="easybutton.htm">
+			<param name="Local" value="easybutton.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_frame">
-			<param name="Local" value="frame.htm">
+			<param name="Local" value="frame.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_framescrollbar">
-			<param name="Local" value="framescrollbar.htm">
+			<param name="Local" value="framescrollbar.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_functionbar">
-			<param name="Local" value="functionbar.htm">
+			<param name="Local" value="functionbar.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_gradientsquare">
-			<param name="Local" value="gradientsquare.htm">
+			<param name="Local" value="gradientsquare.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_gradientroundrect">
-			<param name="Local" value="gradientroundrect.htm">
+			<param name="Local" value="gradientroundrect.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_gridlist">
-			<param name="Local" value="gridlist.htm">
+			<param name="Local" value="gridlist.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_huesquare">
-			<param name="Local" value="huequare.htm">
+			<param name="Local" value="huequare.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_loadingbar">
-			<param name="Local" value="loadingbar.htm">
+			<param name="Local" value="loadingbar.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_menubutton">
-			<param name="Local" value="menubutton.htm">
+			<param name="Local" value="menubutton.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_mouseband">
-			<param name="Local" value="mouseband.htm">
+			<param name="Local" value="mouseband.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_mousemenu">
-			<param name="Local" value="mousemenu.htm">
+			<param name="Local" value="mousemenu.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_radiobox">
-			<param name="Local" value="obj_uiZ_radiobox.htm">
+			<param name="Local" value="obj_uiZ_radiobox.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_rotator">
-			<param name="Local" value="rotator.htm">
+			<param name="Local" value="rotator.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_slider">
-			<param name="Local" value="slider.htm">
+			<param name="Local" value="slider.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_scrollbar">
-			<param name="Local" value="scrollbar.htm">
+			<param name="Local" value="scrollbar.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_slider_2col">
-			<param name="Local" value="slider_2col.htm">
+			<param name="Local" value="slider_2col.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_slickslider">
-			<param name="Local" value="slickslider.htm">
+			<param name="Local" value="slickslider.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_slideframe">
-			<param name="Local" value="sliderframe.htm">
+			<param name="Local" value="sliderframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_sprbutton">
-			<param name="Local" value="sprbutton.htm">
+			<param name="Local" value="sprbutton.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_spriteanimationbutton">
-			<param name="Local" value="spriteanimationbutton.htm">
+			<param name="Local" value="spriteanimationbutton.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_spritecounter">
-			<param name="Local" value="spritecounter.htm">
+			<param name="Local" value="spritecounter.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_stringbox">
-			<param name="Local" value="stringbox.htm">
+			<param name="Local" value="stringbox.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_sliderstruct">
-			<param name="Local" value="sliderstruct.htm">
+			<param name="Local" value="sliderstruct.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_surfacecanvas">
-			<param name="Local" value="surfacecanvas.htm">
+			<param name="Local" value="surfacecanvas.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_square">
-			<param name="Local" value="square.htm">
+			<param name="Local" value="square.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_squarebutton">
-			<param name="Local" value="squarebutton.htm">
+			<param name="Local" value="squarebutton.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_swipicon">
-			<param name="Local" value="swipicon.htm">
+			<param name="Local" value="swipicon.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_switch">
-			<param name="Local" value="switch.htm">
+			<param name="Local" value="switch.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_tabslider">
-			<param name="Local" value="tabslider.htm">
+			<param name="Local" value="tabslider.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_tabs">
-			<param name="Local" value="tabs.htm">
+			<param name="Local" value="tabs.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_treelist">
-			<param name="Local" value="treelist.htm">
+			<param name="Local" value="treelist.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_text">
-			<param name="Local" value="text.htm">
+			<param name="Local" value="text.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_text_background">
-			<param name="Local" value="text_background.htm">
+			<param name="Local" value="text_background.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_textarea">
-			<param name="Local" value="textarea.htm">
+			<param name="Local" value="textarea.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="obj_uiZ_valuebox">
-			<param name="Local" value="valuebox.htm">
+			<param name="Local" value="valuebox.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -363,79 +363,79 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_frame_disablescroll_x/y">
-			<param name="Local" value="frame_disablescroll.htm">
+			<param name="Local" value="frame_disablescroll.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_tabslider_setvalue">
-			<param name="Local" value="tabslider_setvalue.htm">
+			<param name="Local" value="tabslider_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_sliderstruct_getnewframe">
-			<param name="Local" value="sliderstruct_getnewframe.htm">
+			<param name="Local" value="sliderstruct_getnewframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_sliderframe_setvalue">
-			<param name="Local" value="sliderframe_setvalue.htm">
+			<param name="Local" value="sliderframe_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_dropdown_setvalue_listpos">
-			<param name="Local" value="dropdown_setvalue_listpos.htm">
+			<param name="Local" value="dropdown_setvalue_listpos.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_dropdown_setvalue">
-			<param name="Local" value="dropdown_setvalue.htm">
+			<param name="Local" value="dropdown_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spriteanimationbutton_getintervalue">
-			<param name="Local" value="uiz_spriteanimationbutton_getintervalue.htm">
+			<param name="Local" value="uiz_spriteanimationbutton_getintervalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spriteanimationbutton_getintervalue_animation">
-			<param name="Local" value="uiz_spriteanimationbutton_getintervalue_animation.htm">
+			<param name="Local" value="uiz_spriteanimationbutton_getintervalue_animation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spriteanimationbutton_isinanimation">
-			<param name="Local" value="spriteanimationbutton_isinanimation.htm">
+			<param name="Local" value="spriteanimationbutton_isinanimation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getmaxyscrollinframe">
-			<param name="Local" value="getmaxyscrollinframe.htm">
+			<param name="Local" value="getmaxyscrollinframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getmaxxscrollinframe">
-			<param name="Local" value="getmaxxscrollinframe.htm">
+			<param name="Local" value="getmaxxscrollinframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getminxinframe">
-			<param name="Local" value="getminxinframe.htm">
+			<param name="Local" value="getminxinframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_sliderstruct_docheck">
-			<param name="Local" value="sliderstruct_docheck.htm">
+			<param name="Local" value="sliderstruct_docheck.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getmaxxinframe">
-			<param name="Local" value="getmaxxinframe.htm">
+			<param name="Local" value="getmaxxinframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getminyinframe">
-			<param name="Local" value="getminyinframe.htm">
+			<param name="Local" value="getminyinframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getmaxyinframe">
-			<param name="Local" value="getmaxyinframe.htm">
+			<param name="Local" value="getmaxyinframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_slickslider_setvalue">
-			<param name="Local" value="slickslider_setvalue.htm">
+			<param name="Local" value="slickslider_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_slider_setvalue">
-			<param name="Local" value="slider_setvalue.htm">
+			<param name="Local" value="slider_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spawnmousemenu">
-			<param name="Local" value="spawnmousemenui.htm">
+			<param name="Local" value="spawnmousemenui.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -444,23 +444,23 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_setdestroyanimation">
-			<param name="Local" value="setdestroyanimation.htm">
+			<param name="Local" value="setdestroyanimation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_destroyobject_animation_default">
-			<param name="Local" value="destroyobject_animation_default.htm">
+			<param name="Local" value="destroyobject_animation_default.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_destroyobject_notself">
-			<param name="Local" value="destroyobject_notself.htm">
+			<param name="Local" value="destroyobject_notself.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_destroy_animation">
-			<param name="Local" value="destroy_animation.htm">
+			<param name="Local" value="destroy_animation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_destroyobject">
-			<param name="Local" value="destroyobject.htm">
+			<param name="Local" value="destroyobject.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -469,39 +469,39 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_mouse_isonobject_leftcheck">
-			<param name="Local" value="mouse_inonobject_leftcheck.htm">
+			<param name="Local" value="mouse_inonobject_leftcheck.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spawnmousemenu">
-			<param name="Local" value="spawnmousemenui.htm">
+			<param name="Local" value="spawnmousemenui.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_km_setcolor">
-			<param name="Local" value="km_setcolor.htm">
+			<param name="Local" value="km_setcolor.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_km_retval">
-			<param name="Local" value="uiz_km_retval.htm">
+			<param name="Local" value="uiz_km_retval.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_mouse_isonobject_">
-			<param name="Local" value="mouse_inonobject.htm">
+			<param name="Local" value="mouse_inonobject.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_mouse_inonframe_">
-			<param name="Local" value="mouse_isonframe.htm">
+			<param name="Local" value="mouse_isonframe.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_mouse_ison_">
-			<param name="Local" value="mouse_ison.htm">
+			<param name="Local" value="mouse_ison.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="Mouse in general">
-			<param name="Local" value="mouse.htm">
+			<param name="Local" value="mouse.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_set_cursor">
-			<param name="Local" value="set_cursor.htm">
+			<param name="Local" value="set_cursor.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -510,15 +510,15 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_window_create">
-			<param name="Local" value="window_create.htm">
+			<param name="Local" value="window_create.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_window_create_animation">
-			<param name="Local" value="window_create_animation.htm">
+			<param name="Local" value="window_create_animation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="Windows in general">
-			<param name="Local" value="windows.htm">
+			<param name="Local" value="windows.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -527,19 +527,19 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_setopeninganimation">
-			<param name="Local" value="setopeninganimation.htm">
+			<param name="Local" value="setopeninganimation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_animation_objectresize">
-			<param name="Local" value="animation_objectresize.htm">
+			<param name="Local" value="animation_objectresize.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="Advanced animations">
-			<param name="Local" value="animation_advanced.htm">
+			<param name="Local" value="animation_advanced.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="Animations in general">
-			<param name="Local" value="animation.htm">
+			<param name="Local" value="animation.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -548,51 +548,51 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_pxtodp x/y">
-			<param name="Local" value="pxtodp.htm">
+			<param name="Local" value="pxtodp.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getnumbers">
-			<param name="Local" value="getnumbers.htm">
+			<param name="Local" value="getnumbers.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_remdecimal">
-			<param name="Local" value="uiz_remdecimal.htm">
+			<param name="Local" value="uiz_remdecimal.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spaceareas_format_newlist">
-			<param name="Local" value="spaceareas_format_newlist.htm">
+			<param name="Local" value="spaceareas_format_newlist.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spaceareas_format_changelist">
-			<param name="Local" value="spaceareas_format_changelist.htm">
+			<param name="Local" value="spaceareas_format_changelist.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_ds_list_resize">
-			<param name="Local" value="ds_list_resize.htm">
+			<param name="Local" value="ds_list_resize.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_randomcolor">
-			<param name="Local" value="randomcolor.htm">
+			<param name="Local" value="randomcolor.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_sc">
-			<param name="Local" value="sc.htm">
+			<param name="Local" value="sc.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_sign">
-			<param name="Local" value="sign.htm">
+			<param name="Local" value="sign.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_positify">
-			<param name="Local" value="positify.htm">
+			<param name="Local" value="positify.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_generaterandomdigits">
-			<param name="Local" value="generaterandomdigits.htm">
+			<param name="Local" value="generaterandomdigits.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_realgetdecimalpoints">
-			<param name="Local" value="realgetdecimalpoints.htm">
+			<param name="Local" value="realgetdecimalpoints.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -601,87 +601,87 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_removechars">
-			<param name="Local" value="removechars.htm">
+			<param name="Local" value="removechars.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getlines">
-			<param name="Local" value="getlines.htm">
+			<param name="Local" value="getlines.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_gettextlines_contained_infy">
-			<param name="Local" value="gettextlines_contained_infy.htm">
+			<param name="Local" value="gettextlines_contained_infy.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_gettextlines_contained">
-			<param name="Local" value="gettextlines_contained.htm">
+			<param name="Local" value="gettextlines_contained.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_gettext_contained">
-			<param name="Local" value="gettext_contained.htm">
+			<param name="Local" value="gettext_contained.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_stringfind_at">
-			<param name="Local" value="stringfind_at.htm">
+			<param name="Local" value="stringfind_at.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_string_replace">
-			<param name="Local" value="string_replace.htm">
+			<param name="Local" value="string_replace.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_string_copy">
-			<param name="Local" value="string_copy.htm">
+			<param name="Local" value="string_copy.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_returncharaddon">
-			<param name="Local" value="returncharaddon.htm">
+			<param name="Local" value="returncharaddon.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_charcanhaveaddon">
-			<param name="Local" value="charcanhaveaddon.htm">
+			<param name="Local" value="charcanhaveaddon.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_charisnumberortext">
-			<param name="Local" value="charisnumberortext.htm">
+			<param name="Local" value="charisnumberortext.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_removechars_nontextornumber">
-			<param name="Local" value="removechars_nontextornumber.htm">
+			<param name="Local" value="removechars_nontextornumber.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_charisnumber">
-			<param name="Local" value="charisnumber.htm">
+			<param name="Local" value="charisnumber.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getvalidvariablename">
-			<param name="Local" value="getvalidvariablename.htm">
+			<param name="Local" value="getvalidvariablename.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_fromlaststringchars">
-			<param name="Local" value="fromlaststringchars.htm">
+			<param name="Local" value="fromlaststringchars.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_laststringchars">
-			<param name="Local" value="laststringchars.htm">
+			<param name="Local" value="laststringchars.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_string_repeat">
-			<param name="Local" value="string_repeat.htm">
+			<param name="Local" value="string_repeat.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_changechar">
-			<param name="Local" value="changechar.htm">
+			<param name="Local" value="changechar.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_stringfind">
-			<param name="Local" value="stringfind.htm">
+			<param name="Local" value="stringfind.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_removechar">
-			<param name="Local" value="removechar.htm">
+			<param name="Local" value="removechar.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_addchar">
-			<param name="Local" value="addchar.htm">
+			<param name="Local" value="addchar.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -690,15 +690,15 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_beginstep_nomouse">
-			<param name="Local" value="beginstep_nomouse.htm">
+			<param name="Local" value="beginstep_nomouse.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_beginstep">
-			<param name="Local" value="beginstep.htm">
+			<param name="Local" value="beginstep.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_objinit">
-			<param name="Local" value="objinit.htm">
+			<param name="Local" value="objinit.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -707,67 +707,67 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getpos x/y _simple">
-			<param name="Local" value="getpos_simple.htm">
+			<param name="Local" value="getpos_simple.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getpos x/y">
-			<param name="Local" value="getpos.htm">
+			<param name="Local" value="getpos.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_countobjects">
-			<param name="Local" value="countobjects.htm">
+			<param name="Local" value="countobjects.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_ds_list_resize">
-			<param name="Local" value="ds_list_resize.htm">
+			<param name="Local" value="ds_list_resize.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_randomcolor">
-			<param name="Local" value="randomcolor.htm">
+			<param name="Local" value="randomcolor.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="sdbm">
-			<param name="Local" value="sdbm.htm">
+			<param name="Local" value="sdbm.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="dbm">
-			<param name="Local" value="dbm.htm">
+			<param name="Local" value="dbm.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_searchinarray">
-			<param name="Local" value="searchinarray.htm">
+			<param name="Local" value="searchinarray.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_deletefromlists">
-			<param name="Local" value="deletefromlists.htm">
+			<param name="Local" value="deletefromlists.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_destroydslist">
-			<param name="Local" value="destroydslist.htm">
+			<param name="Local" value="destroydslist.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_getpos x/y _self">
-			<param name="Local" value="getpos_self.htm">
+			<param name="Local" value="getpos_self.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_squareinsquare">
-			<param name="Local" value="squareinsquare.htm">
+			<param name="Local" value="squareinsquare.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_keytonumber">
-			<param name="Local" value="keytonumber.htm">
+			<param name="Local" value="keytonumber.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_reversepos">
-			<param name="Local" value="reversepos.htm">
+			<param name="Local" value="reversepos.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_init">
-			<param name="Local" value="init.htm">
+			<param name="Local" value="init.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_postypeisvariable">
-			<param name="Local" value="postypeisvariable.htm">
+			<param name="Local" value="postypeisvariable.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -776,15 +776,15 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_window_center">
-			<param name="Local" value="window_center.htm">
+			<param name="Local" value="window_center.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_resetwindowsize">
-			<param name="Local" value="resetwindowsize.htm">
+			<param name="Local" value="resetwindowsize.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_setwindowsize">
-			<param name="Local" value="setwindowsize.htm">
+			<param name="Local" value="setwindowsize.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -793,19 +793,19 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_children_adopt">
-			<param name="Local" value="children_adopt.htm">
+			<param name="Local" value="children_adopt.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_hasparentinchain">
-			<param name="Local" value="hasparentinchain.htm">
+			<param name="Local" value="hasparentinchain.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_haschild">
-			<param name="Local" value="haschild.htm">
+			<param name="Local" value="haschild.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_setparent">
-			<param name="Local" value="setparent.htm">
+			<param name="Local" value="setparent.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -814,79 +814,79 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="draw_sprite_points">
-			<param name="Local" value="draw_sprite_points.htm">
+			<param name="Local" value="draw_sprite_points.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_htmltocolor">
-			<param name="Local" value="uiz_htmltocolor.htm">
+			<param name="Local" value="uiz_htmltocolor.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_draw_squarebutton_differentmouse">
-			<param name="Local" value="draw_squarebutton_differentmouse.htm">
+			<param name="Local" value="draw_squarebutton_differentmouse.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_draw_sprite_tiles_flippedx">
-			<param name="Local" value="draw_sprite_tiles_flippedx.htm">
+			<param name="Local" value="draw_sprite_tiles_flippedx.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_draw_sprite_tiles_flippedy">
-			<param name="Local" value="draw_sprite_tiles_flippedy.htm">
+			<param name="Local" value="draw_sprite_tiles_flippedy.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_draw_sprite_tiles">
-			<param name="Local" value="draw_sprite_tiles.htm">
+			<param name="Local" value="draw_sprite_tiles.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="draw_debugpoint">
-			<param name="Local" value="draw_debugpoint.htm">
+			<param name="Local" value="draw_debugpoint.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="draw_spritewh">
-			<param name="Local" value="draw_spritewh.htm">
+			<param name="Local" value="draw_spritewh.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="draw_huesquare">
-			<param name="Local" value="draw_huesquare.htm">
+			<param name="Local" value="draw_huesquare.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="draw_square_colour">
-			<param name="Local" value="draw_square_colour.htm">
+			<param name="Local" value="draw_square_colour.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="draw_square">
-			<param name="Local" value="draw_square.htm">
+			<param name="Local" value="draw_square.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_draw_squarebutton_independent">
-			<param name="Local" value="draw_squarebutton_independent.htm">
+			<param name="Local" value="draw_squarebutton_independent.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_draw_squarebutton">
-			<param name="Local" value="draw_squarebutton.htm">
+			<param name="Local" value="draw_squarebutton.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_drawscrollbar_setvalue">
-			<param name="Local" value="drawscrollbar_setvalue.htm">
+			<param name="Local" value="drawscrollbar_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_drawscrollbar_getvalue">
-			<param name="Local" value="drawscrollbar_getvalue.htm">
+			<param name="Local" value="drawscrollbar_getvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_drawscrollbar horizontal/vertical">
-			<param name="Local" value="drawscrollbar.htm">
+			<param name="Local" value="drawscrollbar.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_textmiddle_topleft">
-			<param name="Local" value="textmiddle_topleft.htm">
+			<param name="Local" value="textmiddle_topleft.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_textmiddle">
-			<param name="Local" value="textmiddle.htm">
+			<param name="Local" value="textmiddle.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_drawrectangleedgecolor">
-			<param name="Local" value="drawrectangleedgecolor.htm">
+			<param name="Local" value="drawrectangleedgecolor.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -895,19 +895,19 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spriteanimationbutton_setvalue">
-			<param name="Local" value="spriteanimationbutton_setvalue.htm">
+			<param name="Local" value="spriteanimationbutton_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spriteanimationbutton_getintervalue_animation">
-			<param name="Local" value="uiz_spriteanimationbutton_getintervalue_animation.htm">
+			<param name="Local" value="uiz_spriteanimationbutton_getintervalue_animation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spriteanimationbutton_getintervalue">
-			<param name="Local" value="uiz_spriteanimationbutton_getintervalue.htm">
+			<param name="Local" value="uiz_spriteanimationbutton_getintervalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_spriteanimationbutton_isinanimation">
-			<param name="Local" value="spriteanimationbutton_isinanimation.htm">
+			<param name="Local" value="spriteanimationbutton_isinanimation.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -916,15 +916,15 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_popup_yesno">
-			<param name="Local" value="popup_yesno.htm">
+			<param name="Local" value="popup_yesno.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_popup_string">
-			<param name="Local" value="popup_string.htm">
+			<param name="Local" value="popup_string.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_popup_ok">
-			<param name="Local" value="popup_ok.htm">
+			<param name="Local" value="popup_ok.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -933,15 +933,15 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_fixfilename">
-			<param name="Local" value="fixfilename.htm">
+			<param name="Local" value="fixfilename.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_checkpath">
-			<param name="Local" value="checkpath.htm">
+			<param name="Local" value="checkpath.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_fixpath">
-			<param name="Local" value="fixpath.htm">
+			<param name="Local" value="fixpath.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -950,11 +950,11 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_stringbox_setvalue">
-			<param name="Local" value="stringbox_setvalue.htm">
+			<param name="Local" value="stringbox_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_stringbox_getselectionstring">
-			<param name="Local" value="stringbox_getselectionstring.htm">
+			<param name="Local" value="stringbox_getselectionstring.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -963,47 +963,47 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="Framesets in general">
-			<param name="Local" value="frameset.htm">
+			<param name="Local" value="frameset.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_framedivision_part">
-			<param name="Local" value="framedivision_part.htm">
+			<param name="Local" value="framedivision_part.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_ispartofframeset">
-			<param name="Local" value="ispartofframeset.htm">
+			<param name="Local" value="ispartofframeset.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_frameset_switch">
-			<param name="Local" value="frameset_switch.htm">
+			<param name="Local" value="frameset_switch.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_framedivisionsetdivisions">
-			<param name="Local" value="framedivisionsetdivisions.htm">
+			<param name="Local" value="framedivisionsetdivisions.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_framedivisionsetvalue">
-			<param name="Local" value="framedivisionsetvalue.htm">
+			<param name="Local" value="framedivisionsetvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_frameset_create">
-			<param name="Local" value="frameset_create.htm">
+			<param name="Local" value="frameset_create.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_framedivision horizontal/vertical">
-			<param name="Local" value="framedivision.htm">
+			<param name="Local" value="framedivision.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_framesetfix horizontal/vertical">
-			<param name="Local" value="framesetfix.htm">
+			<param name="Local" value="framesetfix.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_framesetundivide">
-			<param name="Local" value="framesetundivide.htm">
+			<param name="Local" value="framesetundivide.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_frameset_getobject">
-			<param name="Local" value="frameset_getobject.htm">
+			<param name="Local" value="frameset_getobject.md">
 			</OBJECT>
 	</UL>
 	<LI> <OBJECT type="text/sitemap">
@@ -1012,55 +1012,55 @@
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_grid_cells w/h">
-			<param name="Local" value="uiz_grid_cells.htm">
+			<param name="Local" value="uiz_grid_cells.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_setgrid_custom">
-			<param name="Local" value="setgrid_custom.htm">
+			<param name="Local" value="setgrid_custom.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_setgridobject">
-			<param name="Local" value="setgridobject.htm">
+			<param name="Local" value="setgridobject.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_setgridframes">
-			<param name="Local" value="setgridframes.htm">
+			<param name="Local" value="setgridframes.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_grid_getminwidth">
-			<param name="Local" value="grid_getminwidth.htm">
+			<param name="Local" value="grid_getminwidth.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_grid_getminheight">
-			<param name="Local" value="grid_getminheight.htm">
+			<param name="Local" value="grid_getminheight.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="Grids in general">
-			<param name="Local" value="grids.htm">
+			<param name="Local" value="grids.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_grid_add row/col">
-			<param name="Local" value="grid_add.htm">
+			<param name="Local" value="grid_add.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_grid_create">
-			<param name="Local" value="grid_create.htm">
+			<param name="Local" value="grid_create.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_gridobject">
-			<param name="Local" value="gridobject.htm">
+			<param name="Local" value="gridobject.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_combinegridcells">
-			<param name="Local" value="combinegridcells.htm">
+			<param name="Local" value="combinegridcells.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_gridsize_ row/col">
-			<param name="Local" value="gridsize.htm">
+			<param name="Local" value="gridsize.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
 			<param name="Name" value="uiz_resizegrid row/col frames">
-			<param name="Local" value="uiz_resizegridframes.htm">
+			<param name="Local" value="uiz_resizegridframes.md">
 			</OBJECT>
 	</UL>
 </UL>

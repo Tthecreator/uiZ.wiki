@@ -25,7 +25,7 @@ The selection circle in the middle will be drawn using draw_circle().<br>
 -spriteoncolor[c_white]: The color blend of the sprite when the mouse hovers over it.<br>
 -spriteincolor[c_white]: The color blend of the sprite when the mouse is pressing it.<br>
 <br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 <br>
 </p>
 <p><b>Functions

@@ -77,7 +77,7 @@ See uiz>uiz_designer>xml parser>.... for more functions concerning xml. These fu
 -kmouseover: The state of the mouse.<br>
 -selectxml: The reference to/position of the selected item inside the xml structure.<br>
 -update: When an item is selected.<br>
--scroll: Scroll value, see <a href="scrollbar.htm">obj_uiZ_scrollbar</a> for information on how to read this variable.<br>
+-scroll: Scroll value, see <a href="scrollbar.md">obj_uiZ_scrollbar</a> for information on how to read this variable.<br>
 </p>
 <p><b>XML customizability
 </b><br>

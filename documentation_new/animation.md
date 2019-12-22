@@ -37,7 +37,7 @@ Here is a list of all constants:
 <tr><td>uiz_acceldecel</td><td><img src="animations/acceldecel.png"></td></tr>
 
 <tr><td>uiz_bounce_</td><td>The following bouncing animations can have the amount of bounces specified.<br>
-Please refer to: <a href="animation_bakeargument.htm">uiz_animation_bakeargument(animation,argument)</a><br>
+Please refer to: <a href="animation_bakeargument.md">uiz_animation_bakeargument(animation,argument)</a><br>
 The default number of bounces is 3.</td></tr>
 <tr><td>uiz_bounce_in</td><td><img src="animations/bounce_in.png"></td></tr>
 <tr><td>uiz_bounce_out</td><td><img src="animations/bounce_out.png"></td></tr>

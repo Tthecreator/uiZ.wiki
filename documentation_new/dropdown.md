@@ -31,7 +31,7 @@ This requires a ds_list to be used, which cannot be set trough the designer and 
 -mousefont[-1]: the font to use inside the mouse menu, a value of -1 means font will be ignored.<br>
 -mousetextcolor[c_black]: The color of the text inside the mouse menu.<br>
 <br><br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Readable variables
 </b><br>

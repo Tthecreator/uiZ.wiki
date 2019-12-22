@@ -38,7 +38,7 @@ For this you can use these variables:<br>
 -enablescroll[true]: Whether to enable scrolling.<br>
 -scrollbarsize[0.2]: The size of the scrollbar.<br>
 -scrollbarsizetype[dp]: The type of size of the scrollbar.<br>
--scrollbarsprite[spr_uiZ_scrollbar]: which sprite to use. The sprite should follow a few rules, listen on <a href="scrollbar.htm">this</a> page.
+-scrollbarsprite[spr_uiZ_scrollbar]: which sprite to use. The sprite should follow a few rules, listen on <a href="scrollbar.md">this</a> page.
 -scrollbarcolor[c_white]: which color blend the sprite of the scrollbar should get.(may not apply to all parts)<br>
 -scrollbacktexturemode[uiz_texturemode_fill]: How sprites should be stretched/tiled. You can choose the constants: uiz_texturemode_fill, uiz_texturemode_fill_edgeless, uiz_texturemode_tile, uiz_texturemode_tilefit.<br>
 

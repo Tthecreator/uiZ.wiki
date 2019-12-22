@@ -25,7 +25,7 @@ All the animation can be set to uiz_zero to give the pointers a sudden "jump" in
 -houranimation[uiz_straight]: The animation the hourpointer has between 2 hours.<br>
 
 <br><br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Functions
 </b><br>

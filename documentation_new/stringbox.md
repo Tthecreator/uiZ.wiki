@@ -3,7 +3,7 @@
 </b><br>
 A nice little input box for strings.<br>
 When typing there will be a "|" character on the place the user is typing at with a breathing effect defined by you.<br>
-This object has some custom <a href="backgrounds.htm">background</a> code, making all the _in variables activated when the user is typing inside the stringbox.
+This object has some custom <a href="backgrounds.md">background</a> code, making all the _in variables activated when the user is typing inside the stringbox.
 </p>
 <p><b>Settings
 </b><br>
@@ -20,7 +20,7 @@ This object has some custom <a href="backgrounds.htm">background</a> code, makin
 -maxlength[0]: How many characters are allowed in the stringbox. A value of 0 means infinite characters.
 -messagetext["Enter a value"]: Will be what's shown in the messagebox when you are on a platform which doesn't support a keyboard.
 <br><br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Functions
 </b><br>

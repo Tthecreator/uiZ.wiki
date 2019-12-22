@@ -17,7 +17,7 @@ The checkmark will be drawn by using a primitive unless a sprite is set.<br>
 -spritecolor[c_white]: The color blend of the sprite by default.<br>
 -spriteoncolor[c_white]: The color blend of the sprite when the mouse hovers over it.<br>
 -spriteincolor[c_white]: The color blend of the sprite when the mouse is pressing it.<br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Readable variables
 </b><br>

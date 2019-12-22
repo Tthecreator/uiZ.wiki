@@ -29,7 +29,7 @@ It is your responsibility to manage the ds list, DONT FORGET TO DESTROY THE DS_L
 -textcolor[c_black]: The color of the text.<br>
 -textcolordisabled[c_ltgray]: The color of the text when an item is disabled.<br>
 <br><br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Backgrounds
 </b><br>

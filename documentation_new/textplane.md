@@ -11,7 +11,7 @@ Will draw a vertical only scrollbar when there isn't enough space for all text t
 -value[""]: What the text inside the box should be.<br>
 -textcolor[c_black]: The color of the text.<br>
 -selectbackcolor[c_blue]: The color of the selection indication.<br>
-(For more information on the upcoming vars, look into <a href="drawscrollbar.htm">scrollbars</a>):<br>
+(For more information on the upcoming vars, look into <a href="drawscrollbar.md">scrollbars</a>):<br>
 -scrollbarsize[0.15]: The width of the scroll bar (if necessary).<br>
 -scrollbarsizetype[dp]: The type of the width of the scroll bar.<br>
 -scrollbarsprite[spr_uiZ_scrollbar]: The sprite to use for the scroll bar.<br>

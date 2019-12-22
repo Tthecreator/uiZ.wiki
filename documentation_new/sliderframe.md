@@ -1,7 +1,7 @@
 
 <p><b>obj_uiZ_slideframe
 </b><br>
-This is an advanced version of the <a href="frame.htm">obj_uiZ_frame</a> object.<br>
+This is an advanced version of the <a href="frame.md">obj_uiZ_frame</a> object.<br>
 
 It is made to give structure to your ui objects, by giving the ability to "slide" the frame from a corner.<br>
 This object has some strict requirements of how it should be set up. It should follow these rules:<br>
@@ -42,7 +42,7 @@ This object also react slightly different to the global mouse variables as other
 </p>
 <p><b>Scripts
 </b><br>
--<a href="sliderframe_setvalue.htm">uiz_sliderframe_setvalue(instance id,boolean value)</a>
+-<a href="sliderframe_setvalue.md">uiz_sliderframe_setvalue(instance id,boolean value)</a>
 -uiz_slickslider_setmark(instanceid,mark[false],color[random color])<br>
 -uiz_slickslider_setdebugmark(instanceid,debugmark[false])<br>
 -uiz_slickslider_setmenubutton(instanceid,spriteanimationbutton instance id[0])<br>

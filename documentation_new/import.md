@@ -1,7 +1,7 @@
 
 This asset is build upon gms1.x and not natively compatible with the new depth system of gms2.x.<br>
 To fix this, you will have to take a few steps.<br>
-If you do find any problems with gms2.x that don't occur in gms1.x please <a href="contact.htm">report them to me</a>.<br>
+If you do find any problems with gms2.x that don't occur in gms1.x please <a href="contact.md">report them to me</a>.<br>
 <br>
 <br>
 Step 1. Import uiZ into your project. This can be done trough importing assets or importing a game maker studio 1.x project.<br>

@@ -17,7 +17,7 @@ This does mean that YOUR OBJECT CAN'T BE SQUARE, IT HAS TO BE A RECTANGLE.<br>
 -spriteincolor[c_white]: The color blend of the sprite when the mouse is pressing it. Also the color of the circle when sprite=-1.<br>
 -knobsize[0.7]: The size of the know relative to the width or height (the smallest out of these 2 will be used). Diameter=min(width,height)*knobsize. Also applies to both the circle-drawn knob and the sprite knob.<br>
 <br>
-<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 -texturescript[uiz_back_spritestitch_4way_plus]<br>
 -sprite_normal[spr_uiZ_4way]<br>
 -color_normal[c_white]<br>

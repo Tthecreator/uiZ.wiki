@@ -45,7 +45,7 @@ If you put a real number 0 inside a cell, then it won't draw anything there. And
 &#09;-2: A single row will be selected.<br>
 &#09;-3: A single column will be selected.<br>
 -keepselected[false]: Whether to keep the selection from selectionmode selected. The clickedx/y variables will still work if this is disabled.<br>
-<i>This object has a background, and all it's associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background, and all it's associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Functions
 </b><br>

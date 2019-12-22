@@ -4,7 +4,7 @@
 A simple way of creating user input.<br>
 It gives you a value from 0 to 1 of how far the pointer of the slider has gone to the right.<br> Object is a horizontal object.
 <br>
-Looks a little bit better than the obj_uiZ_slider, as it doesn't use a square gradient but rather a small line with a pointer on it, which is a <a href="backgrounds.htm">background</a> .<br> Setting/changin the background will thus only affect the knob on the slider.<br>
+Looks a little bit better than the obj_uiZ_slider, as it doesn't use a square gradient but rather a small line with a pointer on it, which is a <a href="backgrounds.md">background</a> .<br> Setting/changin the background will thus only affect the knob on the slider.<br>
 </p>
 <p><b>Settings
 </b><br>
@@ -19,7 +19,7 @@ Looks a little bit better than the obj_uiZ_slider, as it doesn't use a square gr
 -animation[uiz_acceldecel] The animation which plays when you click somewhere on the line.<br>
 -animationtime[0.5] The time in seconds the animation takes.
 <br><br>
-<i>This object has a background (although slider exclusive), and all its associated variables about which you can learn more <a href="backgrounds.htm">here</a></i>
+<i>This object has a background (although slider exclusive), and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 </p>
 <p><b>Readable variables
 </b><br>
@@ -29,7 +29,7 @@ Looks a little bit better than the obj_uiZ_slider, as it doesn't use a square gr
 </p>
 <p><b>Functions:
 </b><br>
--<a href="slickslider_setvalue.htm">uiz_slickslider_setvalue</a>(id,value from 0 to 1).<br>
+-<a href="slickslider_setvalue.md">uiz_slickslider_setvalue</a>(id,value from 0 to 1).<br>
 -uiz_slickslider_setlinethickness(instanceid,thickness[3],type[px])<br>
 -uiz_slickslider_setsliderthickness(instanceid,thickness[3],type[px])<br>
 -uiz_slickslider_setmargin(instanceid,margin[4],type[px],linemargin[3])<br>

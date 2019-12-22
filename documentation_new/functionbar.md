@@ -23,14 +23,14 @@ This object requires some extra scripts to be setup properly
 </p>
 <p><b>Functions:
 </b><br>
--<a href="functionbar_additem.htm">uiz_functionbar_additem(functionbarid,text,sprite,clickedscript,menuscript,color,group,tab,enabled)</a><br>
+-<a href="functionbar_additem.md">uiz_functionbar_additem(functionbarid,text,sprite,clickedscript,menuscript,color,group,tab,enabled)</a><br>
 -uiz_functionbar_setitem(functionbarid,itemid,text,sprite,clickedscript,menuscript,color,group,tab,enabled)<br>
--<a href="functionbar_setcolor_fortext.htm">uiz_functionbar_setcolor_fortext(barid,name,color)<br>
--<a href="functionbar_setenabled_fortext.htm">uiz_functionbar_setenabled_fortext(barid,name,bool enabled)<br>
--<a href="functionbar_setmenu_fortext.htm">uiz_functionbar_setmenu_fortext(barid,name,script)<br>
--<a href="functionbar_setclicked_fortext.htm">uiz_functionbar_setclicked_fortext(barid,name,script)<br>
--<a href="functionbar_setsprite_fortext.htm">uiz_functionbar_setsprite_fortext(barid,name,sprite)<br>
--<a href="functionbar_settext_fortext.htm">uiz_functionbar_settext_fortext(barid,name,string text)<br></a>
+-<a href="functionbar_setcolor_fortext.md">uiz_functionbar_setcolor_fortext(barid,name,color)<br>
+-<a href="functionbar_setenabled_fortext.md">uiz_functionbar_setenabled_fortext(barid,name,bool enabled)<br>
+-<a href="functionbar_setmenu_fortext.md">uiz_functionbar_setmenu_fortext(barid,name,script)<br>
+-<a href="functionbar_setclicked_fortext.md">uiz_functionbar_setclicked_fortext(barid,name,script)<br>
+-<a href="functionbar_setsprite_fortext.md">uiz_functionbar_setsprite_fortext(barid,name,sprite)<br>
+-<a href="functionbar_settext_fortext.md">uiz_functionbar_settext_fortext(barid,name,string text)<br></a>
 -uiz_functionbar_setmargins(x[10],y[10])<br>
 -uiz_functionbar_setratio(ratio[0.75])<br>
 -uiz_functionbar_settab(tab id[0])<br>
