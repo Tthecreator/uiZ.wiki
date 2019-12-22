@@ -1,7 +1,7 @@
 # Wiki pages
 
 
-<details>🏡 [**Home / General**](Home)</details><div class="sum">
+<details><summary>🏡 [**Home / General**](Home)</summary><div class="sum">
 
 [**Welcome**](Home)  
 [**Contact Me**](contact)  
@@ -20,9 +20,9 @@
 
 </details>
 
-<details>
+<details><summary>
 📃 [**Templates**](template)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**obj_uiZ_template**](template)  
 [**obj_uiZ_template_mouse**](template_mouse)  
@@ -33,9 +33,9 @@
 
 </details>
 
-<details>
+<details><summary>
 ↕️ [**Positioning**](Positioning)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_getpositionvalue**](getpositionvalue)  
 [**uiz_getpositionvalue_range**](getpositionvalue_range)  
@@ -51,9 +51,9 @@
 
 </details>
 
-<details>
+<details><summary>
 🌆 [**Background**](Background)
-</details><div class="sum">
+</summary><div class="sum">
 
 [**Object background & stitching**](backgrounds)  
 [**back scripts with extra prefixes**](backprefix)  
@@ -65,9 +65,9 @@
 
 </details>
 
-<details>
+<details><summary>
 💻 [**Functionbar**](Functionbar)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_functionbar_additem**](functionbar_additem)  
 [**uiz_functionbar_setcolor_fortext**](functionbar_setcolor_fortext)  
@@ -82,9 +82,9 @@
 
 </details>
 
-<details>
+<details><summary>
 🎈 [**Objects**](Objects)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**obj_uiZ_3waybutton**](3waybutton)  
 [**obj_uiZ_button**](button)  
@@ -140,9 +140,9 @@
 
 </details>
 
-<details>
+<details><summary>
 🎈 [**Other object scripts**](Other_object_scripts)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_frame_disablescroll_x/y**](frame_disablescroll)  
 [**uiz_tabslider_setvalue**](tabslider_setvalue)  
@@ -167,9 +167,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 🎈 [**Object_functions**](Object_functions)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_beginstep_nomouse**](beginstep_nomouse)  
 [**uiz_beginstep**](beginstep)  
@@ -178,9 +178,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 🚫 [**Destroy**](Destroy)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_setdestroyanimation**](setdestroyanimation)  
 [**uiz_destroyobject_animation_default**](destroyobject_animation_default)  
@@ -191,9 +191,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 🐭 [**Mouse**](Mouse)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_mouse_isonobject_leftcheck**](mouse_inonobject_leftcheck)  
 [**uiz_spawnmousemenu**](spawnmousemenui)  
@@ -208,9 +208,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 💻 [**Windows (uiz)**](Windows_uiz)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_window_create**](window_create)  
 [**uiz_window_create_animation**](window_create_animation)  
@@ -219,9 +219,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 🌌 [**Animations**](Animations)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_setopeninganimation**](setopeninganimation)  
 [**uiz_animation_objectresize**](animation_objectresize)  
@@ -231,9 +231,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 📒  [**Numbers**](Numbers)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_pxtodp x/y**](pxtodp)  
 [**uiz_getnumbers**](getnumbers)  
@@ -251,9 +251,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 📒  [**Strings**](Strings)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_removechars**](removechars)  
 [**uiz_getlines**](getlines)  
@@ -280,9 +280,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
  ❓  [**General**](General)
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_getpos x/y _simple**](getpos_simple)  
 [**uiz_getpos x/y**](getpos)  
@@ -304,9 +304,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 💻 [**Windows (os)**](Windows_os)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_window_center**](window_center)  
 [**uiz_resetwindowsize**](resetwindowsize)  
@@ -315,9 +315,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 👪 [**Parent**](Parent)
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_children_adopt**](children_adopt)  
 [**uiz_hasparentinchain**](hasparentinchain)  
@@ -327,9 +327,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 ✏️ [**Draw**](Draw)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**draw_sprite_points**](draw_sprite_points)  
 [**uiz_htmltocolor**](uiz_htmltocolor)  
@@ -354,9 +354,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 🌌 [**Sprite_animation_button**](Sprite_animation_button)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_spriteanimationbutton_setvalue**](spriteanimationbutton_setvalue)  
 [**uiz_spriteanimationbutton_getintervalue_animation**](uiz_spriteanimationbutton_getintervalue_animation)  
@@ -366,9 +366,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
  🚩 [**Popup**](Popup)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_popup_yesno**](popup_yesno)  
 [**uiz_popup_string**](popup_string)  
@@ -377,9 +377,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 📂 [**Files**](Files)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_fixfilename**](fixfilename)  
 [**uiz_checkpath**](checkpath)  
@@ -388,9 +388,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 📑 [**Stringbox**](Stringbox)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_stringbox_setvalue**](stringbox_setvalue)  
 [**uiz_stringbox_getselectionstring**](stringbox_getselectionstring)
@@ -398,9 +398,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 📇 [**Frameset**](Frameset)
-</details><div class="sum">
+</summary><div class="sum">
 
 [**Framesets in general**](frameset)  
 [**uiz_framedivision_part**](framedivision_part)  
@@ -417,9 +417,9 @@
 </div>
 </details>
 
-<details>
+<details><summary>
 📇 [**Grid**](Grid)  
-</details><div class="sum">
+</summary><div class="sum">
 
 [**uiz_grid_cells w/h**](uiz_grid_cells)  
 [**uiz_setgrid_custom**](setgrid_custom)  
