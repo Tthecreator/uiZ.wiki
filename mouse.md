@@ -21,13 +21,13 @@ There are four global variables: **"global.mouseoverobject"**, **"global.mouseov
 Almost every uiz object has an **uiz_mouse_docheck()** script in its **User Defined 1** Event.
 This script contains all of the important checks to be done for the mouse. This script has been put into an event for legacy reasons, and so that custom code can be written for when the mouse should or shouldn't be handled by your object.
 
-Also a lot of object have the code **"kmouseover=uiz_mouse_isonobject_leftcheck(id)"** in their normal step event which gives a the objects a general variable to use in other scripts.
+Every object has their kmouseover variable calculated and set. This value holds the state of the mouse in relation to the instance in question.
 
-* A kmouseover of **uiz_nomouse**=0 means no mouse.
-* A kmouseover of **uiz_mouseover**=1 means the mouse hovers over the object.
-* A kmouseover of **uiz_mouseclick**=2 means the mouse hovers over the object and the left mouse button is being held.
-* A kmouseover of **uiz_mousepressed**=3 means the mouse hovers over the object and the left mouse button has just been pressed.
-* A kmouseover of **uiz_mousereleased**=4 means the mouse hovers over the object and the left mouse button has just been released.
+* A kmouseover of **uiz_nomouse**=0 means no interaction between the mouse or the instance.
+* A kmouseover of **uiz_mouseover**=1 means the mouse is hovering over the instance.
+* A kmouseover of **uiz_mouseclick**=2 means the mouse is hovering over the instance and the left mouse button is being held.
+* A kmouseover of **uiz_mousepressed**=3 means the mouse is hovering over the instance and the left mouse button has just been pressed.
+* A kmouseover of **uiz_mousereleased**=4 means the mouse is hovering over the instance and the left mouse button has just been released.
 
 ## freezing the mouse
 
