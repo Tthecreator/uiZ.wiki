@@ -9,11 +9,12 @@ But if we have 2 objects overlapping each other, both objects might fire an even
 Uiz eliminates this problem by checking depth.
 
 There are four global variables: **"global.mouseoverobject"**, **"global.mouseoverframe"**, **"global.mouseoverwindow"** and **"global.mouseover"**.
-The **"global.mouseover"** variable works for all uiz objects and returns the one with the lowest depth at the place of the mouse.
-The **"global.mouseoverframe"** variable works only for frames and returns the one with the lowest depth at the place of the mouse.
-The **"global.mouseoverwindow"** variable works only for windows and returns the one with the lowest depth at the place of the mouse.
-The **"global.mouseoverobject"**  variable works for all uiz objects except frames and returns the one with the lowest depth at the place of the mouse.
-The normal mouseover variable is going to be the most useful to you, and is recommended to use in normal objects.
+
+* The **"global.mouseover"** variable works for all uiz objects and returns the one with the lowest depth at the place of the mouse.
+* The **"global.mouseoverframe"** variable works only for frames and returns the one with the lowest depth at the place of the mouse.
+* The **"global.mouseoverwindow"** variable works only for windows and returns the one with the lowest depth at the place of the mouse.
+* The **"global.mouseoverobject"**  variable works for all uiz objects except frames and returns the one with the lowest depth at the place of the mouse.
+* The normal mouseover variable is going to be the most useful to you, and is recommended to use in normal objects.
 
 ## Common checks
 
