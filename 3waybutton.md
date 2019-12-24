@@ -33,7 +33,7 @@ Square sprites with a even number for the width/height work the best.
 
 ## Readable variables
 
-* **kmouseover:** a value holding information about the mouse *(variable available on any uiZ object)*
+* [**kmouseover:**](mouse) a value holding information about the mouse *(variable available on any uiZ object)*
 * **update:** this is 1 when the mouse presses the button, else it is 0.
 * **updated:** this is 1 when the mouse releases the button, else it is 0.
 

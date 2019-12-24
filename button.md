@@ -19,4 +19,4 @@ Just a simple background which acts as a button.
 
 ## Readable variables
 
-* **kmouseover**: a value holding information about the mouse
+* [**kmouseover:**](mouse) a value holding information about the mouse
