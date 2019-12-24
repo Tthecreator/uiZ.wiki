@@ -3,6 +3,11 @@
 uiZ has a few ways it handles fonts that may be useful for you to know.  
 uiZ uses the freeware M+ 2p font family included: https://www.fontspace.com/m-fonts/m-2p
 
+## General use of fonts in objects
+
+Many objects have a "font" parameter available. By default on most objects, this value is -1.  
+A value of -1 means that there will be no font change and whatever font was last loaded is used for drawing.
+
 ## DP font
 
 uiZ has the following fonts pre-compiled:
@@ -24,7 +29,7 @@ At the start of your game/program, uiZ will load the following fonts:
 
 A DP based font appears to be the same size on a desktop vs a phone, while also taking resolution into account.
 A dp of 1 is equal to a height of 1 inch in real life. A dp of 0.15 density pixels is equal to 0.15 inch (=3,81 mm) in real life.  
-To enabled disabled fonts, please edit UIZ_FONT.
+To enabled disabled fonts, please edit UIZ_FONT. These are disabled to prevent performance hits on mobile devices of which the developer (you) is not aware.
 
 ## Character sets
 
