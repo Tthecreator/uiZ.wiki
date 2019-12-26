@@ -1,3 +1,6 @@
+# Backgrounds
+
+In UI, you might want to apply a certain style to your widgets/objects. Your checkbox might have the same border as your string input box. To make this happen uiZ utilizes a concept called "backgrounds". A background is just a standard template on which the rest of the object can be drawn.
 
 <p><b>What does "Object background & stitching"?</b><br>
 Great question!,<br>
