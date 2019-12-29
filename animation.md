@@ -1,8 +1,8 @@
 
-<p><b>Animations
-</b><br>
-There are quite a few functions and variables that require a animation constant.<br>
-Animations can be used using the function "uiz_animation_getfunction" or the obj_uiZ_animationholder object for more advanced use.<br>
+# Animations
+
+There are quite a few functions and variables that require a animation constant.  
+Animations can be used using the function "uiz_animation_getfunction" or the obj_uiZ_animationholder object for more advanced use.
 Here is a list of all constants:
 <table>
 <tr><td>uiz_straight</td><td><img src="animations/straight.png"></td></tr>
