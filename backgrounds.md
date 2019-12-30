@@ -197,44 +197,11 @@ Just draws a sprite, but sprite_texturemode still has effect on this background.
 
 ### uiz_back_circlestitch
 
-Utilizes all background variables. (sprite_, color_, margin_, _texturemode)  
-This mode starts out by drawing one background sprite in the middle, and then places other sprites around that, including different sprites in the corners.  
-This way objects can have nice rounded corners and nicely textured corners.  
-A sprite should be build up in this way:
-
-* **image 0:** the top bar.  
-* **image 1:** the right bar.  
-* **image 2:** the bottom bar.  
-* **image 4:** the left* top corner.  
-* **image 5:** the right* top corner.  
-* **image 6:** the right* bottom corner.  
-* **image 7:** the left* bottom corner.  
-* **image 8:** the background image.  
-  
-Your sprite may be of any size, but it is recommended to keep this sprite around 32x32.   Also, because the sprite must contain both horizontal and vertical images, a lot of space will be left empty. (Just look at spr_uiZ_border and spr_uiZ_border1 to get an idea of how the sprite works.)
-
-Another thing you mustn't forget is to set margin_in correctly. If the border should only be 4 pixels wide,   you will have to set margin_normal, or any other margin_ variable correctly.  
-One flaw that _back_circlestitch has is that the edges of your window need to have the same size as the border of your window. What that means is that if the thinkness of your border is 4 pixels, the edge sprites must be the exact corner and also 4 px wide. If you do want a border that extends further then you will have to use _back_circlestitch_specialmargins, as shown below with the top two rows using back_circlestitch and the bottom row using _back_circlestitch_specialmargins.  
-
-<img src="objects/circlestitch.png">
+This draws a background which is made up of 9 different sprites: 4 corners, 4 edges and a center. The advantage of this approach is that your can make your object any size, while still having it look good. To learn how to use this mode you will have to check out it's seperate page [**here**](backgrounds/circlestitch).
 
 ### uiz_back_circlestitch_specialmargins
 
-Like uiz_back_circlestitch, but will allow you to have the corner piece be a custom size, as demonstrated in the picture above.  
-The margin_normal/over/in/out values still need to refer to the thickness of your border.  
-However, you are required to set a custom bounding box to your sprite. This can be done seperately for the x and y if you want and you can use this formula:  
-bounding_box=width_or_height_of_your_sprite - thickness_of_border - 1;  
-Here is a visual representation of the formula:  
-<img src="objects/circlestitch_specialmargins.png">
-You then have to apply that formula to your sprite by going into your sprite, then clicking "Modify Mask", and then:
-
-* Set "Bounding Box" to "Manual";  
-* Set Right and Bottom to the calculated value;  
-* Setting the Shape to Rectangle.  
-
-If you have taken those steps then you should be able to see something like this (try setting "Show" to 6):
-
-<img src="objects/back_circlestitch_specialmargins.png">  
+Like uiz_back_circlestitch, but will allow you to have the corner piece be a custom size. To learn how to use this mode you will have to check out it's seperate page [**here**](backgrounds/circlestitch_specialmargins).
 
 ### uiz_back_circlestitch_horizontal
 
