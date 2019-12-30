@@ -175,18 +175,6 @@ When there isn't enough space to draw the sprites, the 2 sides will be drawn par
 The same as uiz_back_spritestitch_horizontal, but then rotated 90 degrees.  
 It is worth to not that requires a sprite that is horizontal. Meaning that you can give this mode the exact same sprite as on the horizontal spritestitch variant.  
 
-### uiz_back_spritestitch_specialmargins
-
-Almoast the same as uiz_back_spritestitch, but this allows you to have corners that are of different size than only the given margins that are needed for the other spritestitch functions.  
-The edges must still be as wide as the margins and the rest of your border.  
-You will need to define the size of your corners. You can do this by going into your sprite, pressing "Modify Mask" and click "Manual" on the Bounding Box.
-
-Now browse to image 6 which should be the bottom-right corner, put on the top right of your sprite.  
-Leave the Left and Top values to 0 but change the Right and Bottom values is such a way that The bounding box is inside the corner,
-but not on the border of the corner itself. Like this:
-
-<img src="objects/back_circlestitch_specialmargins.png">
-
 ### uiz_back_spritestitch
 
 This mode looks whether uiz_back_spritestitch_horizontal or uiz_back_spritestitch_vertical is better to use, and calls that function.
