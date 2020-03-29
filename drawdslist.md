@@ -29,20 +29,20 @@ This object cannot be fully utilized from the designer.
 
 ## Functions
 
-* **uiz_drawdslist_setlist(instanceid,uselist[-1],usesprlist[-1],useimglist[-1])**: set what should be displayed by this object
+* **uiz_drawdslist_setlist(instanceid,uselist,usesprlist,useimglist)**: set what should be displayed by this object
   * **instanceid:** the instance id of the instance you want to modify
   * **uselist[-1]:** required list containing the text that should be drawn on each list entry.
   * **usesprlist[-1]:** optional list containing the sprites that should be drawn on the left of each list entry. Set to -1 to not use this feature.
   * **useimglist[-1]:** optional list containing the sprite's image index that should be drawn on the left of each list entry. If you supply this list, the usesprlist also has to be supplied. Set to -1 to not use this feature.
-* **uiz_drawdslist_setcolor(instanceid,color[c_white],oncolor[c_ltgray],clickcolor[c_dkgray])**:
+* **uiz_drawdslist_setcolor(instanceid,color,oncolor,clickcolor)**:
   * **instanceid:** the instance id of the instance you want to modify
   * **color[c_white]:** the color of each list entry when the mouse is not hovering over that entry
   * **oncolor[c_ltgray]:** the color of each list entry when the mouse is hovering over that entry
   * **clickcolor[c_dkgray]:** the color of each list entry when the mouse is clicking that entry
-* **uiz_drawdslist_setmargin(instanceid,margin[2])**:
+* **uiz_drawdslist_setmargin(instanceid,margin)**:
   * **instanceid:** the instance id of the instance you want to modify
   * **margin[2]:** the space in pixels between two list entries
-* **uiz_drawdslist_setscrollbar(instanceid,scrollbarwidth[0.16],scrollbarwidthtype[dp],scrollbarsprite[spr_uiZ_scrollbar],scrollbarbacktexmode[uiz_texturemode_fill],scrollbarAnimationTime[0.2],scrollbarAnimation[uiz_smoothstep],scrollspeed[100])**
+* **uiz_drawdslist_setscrollbar(instanceid,scrollbarwidth,scrollbarwidthtype,scrollbarsprite,scrollbarbacktexmode,scrollbarAnimationTime,scrollbarAnimation,scrollspeed)**
   * **instanceid:** the instance id of the instance you want to modify
   * **scrollbarwidth[0.16], scrollbarwidthtype[dp]:** The width of the scrollbar
   * **scrollbarsprite[spr_uiZ_scrollbar]:** what sprite to use for the scrollbar. For more details see [scrollbar](scrollbar).
@@ -50,7 +50,7 @@ This object cannot be fully utilized from the designer.
   * **scrollbarAnimationTime[0.2]:** How long scrollbar animations should take in seconds.
   * **scrollbarAnimation[uiz_smoothstep]:** What animation to use when the scrollbar is in animation. The scrollbar may animate when using the scroll wheel or scroll buttons on the scrollbar.
   * **scrollspeed[100]:** How many lines a single scroll (wheel up/down or button up/down) should do.
-* **uiz_drawdslist_keepselection(instanceid,keepselection[false]):**
+* **uiz_drawdslist_keepselection(instanceid,keepselection):**
   * **instanceid:** the instance id of the instance you want to modify
   * **keepselection[false]:** Whether to keep a single list entry selected upon clicking on that entry.
 * **sel=uiz_drawdslist_getselection(instanceid):**
