@@ -11,6 +11,8 @@ The scrolling can happen trough:
 * Mouse scroll wheel press and mouse movement.
 * Scrollbars.(By default only enabled if on a non-touchscreen device.)
 
+When setting up scrolling, it is important to fix the children before fixing the frame itself. The frame needs to know how far it can scroll, it checks this during fixing. If it wants to check this correctly though, it needs to know the size and position of all objects inside. (And thus they need to be fixed)
+
 This object also react slightly different to the [global mouse variables](mouse) compared to other uiz objects. Here's how that works:
 
 * **global.mouseoverobject:** Gives the instance id of what object the mouse is over but leaves out any frames.
@@ -104,5 +106,10 @@ o.posvalwtype=px;
 o.posvalhtype=px;
 o.posvalw=500;
 o.posvalh=500;
+
+//it is important to fix the button before fixing the frame
+//the frame needs to know how far it can scroll. It checks this during fixing. If it wants to check this correctly though, it needs to know the size and position of all objects inside. (And thus they need to be fixed)
+uiz_fixgeneralpos(o);
+uiz_fixgeneralpos(f);
 
 ```
