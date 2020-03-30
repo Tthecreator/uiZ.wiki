@@ -60,14 +60,14 @@ This object also react slightly different to the [global mouse variables](mouse)
   * **instanceid:** the instance id of the instance you want to modify
   * **scrollxspeed[30]:** Amount of pixels scrolled when scrolling horizontally either by using the scrollwheel or a button on the scrollbar.
   * **scrollyspeed[30]:** Amount of pixels scrolled when scrolling vertically either by using the scrollwheel or a button on the scrollbar.
-* **uiz_frame_setscrollbar(instanceid,scrollbarx[!global.systemsupportstouch],scrollbary[!global.systemsupportstouch]):**
+* **uiz_frame_setscrollbar(instanceid,scrollbarx,scrollbary):**
   * **instanceid:** the instance id of the instance you want to modify
   * **scrollbarx[!global.systemsupportstouch]:** Whether to enable the horizontal scrollbar. By default only on when the current platform doesn't support touch. Only has effect when scrollx==true.
   * **scrollbary[!global.systemsupportstouch]:** Whether to enable the vertical scrollbar. By default only on when the current platform doesn't support touch. Only has effect when scrolly==true.
-* **uiz_frame_setscrollbarsettings(instanceid,scrollbarsize[0.2],scrollbarsizetype[dp],scrollbarsprite[spr_uiZ_scrollbar],scrollbarcolor[c_white],scrollbacktexturemode[uiz_texturemode_fill):**
+* **uiz_frame_setscrollbarsettings(instanceid,scrollbarsize,scrollbarsizetype,scrollbarsprite,scrollbarcolor,scrollbacktexturemode):**
   * **instanceid:** the instance id of the instance you want to modify
   * **scrollbarsize[0.2]:** The width both horizontal and vertical bars should have.
-  * **scrollbarsizetype[dp]:** The width type both horizontal and vertical bars should have.<br>
+  * **scrollbarsizetype[dp]:** The width type both horizontal and vertical bars should have.
   * **scrollbarsprite[spr_uiZ_scrollbar]:** The sprite to use for the scrollbar. (See <a href="scrollbar.md">obj_uiZ_scrollbar</a> for more information.)
   * **scrollbarcolor[c_white]:** which color blend the sprite should get.(may not apply to all parts)
   * **scrollbacktexturemode[uiz_texturemode_fill]:** How sprites should be stretched/tiled. You can choose the constants:
@@ -75,7 +75,7 @@ This object also react slightly different to the [global mouse variables](mouse)
     * uiz_texturemode_fill_edgeless
     * uiz_texturemode_tile
     * uiz_texturemode_tilefit.
-* **uiz_frame_setscrollautoupdate(instanceid,autoupdatescrollx[false],autoupdatescrolly[false]):**
+* **uiz_frame_setscrollautoupdate(instanceid,autoupdatescrollx,autoupdatescrolly):**
   * **instanceid:** the instance id of the instance you want to modify
   * **autoupdatescrollx[false]:** Whether to automatically check the amount that the frame is able to scroll horizontally every step. If this is false you will need to "fix" the frame once after changing any object (or a set of objects at once) in the frame. May be performance intensive depending on the amount of objects in the frame.
   * **autoupdatescrolly[false]:** Whether to automatically check the amount that the frame is able to scroll vertically every step. If this is false you will need to "fix" the frame once after changing any object (or a set of objects at once) in the frame. May be performance intensive depending on the amount of objects in the frame.
