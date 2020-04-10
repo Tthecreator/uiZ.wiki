@@ -1,5 +1,5 @@
 
-# obj_uiZ_function
+# obj_uiZ_functionbar
 
 A horizontal function bar as seen in the uiz designer. It it also somewhat reminiscent of office programs.
 This object may require some extra scripts to be setup properly.
