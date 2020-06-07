@@ -1,7 +1,7 @@
 
 # obj_uiZ_slider
 
-A simple primitive square slider consiting of a gradient.
+A simple primitive square slider consisting of a gradient.
 It gives you a value from 0 to 1 of how far the pointer of the slider has gone to the right.
 
 ## Property Variables
