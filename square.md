@@ -1,34 +1,38 @@
 
-<p><b>obj_uiZ_square
-</b><br>
-Simple square, with optional outline
-</p>
-<p><b>Settings
-</b><br>
--color[c_white]:The color the square should be<br>
--ouline[false]: Whether there should be an one pixel wide outline.<br>
--outlinecolor[c_black]: The color of the outline.<br>
--outlinealpha[1]: Alpha value which will be multiplied by the general alpha value. (See built in object-variables)<br>
--text[]: the text to draw on the left upper corner of the square.<br>
--font[-1]: the font to use, a value of -1 means font will be ignored.<br>
--textcolor[c_black]: the color of the text to draw.<br>
--textalpha[1]: Alpha value for the text which will be multiplied by the general alpha value. (See built in object-variables)<br>
-</p>
-<p><b>Readable variables
-</b><br>
-none
-</p>
-<p><b>Functions
-</b><br>
--uiz_square_setcolor(instanceid,color[c_white])<br>
--uiz_square_setoutline(instanceid,enabled[false],color[c_black],alpha[1])<br>
--uiz_square_settext(instanceid,text[""])<br>
--uiz_square_settextsettings(instanceid,font[-1],color[c_black],alpha[1])<br>
-</p>
-<p><b>Visuals
-</b><br>
-<img src="objects/square.png">
-</p>
+# obj_uiZ_square
 
-</BODY>
-</HTML>
+Simple square with optional outline and optional text.
+
+## Property Variables
+
+* **color[c_white]:** The color the square should be.
+* **ouline[false]:** Whether there should have an one pixel wide outline.
+* **outlinecolor[c_black]:** The color of the outline.
+* **outlinealpha[1]:** Alpha of the outline of the square (which will be multiplied by the general alpha value.) (See [**built in object-variables and functions**](builtinvariables))
+* **text[""]:** Optional text to draw on the left upper corner of the square.
+* **font[-1]:** the font to use, a value of -1 means font will be ignored.
+* **textcolor[c_black]:** the color of the text to draw.
+* **textalpha[1]:** Alpha value for the text which will be multiplied by the general alpha value. (See [**built in object-variables and functions**](builtinvariables))
+
+## Functions
+
+* **uiz_square_setcolor(instanceid,color[c_white]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **color:** The color the square should be.
+* **uiz_square_setoutline(instanceid,enabled[false],color[c_black],alpha[1]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **enabled:** Whether there should have an one pixel wide outline.
+  * **color:** The color of the outline.
+  * **alpha:** Alpha of the outline of the square (which will be multiplied by the general alpha value.) (See [**built in object-variables and functions**](builtinvariables))
+* **uiz_square_settext(instanceid,text[""]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **text:** Optional text to draw on the left upper corner of the square. Leave this "" for no text.
+* **uiz_square_settextsettings(instanceid,font[-1],color[c_black],alpha[1]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **font:** the font to use, a value of -1 means font will be ignored.
+  * **color:** the color of the text to draw.
+  * **alpha:** Alpha value for the text which will be multiplied by the general alpha value. (See [**built in object-variables and functions**](builtinvariables))
+
+## Visuals
+
+<img src="objects/square.png">
