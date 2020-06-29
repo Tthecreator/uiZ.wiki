@@ -1,31 +1,31 @@
 
-<p><b>obj_uiZ_text
-</b><br>
-Alike the <a href="drawtext">obj_uiZ_drawtext</a> object, but this one supports all types of halign and valign.<br>
-The original drawtext object had to be kept for compatibility reasons.<br>
-Good for SINGLE LINE text.<br>
-The text is contained and any characters that don't fit into the width of the object are cut off.<br>
-</p>
-<p><b>Settings
-</b><br>
--color[c_black]: The color of the text.<br>
--text[""]: What text to draw.<br>
--halign[fa_left]: How to draw the text. A halign of fa_left means that the object will be on the left side of the object, fa_middle/center means the text is centered on the middle of the object and fa_right means that the object will be drawn from the right of the object.<br>
--valign[fa_top]: How to draw the text. A halign of fa_top means that the object will be on the top side of the object, fa_middle/center means the text is centered on the middle of the object and fa_bottom means that the object will be drawn from the bottom of the object.<br>
--font[-1]: the font to use, a value of -1 means font will be ignored.<br>
-</p>
-<p><b>Readable variables
-</b><br>
-none
-</p>
-<p><b>Functions
-</b><br>
--uiz_text_setcolor(instanceid,color[c_black])<br>
--uiz_text_setfont(instanceid,font[-1])<br>
--uiz_text_settext(instanceid,text[""])<br>
--uiz_text_setalign(instanceid,halign[fa_left],valign[fa_top])<br>
-</p>
+# obj_uiZ_text
 
-</BODY>
-</HTML>
+This is an object that can be used to draw some text to the screen. You can give the text a color and determine how the text should be aligned within the text object.
 
+The text is contained within the sizes you give it and any characters that don't fit into the width of the object are cut off. Furthermore, this cutting off of text happens on a per-pixel bases, meaning no "..." are added.
+
+## Settings
+
+* **text[""]:** What text to draw.
+* **color[c_black]:** The color of the text.
+* **halign[fa_left]:** How to draw the text. A halign of fa_left means that the object will be on the left side of the object, fa_middle/center means the text is centered on the middle of the object and fa_right means that the object will be drawn from the right of the object.
+* **valign[fa_top]:** How to draw the text. A halign of fa_top means that the object will be on the top side of the object, fa_middle/center means the text is centered on the middle of the object and fa_bottom means that the object will be drawn from the bottom of the object.
+* **font[-1]:** the font to use, a value of -1 means font will be ignored.
+
+## Functions
+
+* **uiz_text_settext(instanceid,text[""]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **text[""]:** What text to draw.
+* **uiz_text_setcolor(instanceid,color[c_black]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **color[c_black]:** The color of the text.
+* **uiz_text_setfont(instanceid,font[-1]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **font[-1]:** the font to use, a value of -1 means font will be ignored.
+* **uiz_text_setalign(instanceid,halign[fa_left],valign[fa_top]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **halign[fa_left]:** How to draw the text. A halign of fa_left means that the object will be on the left side of the object, fa_middle/center means the text is centered on the middle of the object and fa_right means that the object will be drawn from the right of the object.
+  * **valign[fa_top]:** How to draw the text. A halign of fa_top means that the object will be on the top side of the object, fa_middle/center means the text is centered on the middle of the object and fa_bottom means that the object will be drawn from the bottom of the object.
+  
