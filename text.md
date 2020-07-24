@@ -5,7 +5,7 @@ This is an object that can be used to draw some text to the screen. You can give
 
 The text is contained within the sizes you give it and any characters that don't fit into the width of the object are cut off. Furthermore, this cutting off of text happens on a per-pixel bases, meaning no "..." are added.
 
-## Settings
+## Property Variables
 
 * **text[""]:** What text to draw.
 * **color[c_black]:** The color of the text.

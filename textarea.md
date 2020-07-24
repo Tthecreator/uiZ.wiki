@@ -13,7 +13,7 @@ It is very feature packed with features such as:
 
 The textarea will draw a vertical only scrollbar when there isn't enough space for all text to be drawn vertically. Any horizontal text wider than the textarea is wrapped to the next line. This behaviour cannot be changed.
 
-## Settings
+## Property Variables
 
 * **font[-1]:** the font to use, a value of -1 means font will be ignored.
 * **textcolor[c_black]:** The color of the text.
