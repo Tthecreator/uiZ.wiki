@@ -16,7 +16,7 @@ An object usable for a hue/saturation input field. Drawn using shaders (or sprit
 
 ## Functions
 
-* **uiz_huesquare_setcolor_hsv(instanceid,h[0],s[0],v[255]):**
+* **uiz_huesquare_setcolor_hsv(instanceid,h,s,v):**
   * **instanceid:** the instance id of the instance you want to modify
   * **h[0]:** The hue value (0 for left, 255 for right) of where the pointer is. This setting can be changed by user input.
   * **s[0]:** The saturation value (0 for bottom, 255 for top) of where the pointer is. This setting can be changed by user input.
@@ -27,9 +27,10 @@ An object usable for a hue/saturation input field. Drawn using shaders (or sprit
 * **color = uiz_huesquare_getcolor_animation(instanceid):**
   * **color:** The color (animated and interpolated) that is selected on the huesquare. The color value is constantly updated while the selection square is moving.
   * **instanceid:** the instance id of the instance you want to modify
-* **uiz_huesquare_setpointersettings(instanceid,size[3]):**
+* **uiz_huesquare_setpointersettings(instanceid,size):**
   * **instanceid:** the instance id of the instance you want to modify
-* **uiz_huesquare_setanimation(instanceid,enabled[true],hanimation[uiz_quadratic_out],sanimation[uiz_quadratic_out],rgbanimation[uiz_quadratic_out],time[0.4]):**
+  * **size[3]:** How big the pointer square should be, from the center to the closest edge. A value of 3 whould mean a size of 6x6 pixels.
+* **uiz_huesquare_setanimation(instanceid,enabled,hanimation,sanimation,rgbanimation,time):**
   * **instanceid:** the instance id of the instance you want to modify
   * **enabled[true]:** whether animations on this object should be enabled.
   * **hanimationtype[uiz_quadratic_out]:** What animation the pointer should have for the horizontal h value when you move it.
