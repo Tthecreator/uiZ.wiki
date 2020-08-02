@@ -37,12 +37,12 @@
 </details>
 
 <details><summary>
-📃 [**Templates**](template)  
+📃 [**Templates and Examples**](templates)  
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template**](template)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template_mouse**](template_mouse)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template_tiles**](obj_uiZ_template_tiles)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template_scrollbar**](template_scrollbar)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_serverbrowser**](serverbrowser)
 
 </div>
 </details>
