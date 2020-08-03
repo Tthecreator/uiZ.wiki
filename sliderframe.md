@@ -42,28 +42,28 @@ This object has some strict requirements of how it should be set up. It should f
 * **<a href="sliderframe_setvalue.md">uiz_sliderframe_setvalue(instance id,boolean value)</a>:**
   * **instanceid:** the instance id of the instance you want to modify
   * **value:** Boolean value of whether the slider should be extended.
-* **uiz_slickslider_setmark(instanceid,mark[false],color[random color]):**
+* **uiz_sliderframe_setmark(instanceid,mark[false],color[random color]):**
   * **instanceid:** the instance id of the instance you want to modify
   * **mark:** marks the frame with a color.
   * **color:** The color to mark the frame with if mark=true.
-* **uiz_slickslider_setdebugmark(instanceid,debugmark[false]):**
+* **uiz_sliderframe_setdebugmark(instanceid,debugmark[false]):**
   * **instanceid:** the instance id of the instance you want to modify
   * **debugmark[false]:** Draw a square (with the color of markcolor) at the positions of the frame for debug purposes. Also displays the frame's instance id.
-* **uiz_slickslider_setmenubutton(instanceid,spriteanimationbutton instance id[0]):**
+* **uiz_sliderframe_setmenubutton(instanceid,spriteanimationbutton instance id[0]):**
   * **instanceid:** the instance id of the instance you want to modify
   * **spriteanimationbutton instance id:** Should be the instance id of a obj_uiZ_spriteanimationbutton. You have to create this object and place it a good position yourself. The slideframeobject will do the rest of the work for you. Make this noone if you don't have a menubutton.
-* **uiz_slickslider_setblackframe(instanceid,cover instanceid[noone],animation[uiz_circular_out],alpha[0.4]):**
+* **uiz_sliderframe_setblackframe(instanceid,cover instanceid[noone],animation[uiz_circular_out],alpha[0.4]):**
   * **instanceid:** the instance id of the instance you want to modify
   * **cover instanceid:** Should be the instance id of a obj_uiZ_cover. You have to create this object yourself. The object should cover the background of the frame. (in most cases the entire screen) The slideframeobject will do the rest of the work for you, also making sure that any content behind the cover will be clickable when the menu is contracted. Having a cover will gray out any content that's not part of the menu.
 * **animation:** The animation with which the cover's alpha should increase/decrease.
 * **alpha:** The maximum alpha the blackframe should become when the slideframe is extended.
-* **uiz_slickslider_setmousesettings(instanceid,coversize[0.5],coversizetype[dp],borderoutside[true],borderinside[true],snaptime[0.25]):**
+* **uiz_sliderframe_setmousesettings(instanceid,coversize[0.5],coversizetype[dp],borderoutside[true],borderinside[true],snaptime[0.25]):**
   * **instanceid:** the instance id of the instance you want to modify
   * **coversize:** The size of the clickable mouse area.(Half of this area will be placed on the inside of the frame and half of it on the outside.)
   * **coversizetype:** The type of size for the clickable mouse area. (Half of this area will be placed on the inside of the frame and  half of it on the outside.)
   * **borderoutside:** Whether the mouse should be able to grab the frame on the outside. If this is enabled than other objects near the sliderframe might be (partly) unpressable.
   * **borderinside:** Whether the mouse should be able to grab the frame on the inside.
   * **snaptime:** The time in seconds it takes for the frame to move from one side to the other. (Used when the user slides the frame and released it in the middle)
-* **value=uiz_slickslider_getextended(instanceid):**
+* **value=uiz_sliderframe_getextended(instanceid):**
   * **value:** Boolean value of whether the slider has been extended.
   * **instanceid:** the instance id of the instance you want to modify

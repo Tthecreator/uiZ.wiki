@@ -11,6 +11,8 @@ This requires a ds_list to be used, which cannot be set trough the designer and 
 * **buttoncolor[c_white]:** The color the background of the button should be.
 * **buttononcolor[c_gray]:** The color the button should have when the mouse hovers over it.
 * **buttonincolor[c_black]:** The color the button should have when the mouse clicks it.
+* **buttonbackalpha[1]:** The alpha the background of the button.
+* **buttontrianglealpha[1]:** The alpha the triangle of the button should have.
 * **buttontrianglecolor[c_black]:** The color the triangle inside the button should be.
 * **buttontriangleoncolor[c_dkgray]:** The color the triangle inside the button should be when the mouse hovers over it.
 * **buttontriangleincolor[c_white]:** The color the triangle inside the button should be when the mouse clicks it.
@@ -59,6 +61,10 @@ This requires a ds_list to be used, which cannot be set trough the designer and 
   * **color[c_black]:** The color the triangle inside the button should be.
   * **mouse_on_color[c_dkgray]:** The color the triangle inside the button should be when the mouse hovers over it.
   * **mouse_in_color[c_white]:** The color the triangle inside the button should be when the mouse clicks it.
+* **uiz_dropdown_setbuttonalpha(instanceid,background[1],triangle[1]):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **background[1]:** The alpha the background of the button.
+  * **triangle[1]:** The alpha the triangle of the button should have.
 * **uiz_dropdown_setmargins(instanceid, buttonmargin, trianglemargin):**
   * **instanceid:** the instance id of the instance you want to modify
   * **buttonmargin[1]:** The space between the button inside the dropdown box and the edge of the entire box.

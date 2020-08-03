@@ -6,7 +6,7 @@ You can place your drawing code inside the premade script in the Draw "User Defi
 
 Your own uiZ object can contain the following User Defined events:
 
-* **User Defined 0:** Put your draw code here.
+* **User Defined 0:** Put your draw code here. You may draw whatever you need from the coordinates rx,ry to rlx,rly (but not on rlx or rly itself). The ix,iy and ilx,ily refer to the inner coordinates of the object.
 * **User Defined 1:** Defines mouse behavior. By default this should contain uiz_mouse_docheck(). This event may change if you decide to use scrollbars for example. If this event is omitted, the object cannot interact with the mouse.
 * **User Defined 2:** An event that is activate whenever the mouse state of the object changes. So for example when the mouse wasn't on the object before, but is now. Or when the mouse starts clicking the object. This event fires once per state change. The variable "kmouseover" can be read and compared to the constants uiz_nomouse, uiz_mouseover, uiz_mouseclick, uiz_mousepressed and uiz_mousereleased to determine what the mouse is doing.
 * **User Defined 3:** An event which is continuously fired as long as the mouse is hovering over the object.

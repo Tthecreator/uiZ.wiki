@@ -113,15 +113,14 @@ item_margin_out = item_margin_out
 * **selected:** Only returns something when updated=true. Returns the item selected with 0 being the first item and -1 being no item.
 * **updated:** Whenever a menu item has been pressed. Only true for one step, the object is destroyed after.
 
-<p><b>Visuals
-</b>
+## Visuals
+
 Here is some example code:
+
+```javascript
 var a = ds_list_create();
 ds_list_add(a,"hi","how","are","you?")
 uiz_spawnmousemenu(a,true)
+```
 
 <img src="objects/mousemenu.png">
-</p>
-
-</BODY>
-</HTML>
