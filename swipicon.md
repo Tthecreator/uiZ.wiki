@@ -49,6 +49,8 @@ index 2 should be the moving/mouse click icon.
   * **0:** for free swiping even outside the parent's area.
   * **1:** for containing the icon inside the whole parent.
   * **2:** for containing the icon inside the visible parts of the parent. (So disallow placement in parts where the parent is outside the parent's parent.)
+* **onDoubleClick[-1]:** This script will be executed whenever the user double clicks the swipicon. The first argument given to this script will be the instance id of the swipicon, while the second argument will be the value of onDoubleClickArgumnt.
+* **onDoubleClickArgument[0]:** What argument will be given to the onDoubleClick. This can be any value required by the onDoubleClick script.
 
 <i>This object has a background, and all it's associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 These background values are different from the default:
@@ -93,6 +95,10 @@ These background values are different from the default:
 * **updated=uiz_swipicon_getdoubleclick(instanceid):**
   * **updated:** Whenever the item is double clicked on. Only true for a single step after each double click.
   * **instanceid:** the instance id of the instance you want to modify
+* **uiz_swipicon_onDoubleClick(instanceid, script, argument):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **script[-1]:** This script will be executed whenever the user double clicks the swipicon. The first argument given to this script will be the instance id of the swipicon, while the second argument will be the value of onDoubleClickArgumnt.
+  * **argument[0]:** What argument will be given to the onDoubleClick. This can be any value required by the onDoubleClick script.
 
 ## Visuals
 
