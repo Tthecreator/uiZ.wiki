@@ -1,6 +1,6 @@
 
 <p>
-<b>uiz_framedivisionhorizontal(object,divisionval,valuetype[px dp or fc],divisionval,valuetype[px dp or fc],........)</b><br>
+<b>uiz_frameset_divide_horizontal(object,divisionval,valuetype[px dp or fc],divisionval,valuetype[px dp or fc],........)</b><br>
 Requires you to have a previously created frameset.<br>
 Cannot be applied to another anchor, only to a frame assigned to that anchor.<br>
 You need to give this function either a frame belonging to a anchor or the frameset itself.<br>

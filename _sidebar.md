@@ -100,23 +100,6 @@
 </details>
 
 <details><summary>
-💻 [**Functionbar**](Functionbar)  
-</summary><div class="sum">
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_functionbar_additem**](functionbar_additem)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_functionbar_setcolor_fortext**](functionbar_setcolor_fortext)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_functionbar_setenabled_fortext**](functionbar_setenabled_fortext)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_functionbar_setmenu_fortext**](functionbar_setmenu_fortext)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_functionbar_setclicked_fortext**](functionbar_setclicked_fortext)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_functionbar_setsprite_fortext**](functionbar_setsprite_fortext)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_functionbar_settext_fortext**](functionbar_settext_fortext)
-
-</div>
-</details>
-
-</details>
-
-<details><summary>
 🎈 [**Objects**](Objects)  
 </summary><div class="sum">
 
@@ -416,16 +399,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixfilename**](fixfilename)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_checkpath**](checkpath)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixpath**](fixpath)  
-
-</div>
-</details>
-
-<details><summary>
-📑 [**Stringbox**](Stringbox)  
-</summary><div class="sum">
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_stringbox_setvalue**](stringbox_setvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_stringbox_getselectionstring**](stringbox_getselectionstring)
 
 </div>
 </details>

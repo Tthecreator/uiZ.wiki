@@ -21,8 +21,8 @@ All the animation can be set to uiz_zero to give the pointers a sudden "jump" in
 
 * **bigdots[12]:** Number of big markings around the clock.
 * **smalldots[4]:** Number of small markings between two big markings.
-* **dotsprite[spr_uiZ_win31_analogclock_dots]:** The sprite to use for the markings. Contains a big dot (img 0), and a small dot(img 1).
-* **pointersprite[spr_uiZ_win31_analogclock_pointer]:** The sprite to use for the pointers. Contains three pointers: seconds pointer (img 0), minutes pointer(img 1) and a hour pointer (img 2)
+* **dotsprite[spr_uiZ_analogclock_dots]:** The sprite to use for the markings. Contains a big dot (img 0), and a small dot(img 1).
+* **pointersprite[spr_uiZ_analogclock_pointer]:** The sprite to use for the pointers. Contains three pointers: seconds pointer (img 0), minutes pointer(img 1) and a hour pointer (img 2)
 * **pointersize[0.5]:** How big the pointer should be.
 * **pointersizetype[[fcm](posinframe)]:** The [type of the size](posinframe) of the pointer.
 * **pointercolor[c_white]:** The color blend of the pointersprites in the clock.
@@ -44,8 +44,8 @@ All the animation can be set to uiz_zero to give the pointers a sudden "jump" in
   * **smalldots[4]:**  the amount of small visible number dots between two big dots. If you want 5 segments between two big dots, you need 4 dots.
 * **uiz_clock_setsprite(instanceid,dotsprite,pointersprite)**
   * **instanceid:**  the instance id of the instance you want to modify
-  * **dotsprite[spr_uiZ_win31_analogclock_dots]:**  A sprite containing two images: A big dot (img 0), and a small dot(img 1)
-  * **pointersprite[spr_uiZ_win31_analogclock_pointer]:**  A sprite containing three pointers: seconds pointer (img 0), minutes pointer(img 1) and a hour pointer (img 2)
+  * **dotsprite[spr_uiZ_analogclock_dots]:**  A sprite containing two images: A big dot (img 0), and a small dot(img 1)
+  * **pointersprite[spr_uiZ_analogclock_pointer]:**  A sprite containing three pointers: seconds pointer (img 0), minutes pointer(img 1) and a hour pointer (img 2)
 * **uiz_clock_setpointercolor(instanceid,pointercolor):**
   * **instanceid:** the instance id of the instance you want to modify
   * **pointercolor[c_white]:** the color of all the pointers.
@@ -68,3 +68,4 @@ All the animation can be set to uiz_zero to give the pointers a sudden "jump" in
 ## Visuals
 
 <img src="objects/clock.png">
+*Visuals taken using windows 3.1 sprites. The default pointers and number dots looks slightly different than the one in the visual above.
