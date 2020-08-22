@@ -139,12 +139,12 @@ You can use any of these scripts here:
   * **minimizeanimationspeed[0.3]:** The time the animation played when minimizing the window takes.
   * **unminimizeanimation[uiz_wigle]:** The animation played when unminimizing the window.
   * **unminimizeanimationspeed[0.3]:** The time the animation played when unminimizing the window takes.
-* **uiz_setdestroyanimation(instanceid,x function, yfunction, alphafunction, time):** This is actually a built in uiZ function. However, it is listed here since a destroy animation is more relavant to the window than to other objects because the user is able to activate the destroy animation.
+* **uiz_destroyObject_setDestroyAnimation(instanceid,x Function, yFunction, alphaFunction, time):** This is actually a built in uiZ function. However, it is listed here since a destroy animation is more relavant to the window than to other objects because the user is able to activate the destroy animation.
   * **instanceid:** the instance id of the instance you want to modify
-  * **destroyxfunction:** The animation for the width when the object is being destroyed.
-  * **destroyyfunction:** The animation for the height when the object is being destroyed.
-  * **destroyafunction:** The animation for the alpha when the object is being destroyed.
-  * **destroyspeed:** The time in seconds the animation for destroying the object.
+  * **Function:** The animation for the width when the object is being destroyed.
+  * **yFunction:** The animation for the height when the object is being destroyed.
+  * **alphaFunction:** The animation for the alpha when the object is being destroyed.
+  * **time:** The time in seconds the animation for destroying the object.
 * **uiz_window_setbuttons(instanceid, button_cross, button_maximize, button_minimize):**
   * **instanceid:** the instance id of the instance you want to modify
   * **button_cross[true]:** If you want to have a cross button.

@@ -1,21 +1,14 @@
+# uiz_destroyObject_setDestroyAnimation(instanceid, xFunction, yFunction, alphaFunction, time)
 
+Can change the results that occur when using the function [**uiz_destroyObject_animation_default(id)**](setdestroyanimation)
+By default, if this function is never called on an object ,, the animation will be as if this function was ran:
 
-<p><b>uiz_setdestroyanimation(id,xfunction,yfunction,alphafundtion,time)
-</b><br>
-Can change the results that occur when using the function <a href="destroyobject_animation_default.md">uiz_destroyobject_animation_default(id)</a>
-By default if this function isn't called on an object the animation will be like: uiz_setdestroyanimation(window,uiz_straight,uiz_straight,uiz_straight,0.5);<br>
+```javascript
+uiz_destroyObject_setDestroyAnimation(window,uiz_straight,uiz_straight,uiz_straight,0.5);
+```
+
 -id: The instance id of an object.<br>
 -destroyxfunction: The animation for the width when the object is being destroyed.<br>
 -destroyyfunction: The animation for the height when the object is being destroyed.<br>
 -destroyafunction: The animation for the alpha when the object is being destroyed.<br>
 -destroyspeed: The time in seconds the animation for destroying the object.<br>
-</p>
-
-</BODY>
-</HTML>
-
-
-
-
-</BODY>
-</HTML>

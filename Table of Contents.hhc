@@ -526,7 +526,7 @@
 		</OBJECT>
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_setopeninganimation">
+			<param name="Name" value="uiz_animation_setOpeningAnimation">
 			<param name="Local" value="setopeninganimation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">

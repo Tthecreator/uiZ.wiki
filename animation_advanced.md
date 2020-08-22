@@ -1,7 +1,7 @@
 
 <p><b>Advanced animation
 </b><br>
-Most uses of animations in uiz will use the uiz_animation_getfunction function, which only supports one formula, and always takes and returns a value from 0 to 1.<br>
+Most uses of animations in uiz will use the uiz_animation_getFunction function, which only supports one formula, and always takes and returns a value from 0 to 1.<br>
 Advanced animation can hold more formulas, and can have more steps.<br>
 It can be used on any objects(even non-uiz objects) and requires the uiz_animation_init() to be called.<br>
 Using these animation scripts generates a few local variables and arrays for the object which you called the function from.<br>

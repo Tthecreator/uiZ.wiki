@@ -42,10 +42,10 @@ CODE A<br>
 <br>
 CODE A changes depending on whether you are using a background (if  argument2=true).
 if argument2=true then this code is used:<br>
-uiz_destroyobject_animation(r,uiz_zero,uiz_zero,uiz_acceldecel,1)<br>
-uiz_destroyobject_animation_default(r.window)<br>
+uiz_destroyObject_animation(r,uiz_zero,uiz_zero,uiz_acceldecel,1)<br>
+uiz_destroyObject_animation_default(r.window)<br>
 else this code is used(argument2=false):<br>
-uiz_destroyobject_animation_default(r)<br>
+uiz_destroyObject_animation_default(r)<br>
 </p>
 </BODY>
 </HTML>

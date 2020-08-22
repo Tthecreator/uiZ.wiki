@@ -31,7 +31,7 @@ You are not supposed to give this object a parent.
 
 ## Functions
 
-* **uiz_spawnmousemenu(ds_list,destroylist,[optional actionlist],[optional openinganimation xfunction,openinganimation yfunction, openinganimation alphafunction, openingtime]):** Spawns in a obj_uiZ_mousemenu object and destroys any that already exist. If have argument 3 or higher filled in you will NEED to fill everything up until argument6 (openingtime). Some optional arguments of this object look like those of the [uiz_setopeninganimation](setopeninganimation) function.
+* **uiz_spawnmousemenu(ds_list,destroylist,[optional actionlist],[optional openinganimation xfunction,openinganimation yfunction, openinganimation alphafunction, openingtime]):** Spawns in a obj_uiZ_mousemenu object and destroys any that already exist. If have argument 3 or higher filled in you will NEED to fill everything up until argument6 (openingtime). Some optional arguments of this object look like those of the [uiz_animation_setOpeningAnimation](setopeninganimation) function.
   * **ds_list:** A ds list containing all items that should be inside the menu.
   * **destroylist:** Boolean value whether the given ds list(s) should be automatically destroyed when the mousemenu get destroyed.
   * **actionlist:** A ds list containing scripts that should be executed when pressing an item on the menu. Leave this at -1 or empty if you don't want this.
