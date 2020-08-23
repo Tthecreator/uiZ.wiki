@@ -1,7 +1,7 @@
 # Wiki pages
 
 
-<details><summary><a href="/"><b>🏡Home / General</b></summary><div style="margin-left: 40px;">
+<details><summary><a href="/Tthecreator/uiZ/wiki"><b>🏡Home / General</b></summary><div style="margin-left: 40px;">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Welcome**](Home)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Contact Me**](contact)  
@@ -18,7 +18,7 @@
 </details>
 
 <details><summary>
-↕️ [**Positioning**](Position)  
+<a href="/Tthecreator/uiZ/wiki/Position"><b>↕️ Positioning</b></a> 
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Positioning and sizing**](Position)
@@ -41,7 +41,7 @@
 </details>
 
 <details><summary>
-👪 [**Parent**](Parent)
+<a href="/Tthecreator/uiZ/wiki/Parent"><b>👪 Parent</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_children_adopt**](children_adopt)  
@@ -53,12 +53,12 @@
 </details>
 
 <details><summary>
-📃 [**Templates and Examples**](templates)  
+<a href="/Tthecreator/uiZ/wiki/templates"><b>📃 Templates and Examples</b></a>
 </summary><div class="sum">
 
 <details><summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-🎈 [**Object Templates**](templates)  
+<a href="/Tthecreator/uiZ/wiki/templates"><b>🎈 Object Templates</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template**](template)  
@@ -70,7 +70,7 @@
 
 <details><summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-💻 [**App Templates**](templates)  
+<a href="/Tthecreator/uiZ/wiki/templates"><b>💻 App Templates</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -82,7 +82,7 @@
 
 <details><summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-📃 [**Examples**](templates)  
+<a href="/Tthecreator/uiZ/wiki/templates"><b>📃 Examples</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -95,7 +95,7 @@
 </details>
 
 <details><summary>
-🌆 [**Background**](backgrounds)
+<a href="/Tthecreator/uiZ/wiki/backgrounds"><b>🌆 Background</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Object backgrounds**](backgrounds)
@@ -112,7 +112,7 @@
 </details>
 
 <details><summary>
-🎈 [**Objects**](Objects)  
+<a href="/Tthecreator/uiZ/wiki/Objects"><b>🎈 Objects</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_3waybutton**](3waybutton)  
@@ -168,7 +168,7 @@
 </details>
 
 <details><summary>
-🎈 [**Other object scripts**](Other_object_scripts)  
+<a href="/Tthecreator/uiZ/wiki/Other_object_scripts"><b>🎈 Other object scripts</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_frame_disablescroll_x/y**](frame_disablescroll)  
@@ -195,7 +195,7 @@
 </details>
 
 <details><summary>
-🎈 [**Object_functions**](Object_functions)  
+<a href="/Tthecreator/uiZ/wiki/Object_functions"><b>🎈 Object_functions</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_beginstep_nomouse**](beginstep_nomouse)  
@@ -206,7 +206,7 @@
 </details>
 
 <details><summary>
-🚫 [**Destroy**](Destroy)  
+<a href="/Tthecreator/uiZ/wiki/Destroy"><b>🚫 Destroy</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_destroyObject_setDestroyAnimation**](setdestroyanimation)  
@@ -219,7 +219,7 @@
 </details>
 
 <details><summary>
-🐭 [**Mouse**](Mouse)  
+<a href="/Tthecreator/uiZ/wiki/Mouse"><b>🐭 Mouse</b></a>  
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_mouse_isonobject_leftcheck**](mouse_inonobject_leftcheck)  
@@ -236,7 +236,7 @@
 </details>
 
 <details><summary>
-💻 [**Windows (uiz)**](windows)  
+<a href="/Tthecreator/uiZ/wiki/windows"><b>💻 Windows (uiz)</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_window_create**](window_create)  
@@ -247,7 +247,7 @@
 </details>
 
 <details><summary>
-🌌 [**Animations**](animation)  
+<a href="/Tthecreator/uiZ/wiki/animation"><b>🌌 Animations  
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_animation_setOpeningAnimation**](setopeninganimation)  
@@ -258,7 +258,7 @@
 </details>
 
 <details><summary>
-📒  [**Numbers**](Numbers)  
+<a href="/Tthecreator/uiZ/wiki/Numbers"><b>📒 Numbers</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_pxtodp x/y**](pxtodp)  
@@ -278,7 +278,7 @@
 </details>
 
 <details><summary>
-📒  [**Strings**](Strings)  
+<a href="/Tthecreator/uiZ/wiki/Strings"><b>📒 Strings</b></a> 
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_removechars**](removechars)  
@@ -307,7 +307,7 @@
 </details>
 
 <details><summary>
- ❓  [**General**](General)
+<a href="/Tthecreator/uiZ/wiki/General"><b>❓ General</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpos x/y _simple**](getpos_simple)  
@@ -331,7 +331,7 @@
 </details>
 
 <details><summary>
-💻 [**Windows (os)**](Windows_os)  
+<a href="/Tthecreator/uiZ/wiki/Windows_os"><b>💻 Windows (os)</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_window_center**](window_center)  
@@ -342,7 +342,7 @@
 </details>
 
 <details><summary>
-✏️ [**Draw**](Draw)  
+<a href="/Tthecreator/uiZ/wiki/Draw"><b>✏️ [**Draw**](Draw)</b></a> 
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_sprite_points**](draw_sprite_points)  
@@ -369,7 +369,7 @@
 </details>
 
 <details><summary>
- 🚩 [**Popup**](Popup)  
+<a href="/Tthecreator/uiZ/wiki/Popup"><b>🚩 Popup</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_popup_yesno**](popup_yesno)  
@@ -380,7 +380,7 @@
 </details>
 
 <details><summary>
-📂 [**Files**](Files)  
+<a href="/Tthecreator/uiZ/wiki/Files"><b>📂 Files</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixfilename**](fixfilename)  
@@ -391,7 +391,7 @@
 </details>
 
 <details><summary>
-📇 [**Frameset**](Frameset)
+<a href="/Tthecreator/uiZ/wiki/frameset"><b>📇 Frameset</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Framesets in general**](frameset)
@@ -400,7 +400,7 @@
 </details>
 
 <details><summary>
-📇 [**Grid**](Grid)  
+<a href="/Tthecreator/uiZ/wiki/grids"><b>📇 Grid</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_grid_cells w/h**](uiz_grid_cells)  
@@ -419,5 +419,3 @@
 
 </div>
 </details>
-
-
