@@ -1,7 +1,7 @@
 # Wiki pages
 
 
-<details><summary>🏡 [**Home / General**](Home)</summary><div style="margin-left: 40px;">
+<details><summary><a href="/"><b>🏡Home / General</b></summary><div style="margin-left: 40px;">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Welcome**](Home)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Contact Me**](contact)  
