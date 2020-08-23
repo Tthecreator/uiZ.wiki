@@ -279,12 +279,6 @@ To write your own texturescript, you just make a script and set it to an object 
 * **rly:** The bottom right y coordinate of the outer boundary of your object.
 * **width:** The width of the outer boundary of your object.
 * **height:** The height of the outer boundary of your object.
-* **ix:** The upper left x coordinate of the outer boundary of your object.
-* **iy:** The upper left y coordinate of the inner boundary of your object.
-* **ilx:** The bottom right x coordinate of the inner boundary of your object.
-* **ily:** The bottom right y coordinate of the inner boundary of your object.
-* **iwidth:** The width of the inner boundary of your object.
-* **iheight:** The height of the inner boundary of your object.
 * **bkmar:** The margin given to your background. You may use this however you see fit.
 * **bkspr:** The sprite given to your background. You may use this however you see fit.
 * **bkcol:** The color given to your background. You may use this however you see fit.

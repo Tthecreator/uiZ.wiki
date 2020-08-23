@@ -4,6 +4,8 @@ To define the position of an object you need to set two things: the position and
 
 To set the position, you can either set some variables, or you can use functions to set those variables. (The latter is recommended as it leads to cleaner code and has GM autocomplete support when writing code.)
 
+Another integral part of the positioning system about [**inner margins and boundaries is placed on a separate page**](margins_and_boundaries). These mostly focus on the changes to an object that affect it's children's position. However, the "outer margin" section on the page does affect the positioning of that object itself.
+
 ## Position variables
 
 <details>
@@ -357,7 +359,22 @@ When choosing a position (let's consider x = 100px and y = 100px), you define a 
 
 Normally, you don't actually have to worry about the set point. By default, it is set to uiz_auto meaning that the position type defines what set point to use. Look at the "Default set point" column in the "positioning constants" table above.
 
-The following usable constants are available:
+For the set point, you can use these functions:
+
+* **uiz_setPoint(instanceid, x, y):**
+  * **instanceid:** what object's set point you want to change
+  * **x:** The horizontal component of the set point. Please see the "set point constants" table below.
+  * **y:** The vertical component of the set point. Please see the "set point constants" table below.
+* **uiz_setPoint_x(instanceid, x):**
+  * **instanceid:** what object's set point you want to change
+  * **x:** The horizontal component of the set point. Please see the "set point constants" table below.
+* **uiz_setPoint_y(instanceid, y):**
+  * **instanceid:** what object's set point you want to change
+  * **y:** The vertical component of the set point. Please see the "set point constants" table below.
+  
+
+### set point constants
+
 <table border="1">
 <tr>
       <th><b>Constant</b></th>
@@ -405,3 +422,4 @@ The following usable constants are available:
 </table>
 
 Alternatively, you can use any value between 0 or 1 to select any arbitrary point on your object.
+
