@@ -255,7 +255,7 @@ folders=uiz_xml_loadstring('
 </C>
 ')
 folderview=uiz_c(obj_uiZ_treelist);
-uiz_setparent(folderview,win);
+uiz_setParent(folderview,win);
 folderview.posinframey=uiz_fill;
 folderview.posinframex=uiz_fill;
 uiz_treelist_setxml(folderview,folders);//set and load the xml

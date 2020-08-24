@@ -78,7 +78,7 @@ f.posvalwtype=px
 f.posvalhtype=px
 uiz_fixgeneralpos(f)
 o=uiz_c(obj_uiZ_drawdslist)
-uiz_setparent(o,f)
+uiz_setParent(o,f)
 o.posinframex=uiz_fill
 o.posinframey=uiz_fill
 

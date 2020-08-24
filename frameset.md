@@ -187,15 +187,15 @@ frame_middle=uiz_frameset_getObject(anchor_1,1)//the id of the middle canvas.
 frame_bottom=uiz_frameset_getObject(anchor_1,2)//the id of a bottom canvas.
 //We can now use these frames:
 button=uiz_c(obj_uiZ_button);
-uiz_setparent(button,frame_top);
+uiz_setParent(button,frame_top);
 button.posinframex=uiz_fill;
 button.posinframey=uiz_fill;
 grad=uiz_c(obj_uiZ_gradientsquare);
-uiz_setparent(grad,frame_middle);
+uiz_setParent(grad,frame_middle);
 grad.posinframex=uiz_fill;
 grad.posinframey=uiz_fill;
 spr=uiz_c(obj_uiZ_sprite);
-uiz_setparent(spr,frame_bottom);
+uiz_setParent(spr,frame_bottom);
 spr.posinframex=uiz_fill;
 spr.posinframey=uiz_fill;
 //don't forget to fix;
@@ -237,7 +237,7 @@ rightCanvas = uiz_frameset_getObject(anchor_1, 1)//the id of a right sprite.
 
 //create clock inside or right canvas
 clock = uiz_c(obj_uiZ_clock);
-uiz_setparent(clock, rightCanvas);
+uiz_setParent(clock, rightCanvas);
 uiz_size(clock, 1, fcmin, 1, fcmin);
 uiz_position(clock, 0, uiz_center, 0, uiz_center);//it doesn't matter what we fill in for argument 1 or 3 (starting from 0), because we use uiz_center.
 

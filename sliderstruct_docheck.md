@@ -12,7 +12,7 @@ case 0:<br>
 //left frame<br>
 var fr=uiz_sliderstruct_getnewframe(sliderstruct)<br>
 frameobject=uiz_c(obj_uiZ_rotator)<br>
-uiz_setparent(frameobject,fr)<br>
+uiz_setParent(frameobject,fr)<br>
 frameobject.posinframex=uiz_fill;<br>
 frameobject.posinframey=uiz_fill;<br>
 uiz_fixgeneralpos(frameobject)<br>
@@ -21,7 +21,7 @@ case 1:<br>
 //middle frame<br>
 var fr=uiz_sliderstruct_getnewframe(sliderstruct)<br>
 frameobject=uiz_c(obj_uiZ_drawloadingcirc)<br>
-uiz_setparent(frameobject,fr)<br>
+uiz_setParent(frameobject,fr)<br>
 frameobject.posinframex=uiz_fill;<br>
 frameobject.posinframey=uiz_fill;<br>
 uiz_fixgeneralpos(frameobject)<br>
@@ -30,7 +30,7 @@ case 2:<br>
 //right frame<br>
 var fr=uiz_sliderstruct_getnewframe(sliderstruct)<br>
 frameobject=uiz_c(obj_uiZ_sprbutton)<br>
-uiz_setparent(frameobject,fr)<br>
+uiz_setParent(frameobject,fr)<br>
 frameobject.posinframex=uiz_fill;<br>
 frameobject.posinframey=uiz_fill;<br>
 uiz_fixgeneralpos(frameobject)<br>

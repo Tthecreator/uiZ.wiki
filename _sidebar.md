@@ -18,6 +18,18 @@
 </details>
 
 <details><summary>
+<a href="/Tthecreator/uiZ/wiki/Parent"><b>👪 Parent</b></a>
+</summary><div class="sum">
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_children_adopt**](children_adopt)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_hasparentinchain**](hasparentinchain)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_haschild**](haschild)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_setParent**](setparent)
+
+</div>
+</details>
+
+<details><summary>
 ↕️<a href="/Tthecreator/uiZ/wiki/Position"><b> Positioning</b></a> 
 </summary><div class="sum">
 
@@ -44,18 +56,6 @@
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Depth in general**](Depth)  
-
-</div>
-</details>
-
-<details><summary>
-<a href="/Tthecreator/uiZ/wiki/Parent"><b>👪 Parent</b></a>
-</summary><div class="sum">
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_children_adopt**](children_adopt)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_hasparentinchain**](hasparentinchain)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_haschild**](haschild)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_setparent**](setparent)
 
 </div>
 </details>

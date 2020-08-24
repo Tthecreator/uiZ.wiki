@@ -69,7 +69,7 @@ This image has been generated using:
 
 ```javascript
 o=uiz_c(obj_uiZ_spriteanimationbutton);
-uiz_setparent(o,win);//win is a window created before this snippit
+uiz_setParent(o,win);//win is a window created before this snippit
 o.posinframex=uiz_center
 o.posinframey=uiz_center
 o.posvalwtype=px;

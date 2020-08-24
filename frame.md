@@ -92,14 +92,14 @@ win=uiz_window_create(250,px,100,px)
 uiz_fixgeneralpos(win);
 
 f=uiz_c(obj_uiZ_frame);
-uiz_setparent(f,win);
+uiz_setParent(f,win);
 f.posinframex=uiz_fill;
 f.posinframey=uiz_fill;
 uiz_frame_setscrollable(f,true,true);
 
 
 o=uiz_c(obj_uiZ_easybutton);
-uiz_setparent(o,f);
+uiz_setParent(o,f);
 o.posinframex=uiz_snapleft;
 o.posinframey=uiz_snaptop;
 o.posvalwtype=px;
