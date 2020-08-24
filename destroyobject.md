@@ -1,5 +1,5 @@
 
-<p><b>uiz_destroyobject(id)
+<p><b>uiz_destroyObject(id)
 </b><br>
 Safely destroys an uiZ object.<br>
 It is important you use this script instead of the normal instance_destroy() script, as this script removes the reference to this object from its parent.<br>

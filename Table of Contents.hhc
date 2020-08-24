@@ -451,7 +451,7 @@
 			<param name="Local" value="destroyobject_animation_default.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_destroyobject_notself">
+			<param name="Name" value="uiz_destroyObject_notself">
 			<param name="Local" value="destroyobject_notself.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
@@ -459,7 +459,7 @@
 			<param name="Local" value="destroy_animation.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_destroyobject">
+			<param name="Name" value="uiz_destroyObject">
 			<param name="Local" value="destroyobject.md">
 			</OBJECT>
 	</UL>

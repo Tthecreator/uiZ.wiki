@@ -217,12 +217,7 @@
 <a href="/Tthecreator/uiZ/wiki/Destroy"><b>🚫 Destroy</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_destroyObject_setDestroyAnimation**](setdestroyanimation)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_destroyobject_animation_default**](destroyobject_animation_default)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_destroyobject_notself**](destroyobject_notself)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_destroy_animation**](destroy_animation)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_destroyobject**](destroyobject)
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Destroying in general**](Destroy)
 </div>
 </details>
 
@@ -350,7 +345,7 @@
 </details>
 
 <details><summary>
-<a href="/Tthecreator/uiZ/wiki/Draw"><b>✏️ [**Draw**](Draw)</b></a> 
+<a href="/Tthecreator/uiZ/wiki/Draw"><b>✏️ Draw</b></a> 
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_sprite_points**](draw_sprite_points)  
