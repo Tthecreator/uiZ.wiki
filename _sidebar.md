@@ -18,11 +18,10 @@
 </details>
 
 <details><summary>
-<a href="/Tthecreator/uiZ/wiki/Position"><b>↕️ Positioning</b></a> 
+↕️<a href="/Tthecreator/uiZ/wiki/Position"><b> Positioning</b></a> 
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Positioning and sizing**](Position)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Margins and boundaries**](margins_and_boundaries)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Margins and boundaries**](margins_and_boundaries)
 
 <!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpositionvalue**](getpositionvalue)  
@@ -36,6 +35,15 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**posinframe x/y**](posinframe)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**posval w/h type**](posvaltype)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_pxtoval x/y**](pxtoval)   -->
+
+</div>
+</details>
+
+<details><summary>
+🏕<a href="/Tthecreator/uiZ/wiki/Depth"><b> Depth</b></a>
+</summary><div class="sum">
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Depth in general**](Depth)  
 
 </div>
 </details>

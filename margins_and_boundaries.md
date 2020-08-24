@@ -58,3 +58,25 @@ The background margin is single margin that will be added to every side of the i
   * **useBackgroundMargins[true]:** Add the background margin of this object to the inner margins of the object.
 
 Enabled or disabled the use of background margins may not be directly visible on the object itself, but may nudge the children over by a few pixels.
+
+## add values
+
+Inside of the uiZ engine there is the possibility to add a certain offset to every object in a parent. Internally, this is used for things like scrollable area's but you may be able to utilize this too. (Although you are not very likely to ever need this)
+
+These variables can be set:
+
+* **addx:** A value in pixels which defines how far objects within this object should be offset to the right. (Use negative values for an offset to the left)
+* **addy:** A value in pixels which defines how far objects within this object should be offset to the bottom. (Use negative values for an offset to the top)
+
+You can use these functions:
+
+* **uiz_add(instanceid, addX, addY):**
+  * **instanceid:** The id of any created uiZ object.
+  * **addX:** A value in pixels which defines how far objects within this object should be offset to the right. (Use negative values for an offset to the left)
+  * **addY:** A value in pixels which defines how far objects within this object should be offset to the bottom. (Use negative values for an offset to the top)
+* **uiz_addx(instanceid, addX):**
+  * **instanceid:** The id of any created uiZ object.
+  * **addX:** A value in pixels which defines how far objects within this object should be offset to the right. (Use negative values for an offset to the left)
+* **uiz_addY(instanceid, addY):**
+  * **instanceid:** The id of any created uiZ object.
+  * **addY:** A value in pixels which defines how far objects within this object should be offset to the bottom. (Use negative values for an offset to the top)
