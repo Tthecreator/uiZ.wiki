@@ -345,7 +345,7 @@
 </details>
 
 <details><summary>
-<a href="/Tthecreator/uiZ/wiki/Draw"><b>✏️ Draw</b></a> 
+<a href="/Tthecreator/uiZ/wiki/Draw"><b>✏️ Draw</b></a>
 </summary><div class="sum">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_hueSquare**](draw_huesquare)
@@ -403,9 +403,9 @@
 <a href="/Tthecreator/uiZ/wiki/Files"><b>📂 Files</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixfilename**](fixfilename)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_checkpath**](checkpath)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixpath**](fixpath)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixFileName**](fixfilename)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_checkPath**](checkpath)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixPath**](fixpath)  
 
 </div>
 </details>
