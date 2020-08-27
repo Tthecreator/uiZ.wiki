@@ -52,6 +52,15 @@
 </details>
 
 <details><summary>
+🛠<a href="/Tthecreator/uiZ/wiki/Fixing"><b> Fixing</b></a>
+</summary><div class="sum">
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Fixing in general**](Fixing)  
+
+</div>
+</details>
+
+<details><summary>
 🏕<a href="/Tthecreator/uiZ/wiki/Depth"><b> Depth</b></a>
 </summary><div class="sum">
 
