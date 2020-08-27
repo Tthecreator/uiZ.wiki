@@ -8,7 +8,7 @@ When you have positioned and sized an object, you give it it's outer boundaries.
 
 However, all objects also have inner boundaries. Those don't always affect the way an object looks, but they have effects on the positioning of any children placed in your object. Your children are always placed within the inner object boundaries. So if you object has an inner boundary of (310px,60px) to (390px,140px) and you place an object inside of it with a uiz_fill positioning type, the child's outer coordinates will be (310px,60px) to (390px,140px).
 
-<img src="positioning\boundaries.png">
+<img src="positioning/boundaries.png">
 
 The outer coordinates of an object can always be accessed using the variables rx, ry, rlx and rly. These stand for "real x", "real y", "real last x" and "real last y". The rx and ry variables refer to the top-left point of the object while the rlx and rly variables refer to the bottom-right corner of your object. These variables are called "real" because they contain the actual pixel offset from the top/left of your window or display. (So not from the top/left of your parent.)
 
