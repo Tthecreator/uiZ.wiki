@@ -48,6 +48,7 @@ This object also react slightly different to the [global mouse variables](mouse)
   * **instanceid:** the instance id of the instance you want to modify
   * **mark[false]:** marks the frame with a color. (useful for debugging)
   * **markcolor[random color]:** The color to mark the frame with if mark==true.
+  
 * **uiz_frame_debugmark(instanceid,debugmark,markcolor):**
   * **instanceid:** the instance id of the instance you want to modify
   * **debugmark[false]:** Draw a square (with the color of markcolor) at the positions of the

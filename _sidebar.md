@@ -1,17 +1,16 @@
 # Wiki pages
 
-
 <details><summary><a href="/Tthecreator/uiZ/wiki"><b>🏡Home / General</b></summary><div style="margin-left: 40px;">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Welcome**](Home)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Contact Me**](contact)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**built in object-variables and functions**](builtinvariables)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_c**](uiz_c)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Game Maker Studio 2.x Importing**](import)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Containment in general**](containment)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Tips for color palettes**](colortips)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Texture modes**](texturemodes)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Fonts**](font)  
+[**Welcome**](Home)  
+[**Contact Me**](contact)  
+[**built in object-variables and functions**](builtinvariables)  
+[**uiz_c**](uiz_c)  
+[**Game Maker Studio 2.x Importing**](import)  
+[**Containment in general**](containment)  
+[**Tips for color palettes**](colortips)  
+[**Texture modes**](texturemodes)  
+[**Fonts**](font)  
 
 </div>
 
@@ -21,10 +20,10 @@
 <a href="/Tthecreator/uiZ/wiki/Parent"><b>👪 Parent</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_children_adopt**](children_adopt)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_hasparentinchain**](hasparentinchain)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_haschild**](haschild)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_setParent**](setparent)
+[**uiz_children_adopt**](children_adopt)  
+[**uiz_hasparentinchain**](hasparentinchain)  
+[**uiz_haschild**](haschild)  
+[**uiz_setParent**](setparent)
 
 </div>
 </details>
@@ -33,20 +32,8 @@
 ↕️<a href="/Tthecreator/uiZ/wiki/Position"><b> Positioning</b></a> 
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Positioning and sizing**](Position)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Margins and boundaries**](margins_and_boundaries)
-
-<!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpositionvalue**](getpositionvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpositionvalue_range**](getpositionvalue_range)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpositionvalue_margins**](getpositionvalue_margins)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpositionvalue_marginrange**](getpositionvalue_marginrange)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getdivisionmiddles**](getdivisionframes)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getdivisionmiddles_range**](getdivisionframes_range)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getdivisionmiddles_margin**](getdivisionframes_margin)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getdivisionmiddles_marginrange**](getdivisionframes_marginrange)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**posinframe x/y**](posinframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**posval w/h type**](posvaltype)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_pxtoval x/y**](pxtoval)   -->
+[**Positioning and sizing**](Position)
+[**Margins and boundaries**](margins_and_boundaries)
 
 </div>
 </details>
@@ -55,7 +42,7 @@
 🛠<a href="/Tthecreator/uiZ/wiki/Fixing"><b> Fixing</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Fixing in general**](Fixing)  
+[**Fixing in general**](Fixing)  
 
 </div>
 </details>
@@ -64,7 +51,7 @@
 🏕<a href="/Tthecreator/uiZ/wiki/Depth"><b> Depth</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Depth in general**](Depth)  
+[**Depth in general**](Depth)  
 
 </div>
 </details>
@@ -74,35 +61,35 @@
 </summary><div class="sum">
 
 <details><summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 <a href="/Tthecreator/uiZ/wiki/templates"><b>🎈 Object Templates</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template**](template)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template_scrollbar**](template_scrollbar)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template_background**](template_background)
+[**obj_uiZ_template**](template)  
+[**obj_uiZ_template_scrollbar**](template_scrollbar)
+[**obj_uiZ_template_background**](template_background)
 
 </div>
 </details>
 
 <details><summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 <a href="/Tthecreator/uiZ/wiki/templates"><b>💻 App Templates</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [**obj_uiZ_template_0**](template_0)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_template_1**](template_1)
+[**obj_uiZ_template_1**](template_1)
 
 </div>
 </details>
 
 <details><summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 <a href="/Tthecreator/uiZ/wiki/templates"><b>📃 Examples</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [**obj_uiZ_serverbrowser**](serverbrowser)
 
 </div>
@@ -115,13 +102,13 @@
 <a href="/Tthecreator/uiZ/wiki/backgrounds"><b>🌆 Background</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Object backgrounds**](backgrounds)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**back scripts with extra**](backprefix)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**prefixes**](backprefix)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_back_at**](back_at)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_back**](back)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_back_circlestitch**](backgrounds/circlestitch)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_back_circlestitch_specialmargins**](backgrounds/circlestitch_specialmargins)  
+[**Object backgrounds**](backgrounds)
+[**back scripts with extra**](backprefix)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**prefixes**](backprefix)  
+[**uiz_back_at**](back_at)  
+[**uiz_back**](back)  
+[**uiz_back_circlestitch**](backgrounds/circlestitch)  
+[**uiz_back_circlestitch_specialmargins**](backgrounds/circlestitch_specialmargins)  
 
 </div>
 </details>
@@ -132,52 +119,52 @@
 <a href="/Tthecreator/uiZ/wiki/Objects"><b>🎈 Objects</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_3waybutton**](3waybutton)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_button**](button)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_checkbox**](checkbox)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_clock**](clock)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_colorbox**](colorbox)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_cover**](cover)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_drawdslist**](drawdslist)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_dropdown**](dropdown)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_easybutton**](easybutton)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_frame**](frame)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_framescrollbar**](framescrollbar)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_functionbar**](functionbar)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_gradientsquare**](gradientsquare)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_gradientroundrect**](gradientroundrect)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_gridlist**](gridlist)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_huesquare**](huequare)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_loadingbar**](loadingbar)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_loadingcircle**](loadingcircle)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_menubutton**](menubutton)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_mouseband**](mouseband)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_mousemenu**](mousemenu)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_radiobox**](obj_uiZ_radiobox)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_rotator**](rotator)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_slider**](slider)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_scrollbar**](scrollbar)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_slider_2col**](slider_2col)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_slickslider**](slickslider)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_slideframe**](sliderframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_sprbutton**](sprbutton)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_spriteanimationbutton**](spriteanimationbutton)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_spritecounter**](spritecounter)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_stringbox**](stringbox)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_sliderstruct**](sliderstruct)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_surfacecanvas**](surfacecanvas)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_sprite**](sprite)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_square**](square)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_squarebutton**](squarebutton)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_swipicon**](swipicon)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_switch**](switch)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_tabslider**](tabslider)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_tabs**](tabs)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_treelist**](treelist)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_text**](text)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_text_background**](text_background)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_textarea**](textarea)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**obj_uiZ_valuebox**](valuebox)  
+[**obj_uiZ_3waybutton**](3waybutton)  
+[**obj_uiZ_button**](button)  
+[**obj_uiZ_checkbox**](checkbox)  
+[**obj_uiZ_clock**](clock)  
+[**obj_uiZ_colorbox**](colorbox)  
+[**obj_uiZ_cover**](cover)  
+[**obj_uiZ_drawdslist**](drawdslist)
+[**obj_uiZ_dropdown**](dropdown)  
+[**obj_uiZ_easybutton**](easybutton)  
+[**obj_uiZ_frame**](frame)  
+[**obj_uiZ_framescrollbar**](framescrollbar)  
+[**obj_uiZ_functionbar**](functionbar)  
+[**obj_uiZ_gradientsquare**](gradientsquare)  
+[**obj_uiZ_gradientroundrect**](gradientroundrect)  
+[**obj_uiZ_gridlist**](gridlist)  
+[**obj_uiZ_huesquare**](huequare)  
+[**obj_uiZ_loadingbar**](loadingbar)  
+[**obj_uiZ_loadingcircle**](loadingcircle)  
+[**obj_uiZ_menubutton**](menubutton)  
+[**obj_uiZ_mouseband**](mouseband)  
+[**obj_uiZ_mousemenu**](mousemenu)  
+[**obj_uiZ_radiobox**](obj_uiZ_radiobox)  
+[**obj_uiZ_rotator**](rotator)  
+[**obj_uiZ_slider**](slider)  
+[**obj_uiZ_scrollbar**](scrollbar)  
+[**obj_uiZ_slider_2col**](slider_2col)  
+[**obj_uiZ_slickslider**](slickslider)  
+[**obj_uiZ_slideframe**](sliderframe)  
+[**obj_uiZ_sprbutton**](sprbutton)  
+[**obj_uiZ_spriteanimationbutton**](spriteanimationbutton)  
+[**obj_uiZ_spritecounter**](spritecounter)  
+[**obj_uiZ_stringbox**](stringbox)  
+[**obj_uiZ_sliderstruct**](sliderstruct)  
+[**obj_uiZ_surfacecanvas**](surfacecanvas)  
+[**obj_uiZ_sprite**](sprite)
+[**obj_uiZ_square**](square)  
+[**obj_uiZ_squarebutton**](squarebutton)  
+[**obj_uiZ_swipicon**](swipicon)  
+[**obj_uiZ_switch**](switch)  
+[**obj_uiZ_tabslider**](tabslider)  
+[**obj_uiZ_tabs**](tabs)  
+[**obj_uiZ_treelist**](treelist)  
+[**obj_uiZ_text**](text)  
+[**obj_uiZ_text_background**](text_background)  
+[**obj_uiZ_textarea**](textarea)  
+[**obj_uiZ_valuebox**](valuebox)  
 
 </div>
 </details>
@@ -188,25 +175,25 @@
 <a href="/Tthecreator/uiZ/wiki/Other_object_scripts"><b>🎈 Other object scripts</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_frame_disablescroll_x/y**](frame_disablescroll)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_tabslider_setvalue**](tabslider_setvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_sliderstruct_getnewframe**](sliderstruct_getnewframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_sliderframe_setvalue**](sliderframe_setvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_dropdown_setvalue_listpos**](dropdown_setvalue_listpos)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_dropdown_setvalue**](dropdown_setvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_spriteanimationbutton_getintervalue**](uiz_spriteanimationbutton_getintervalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_spriteanimationbutton_getintervalue_animation**](uiz_spriteanimationbutton_getintervalue_animation)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_spriteanimationbutton_isinanimation**](spriteanimationbutton_isinanimation)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getmaxyscrollinframe**](getmaxyscrollinframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getmaxxscrollinframe**](getmaxxscrollinframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getminxinframe**](getminxinframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_sliderstruct_docheck**](sliderstruct_docheck)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getmaxxinframe**](getmaxxinframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getminyinframe**](getminyinframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getmaxyinframe**](getmaxyinframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_slickslider_setvalue**](slickslider_setvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_slider_setvalue**](slider_setvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_spawnmousemenu**](spawnmousemenui)  
+[**uiz_frame_disablescroll_x/y**](frame_disablescroll)  
+[**uiz_tabslider_setvalue**](tabslider_setvalue)  
+[**uiz_sliderstruct_getnewframe**](sliderstruct_getnewframe)  
+[**uiz_sliderframe_setvalue**](sliderframe_setvalue)  
+[**uiz_dropdown_setvalue_listpos**](dropdown_setvalue_listpos)  
+[**uiz_dropdown_setvalue**](dropdown_setvalue)  
+[**uiz_spriteanimationbutton_getintervalue**](uiz_spriteanimationbutton_getintervalue)  
+[**uiz_spriteanimationbutton_getintervalue_animation**](uiz_spriteanimationbutton_getintervalue_animation)  
+[**uiz_spriteanimationbutton_isinanimation**](spriteanimationbutton_isinanimation)  
+[**uiz_getmaxyscrollinframe**](getmaxyscrollinframe)  
+[**uiz_getmaxxscrollinframe**](getmaxxscrollinframe)  
+[**uiz_getminxinframe**](getminxinframe)  
+[**uiz_sliderstruct_docheck**](sliderstruct_docheck)  
+[**uiz_getmaxxinframe**](getmaxxinframe)  
+[**uiz_getminyinframe**](getminyinframe)  
+[**uiz_getmaxyinframe**](getmaxyinframe)  
+[**uiz_slickslider_setvalue**](slickslider_setvalue)  
+[**uiz_slider_setvalue**](slider_setvalue)  
+[**uiz_spawnmousemenu**](spawnmousemenui)  
 
 </div>
 </details>
@@ -215,9 +202,9 @@
 <a href="/Tthecreator/uiZ/wiki/Object_functions"><b>🎈 Object_functions</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_beginstep_nomouse**](beginstep_nomouse)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_beginstep**](beginstep)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_objinit**](objinit)
+[**uiz_beginstep_nomouse**](beginstep_nomouse)  
+[**uiz_beginstep**](beginstep)  
+[**uiz_objinit**](objinit)
 
 </div>
 </details>
@@ -226,7 +213,7 @@
 <a href="/Tthecreator/uiZ/wiki/Destroy"><b>🚫 Destroy</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Destroying in general**](Destroy)
+[**Destroying in general**](Destroy)
 </div>
 </details>
 
@@ -234,15 +221,15 @@
 <a href="/Tthecreator/uiZ/wiki/Mouse"><b>🐭 Mouse</b></a>  
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_mouse_isonobject_leftcheck**](mouse_inonobject_leftcheck)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_spawnmousemenu**](spawnmousemenui)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_km_setcolor**](km_setcolor)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_km_retval**](uiz_km_retval)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_mouse_isonobject_**](mouse_inonobject)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_mouse_inonframe_**](mouse_isonframe)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_mouse_ison_**](mouse_ison)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Mouse in general**](mouse)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_set_cursor**](set_cursor)  
+[**uiz_mouse_isonobject_leftcheck**](mouse_inonobject_leftcheck)  
+[**uiz_spawnmousemenu**](spawnmousemenui)  
+[**uiz_km_setcolor**](km_setcolor)  
+[**uiz_km_retval**](uiz_km_retval)  
+[**uiz_mouse_isonobject_**](mouse_inonobject)  
+[**uiz_mouse_inonframe_**](mouse_isonframe)  
+[**uiz_mouse_ison_**](mouse_ison)  
+[**Mouse in general**](mouse)  
+[**uiz_set_cursor**](set_cursor)  
 
 </div>
 </details>
@@ -251,9 +238,9 @@
 <a href="/Tthecreator/uiZ/wiki/windows"><b>💻 Windows (uiz)</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_window_create**](window_create)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_window_create_animation**](window_create_animation)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Windows in general**](windows)
+[**uiz_window_create**](window_create)  
+[**uiz_window_create_animation**](window_create_animation)  
+[**Windows in general**](windows)
 
 </div>
 </details>
@@ -262,9 +249,9 @@
 <a href="/Tthecreator/uiZ/wiki/animation"><b>🌌 Animations  
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_animation_setOpeningAnimation**](setopeninganimation)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_animation_objectresize**](animation_objectresize)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Animations in general**](animation)  
+[**uiz_animation_setOpeningAnimation**](setopeninganimation)  
+[**uiz_animation_objectresize**](animation_objectresize)
+[**Animations in general**](animation)  
 
 </div>
 </details>
@@ -273,18 +260,18 @@
 <a href="/Tthecreator/uiZ/wiki/Numbers"><b>📒 Numbers</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_pxtodp x/y**](pxtodp)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getnumbers**](getnumbers)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_remdecimal**](uiz_remdecimal)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_spaceareas_format_newlist**](spaceareas_format_newlist)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_spaceareas_format_changelist**](spaceareas_format_changelist)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_ds_list_resize**](ds_list_resize)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_randomcolor**](randomcolor)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_sc**](sc)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_sign**](sign)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_positify**](positify)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_generaterandomdigits**](generaterandomdigits)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_realgetdecimalpoints**](realgetdecimalpoints)  
+[**uiz_pxtodp x/y**](pxtodp)  
+[**uiz_getnumbers**](getnumbers)  
+[**uiz_remdecimal**](uiz_remdecimal)  
+[**uiz_spaceareas_format_newlist**](spaceareas_format_newlist)  
+[**uiz_spaceareas_format_changelist**](spaceareas_format_changelist)  
+[**uiz_ds_list_resize**](ds_list_resize)  
+[**uiz_randomcolor**](randomcolor)  
+[**uiz_sc**](sc)  
+[**uiz_sign**](sign)  
+[**uiz_positify**](positify)  
+[**uiz_generaterandomdigits**](generaterandomdigits)  
+[**uiz_realgetdecimalpoints**](realgetdecimalpoints)  
 
 </div>
 </details>
@@ -293,27 +280,27 @@
 <a href="/Tthecreator/uiZ/wiki/Strings"><b>📒 Strings</b></a> 
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_removechars**](removechars)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getlines**](getlines)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_gettextlines_contained_infy**](gettextlines_contained_infy)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_gettextlines_contained**](gettextlines_contained)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_gettext_contained**](gettext_contained)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_stringfind_at**](stringfind_at)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_string_replace**](string_replace)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_string_copy**](string_copy)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_returncharaddon**](returncharaddon)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_charcanhaveaddon**](charcanhaveaddon)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_charisnumberortext**](charisnumberortext)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_removechars_nontextornumber**](removechars_nontextornumber)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_charisnumber**](charisnumber)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getvalidvariablename**](getvalidvariablename)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fromlaststringchars**](fromlaststringchars)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_laststringchars**](laststringchars)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_string_repeat**](string_repeat)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_changechar**](changechar)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_stringfind**](stringfind)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_removechar**](removechar)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_addchar**](addchar)
+[**uiz_removechars**](removechars)  
+[**uiz_getlines**](getlines)  
+[**uiz_gettextlines_contained_infy**](gettextlines_contained_infy)  
+[**uiz_gettextlines_contained**](gettextlines_contained)  
+[**uiz_gettext_contained**](gettext_contained)  
+[**uiz_stringfind_at**](stringfind_at)  
+[**uiz_string_replace**](string_replace)  
+[**uiz_string_copy**](string_copy)  
+[**uiz_returncharaddon**](returncharaddon)  
+[**uiz_charcanhaveaddon**](charcanhaveaddon)  
+[**uiz_charisnumberortext**](charisnumberortext)  
+[**uiz_removechars_nontextornumber**](removechars_nontextornumber)  
+[**uiz_charisnumber**](charisnumber)  
+[**uiz_getvalidvariablename**](getvalidvariablename)  
+[**uiz_fromlaststringchars**](fromlaststringchars)  
+[**uiz_laststringchars**](laststringchars)  
+[**uiz_string_repeat**](string_repeat)  
+[**uiz_changechar**](changechar)  
+[**uiz_stringfind**](stringfind)  
+[**uiz_removechar**](removechar)  
+[**uiz_addchar**](addchar)
 
 </div>
 </details>
@@ -322,22 +309,22 @@
 <a href="/Tthecreator/uiZ/wiki/General"><b>❓ General</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpos x/y _simple**](getpos_simple)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpos x/y**](getpos)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_countobjects**](countobjects)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_ds_list_resize**](ds_list_resize)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_randomcolor**](randomcolor)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**sdbm**](sdbm)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**dbm**](dbm)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_searchinarray**](searchinarray)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_deletefromlists**](deletefromlists)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_destroydslist**](destroydslist)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_getpos x/y _self**](getpos_self)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_squareinsquare**](squareinsquare)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_keytonumber**](keytonumber)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_reversepos**](reversepos)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_init**](init)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_postypeisvariable**](postypeisvariable)  
+[**uiz_getpos x/y _simple**](getpos_simple)  
+[**uiz_getpos x/y**](getpos)  
+[**uiz_countobjects**](countobjects)  
+[**uiz_ds_list_resize**](ds_list_resize)  
+[**uiz_randomcolor**](randomcolor)  
+[**sdbm**](sdbm)  
+[**dbm**](dbm)  
+[**uiz_searchinarray**](searchinarray)  
+[**uiz_deletefromlists**](deletefromlists)  
+[**uiz_destroydslist**](destroydslist)  
+[**uiz_getpos x/y _self**](getpos_self)  
+[**uiz_squareinsquare**](squareinsquare)  
+[**uiz_keytonumber**](keytonumber)  
+[**uiz_reversepos**](reversepos)  
+[**uiz_init**](init)  
+[**uiz_postypeisvariable**](postypeisvariable)  
 
 </div>
 </details>
@@ -346,9 +333,9 @@
 <a href="/Tthecreator/uiZ/wiki/Windows_os"><b>💻 Windows (os)</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_window_center**](window_center)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_resetwindowsize**](resetwindowsize)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_setwindowsize**](setwindowsize)
+[**uiz_window_center**](window_center)  
+[**uiz_resetwindowsize**](resetwindowsize)  
+[**uiz_setwindowsize**](setwindowsize)
 
 </div>
 </details>
@@ -357,42 +344,42 @@
 <a href="/Tthecreator/uiZ/wiki/Draw"><b>✏️ Draw</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_hueSquare**](draw_huesquare)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_sprite_points**](draw_sprite_points)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_sprite_wh**](draw_spritewh)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_square**](draw_square)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_square_colour**](draw_square_colour)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_square_rounded_colour_**](draw_square_rounded_colour)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_line_width**](uiz_draw_line_width)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_sprite_tiles_**](draw_sprite_tiles)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_squareButton_**](draw_squarebutton)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_spriteButton_**](draw_spritebutton)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_rectangle_edgeColor**](uiz_draw_rectangle_edgeColor)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[**draw_hueSquare**](draw_huesquare)
+[**draw_sprite_points**](draw_sprite_points)
+[**draw_sprite_wh**](draw_spritewh)
+[**draw_square**](draw_square)
+[**draw_square_colour**](draw_square_colour)
+[**draw_square_rounded_colour_**](draw_square_rounded_colour)
+[**uiz_draw_line_width**](uiz_draw_line_width)
+[**draw_sprite_tiles_**](draw_sprite_tiles)
+[**uiz_draw_squareButton_**](draw_squarebutton)  
+[**uiz_draw_spriteButton_**](draw_spritebutton)
+[**uiz_draw_rectangle_edgeColor**](uiz_draw_rectangle_edgeColor)
+
 [**uiz_html2color**](uiz_htmltocolor)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 [**uiz_textmiddle_**](textmiddle)
 
 
-<!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_sprite_points**](draw_sprite_points)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_htmltocolor**](uiz_htmltocolor)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_squarebutton_differentmouse**](draw_squarebutton_differentmouse)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_sprite_tiles_flippedx**](draw_sprite_tiles_flippedx)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_sprite_tiles_flippedy**](draw_sprite_tiles_flippedy)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_sprite_tiles**](draw_sprite_tiles)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_debugpoint**](draw_debugpoint)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_spritewh**](draw_spritewh)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_huesquare**](draw_huesquare)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_square_colour**](draw_square_colour)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**draw_square**](draw_square)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_squarebutton_independent**](draw_squarebutton_independent)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_draw_squarebutton**](draw_squarebutton)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_drawscrollbar_setvalue**](drawscrollbar_setvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_drawscrollbar_getvalue**](drawscrollbar_getvalue)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_drawscrollbar horizontal/vertical**](drawscrollbar)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_textmiddle_topleft**](textmiddle_topleft)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_textmiddle**](textmiddle)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_drawrectangleedgecolor**](drawrectangleedgecolor) -->
+<!-- [**draw_sprite_points**](draw_sprite_points)  
+[**uiz_htmltocolor**](uiz_htmltocolor)  
+[**uiz_draw_squarebutton_differentmouse**](draw_squarebutton_differentmouse)  
+[**uiz_draw_sprite_tiles_flippedx**](draw_sprite_tiles_flippedx)  
+[**uiz_draw_sprite_tiles_flippedy**](draw_sprite_tiles_flippedy)  
+[**uiz_draw_sprite_tiles**](draw_sprite_tiles)  
+[**draw_debugpoint**](draw_debugpoint)  
+[**draw_spritewh**](draw_spritewh)  
+[**draw_huesquare**](draw_huesquare)  
+[**draw_square_colour**](draw_square_colour)  
+[**draw_square**](draw_square)  
+[**uiz_draw_squarebutton_independent**](draw_squarebutton_independent)  
+[**uiz_draw_squarebutton**](draw_squarebutton)  
+[**uiz_drawscrollbar_setvalue**](drawscrollbar_setvalue)  
+[**uiz_drawscrollbar_getvalue**](drawscrollbar_getvalue)  
+[**uiz_drawscrollbar horizontal/vertical**](drawscrollbar)  
+[**uiz_textmiddle_topleft**](textmiddle_topleft)  
+[**uiz_textmiddle**](textmiddle)  
+[**uiz_drawrectangleedgecolor**](drawrectangleedgecolor) -->
 
 </div>
 </details>
@@ -401,9 +388,9 @@
 <a href="/Tthecreator/uiZ/wiki/Popup"><b>🚩 Popup</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_popup_yesno**](popup_yesno)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_popup_string**](popup_string)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_popup_ok**](popup_ok)  
+[**uiz_popup_yesno**](popup_yesno)  
+[**uiz_popup_string**](popup_string)  
+[**uiz_popup_ok**](popup_ok)  
 
 </div>
 </details>
@@ -412,9 +399,9 @@
 <a href="/Tthecreator/uiZ/wiki/Files"><b>📂 Files</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixFileName**](fixfilename)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_checkPath**](checkpath)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_fixPath**](fixpath)  
+[**uiz_fixFileName**](fixfilename)  
+[**uiz_checkPath**](checkpath)  
+[**uiz_fixPath**](fixpath)  
 
 </div>
 </details>
@@ -423,7 +410,7 @@
 <a href="/Tthecreator/uiZ/wiki/frameset"><b>📇 Frameset</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Framesets in general**](frameset)
+[**Framesets in general**](frameset)
 
 </div>
 </details>
@@ -432,19 +419,19 @@
 <a href="/Tthecreator/uiZ/wiki/grids"><b>📇 Grid</b></a>
 </summary><div class="sum">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_grid_cells w/h**](uiz_grid_cells)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_setgrid_custom**](setgrid_custom)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_setgridobject**](setgridobject)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_setgridframes**](setgridframes)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_grid_getminwidth**](grid_getminwidth)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_grid_getminheight**](grid_getminheight)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Grids in general**](grids)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_grid_add row/col**](grid_add)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_grid_create**](grid_create)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_gridobject**](gridobject)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_combinegridcells**](combinegridcells)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_gridsize_ row/col**](gridsize)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**uiz_resizegrid row/col frames**](uiz_resizegridframes)  
+[**uiz_grid_cells w/h**](uiz_grid_cells)  
+[**uiz_setgrid_custom**](setgrid_custom)  
+[**uiz_setgridobject**](setgridobject)  
+[**uiz_setgridframes**](setgridframes)  
+[**uiz_grid_getminwidth**](grid_getminwidth)  
+[**uiz_grid_getminheight**](grid_getminheight)  
+[**Grids in general**](grids)  
+[**uiz_grid_add row/col**](grid_add)  
+[**uiz_grid_create**](grid_create)  
+[**uiz_gridobject**](gridobject)  
+[**uiz_combinegridcells**](combinegridcells)  
+[**uiz_gridsize_ row/col**](gridsize)  
+[**uiz_resizegrid row/col frames**](uiz_resizegridframes)  
 
 </div>
 </details>

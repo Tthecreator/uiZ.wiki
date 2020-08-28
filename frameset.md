@@ -42,6 +42,7 @@ This function will then create the amount of frames you specified (you specify i
   * **divisionval:** What size (of the given type in the next argument) this frame should be.
   * **valuetype:** what type of value this frame should have. You can choose from px, dp, fc or xtra. Please refer to the "Data types" section or [**the posvaltype page**](posvaltype) for more information.
   * Now repeat the divisionval and valuetype argument for each frame you want to be created. You need at least two sets of values to make this function work.
+  
 * **anchor = uiz_frameset_divide_objects_*horizontal*/*vertical*(object, divisionval, valuetype[px dp fc or xtra], objectType, divisionval, valuetype[px dp fc or xtra], objectType, ........):** slices a frameset, or object inside a frameset into any amount of pieces. This works like the normal uiz_frameset_divide_*horizontal*/*vertical* function, except here you can supply custom objects to be placed next to each other. If the first given objectType is set to an object of the same object_index as the object argument0, then the given object will be placed in the anchor as the first frame. Meaning all settings and children are copied over. **If this is not the case, the object is DESTROYED.**
   * **anchor:** The anchor is an object that holds information about the horizontal or vertical division. It is needed to request individual frames created by this function.
   * **object:** The reference to the frameset, or any object in the frameset. **Do not enter a anchor id here.**
