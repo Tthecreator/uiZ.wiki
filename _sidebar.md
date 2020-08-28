@@ -103,7 +103,6 @@
 
 ***
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [**obj_uiZ_template_0**](template_0)
 [**obj_uiZ_template_1**](template_1)
 
@@ -118,7 +117,6 @@
 
 ***
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [**obj_uiZ_serverbrowser**](serverbrowser)
 
 ***
@@ -138,8 +136,7 @@
 ***
 
 [**Object backgrounds**](backgrounds)
-[**back scripts with extra**](backprefix)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**prefixes**](backprefix)  
+[**back scripts with extra prefixes**](backprefix)  
 [**uiz_back_at**](back_at)  
 [**uiz_back**](back)  
 [**uiz_back_circlestitch**](backgrounds/circlestitch)  
@@ -438,31 +435,8 @@
 [**uiz_draw_squareButton_**](draw_squarebutton)  
 [**uiz_draw_spriteButton_**](draw_spritebutton)
 [**uiz_draw_rectangle_edgeColor**](uiz_draw_rectangle_edgeColor)
-
 [**uiz_html2color**](uiz_htmltocolor)
-
 [**uiz_textmiddle_**](textmiddle)
-
-
-<!-- [**draw_sprite_points**](draw_sprite_points)  
-[**uiz_htmltocolor**](uiz_htmltocolor)  
-[**uiz_draw_squarebutton_differentmouse**](draw_squarebutton_differentmouse)  
-[**uiz_draw_sprite_tiles_flippedx**](draw_sprite_tiles_flippedx)  
-[**uiz_draw_sprite_tiles_flippedy**](draw_sprite_tiles_flippedy)  
-[**uiz_draw_sprite_tiles**](draw_sprite_tiles)  
-[**draw_debugpoint**](draw_debugpoint)  
-[**draw_spritewh**](draw_spritewh)  
-[**draw_huesquare**](draw_huesquare)  
-[**draw_square_colour**](draw_square_colour)  
-[**draw_square**](draw_square)  
-[**uiz_draw_squarebutton_independent**](draw_squarebutton_independent)  
-[**uiz_draw_squarebutton**](draw_squarebutton)  
-[**uiz_drawscrollbar_setvalue**](drawscrollbar_setvalue)  
-[**uiz_drawscrollbar_getvalue**](drawscrollbar_getvalue)  
-[**uiz_drawscrollbar horizontal/vertical**](drawscrollbar)  
-[**uiz_textmiddle_topleft**](textmiddle_topleft)  
-[**uiz_textmiddle**](textmiddle)  
-[**uiz_drawrectangleedgecolor**](drawrectangleedgecolor) -->
 
 ***
 
