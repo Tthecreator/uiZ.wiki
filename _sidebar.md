@@ -83,7 +83,6 @@
 ***
 
 <details><summary>
-
 <a href="/Tthecreator/uiZ/wiki/templates"><b>🎈 Object Templates</b></a>
 </summary><div class="sum">
 
@@ -99,7 +98,6 @@
 </details>
 
 <details><summary>
-
 <a href="/Tthecreator/uiZ/wiki/templates"><b>💻 App Templates</b></a>
 </summary><div class="sum">
 
@@ -115,7 +113,6 @@
 </details>
 
 <details><summary>
-
 <a href="/Tthecreator/uiZ/wiki/templates"><b>📃 Examples</b></a>
 </summary><div class="sum">
 
