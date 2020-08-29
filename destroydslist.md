@@ -1,9 +1,7 @@
+# uiz_destroyDsList(ds_list)
 
-<p>
-<b>uiz_destroydslist(ds_list)</b><br>
-First checks whether a ds_list exists, and if it does destroys it.<br>
-Returns nothing.<br>
-</p>
+First checks whether a ds_list exists, and if it does destroys it.
+Returns nothing.
 
-
-
+* **uiz_destroyDsList(ds_list):**
+  * **ds_list:** The ds list to destroy

@@ -1,10 +1,8 @@
+# uiz_searchInArray(array, arraySize, findWhat)
 
-<p>
-<b>uiz_searchinarray(array,arraysize,findwhat)</b><br>
-Find a specified value(of either real or string) in an specified array and returns that position.<br>
-Returns -1 if nothing has been found.<br>
-arraysize of 1 means a range from 0 to 0.<br>
-araysize of 2 means a range from 0 to 1.<br>
-</p>
-</BODY>
-</HTML>
+Find a specified value(of either real or string) in an specified array and returns that position.
+
+* **position = uiz_searchInArray(array, arraySize, findWhat):**
+  * **position:** The position of the item in the array with value findWhat. This returns -1 if the value was not found.
+  * **arraySize:** The amount of positions in your array to check. By default you should set this to the size of your array.
+  * **findWhat:** What value to look for in the array.

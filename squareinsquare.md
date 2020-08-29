@@ -1,20 +1,17 @@
+# uiz_squareInSquare(1x1, 1y1, 1x2, 1y2, 2x1, 2y1, 2x2, 2y2)
 
-<p>
-<b>uiz_squareinsquare(1x1,1y1,1x2,1y2,2x1,2y1,2x2,2y2)</b><br>
-returns 0 for out of square. <br>
-returns 1 for partly out of square.<br>
-return 2 for in square.<br>
-0-1x1: first square left.<br>
-0-1y1: first square top.<br>
-0-1x2: first square right.<br>
-0-1y2: first square bottom.<br>
-0-2x1: second square left.<br>
-0-2y1: second square top.<br>
-0-2x2: second square right.<br>
-0-2y2: second square bottom.<br>
+Checks if two squares are inside of each other.
 
-</p>
-
-
-</BODY>
-</HTML>
+* **inside = uiz_squareInSquare(1x1, 1y1, 1x2, 1y2, 2x1, 2y1, 2x2, 2y2):**
+  * **inside:** This function can return these values:
+    * **0:** Square 1 is not inside square 2.
+    * **1:** Square 1 is partly inside square 2.
+    * **2:** Square 1 is fully inside square 2.
+  * **1x1:** first square left side.
+  * **1y1:** first square top side.
+  * **1x2:** first square right side.
+  * **1y2:** first square bottom side.
+  * **2x1:** second square left side.
+  * **2y1:** second square top side.
+  * **2x2:** second square right side.
+  * **2y2:** second square bottom side.

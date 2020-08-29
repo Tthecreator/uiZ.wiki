@@ -434,7 +434,7 @@
 			<param name="Local" value="slider_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_spawnmousemenu">
+			<param name="Name" value="uiz_spawnMouseMenu">
 			<param name="Local" value="spawnmousemenui.md">
 			</OBJECT>
 	</UL>
@@ -472,7 +472,7 @@
 			<param name="Local" value="mouse_inonobject_leftcheck.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_spawnmousemenu">
+			<param name="Name" value="uiz_spawnMouseMenu">
 			<param name="Local" value="spawnmousemenui.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
@@ -742,7 +742,7 @@
 			<param name="Local" value="deletefromlists.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_destroydslist">
+			<param name="Name" value="uiz_destroyDsList">
 			<param name="Local" value="destroydslist.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">

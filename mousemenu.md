@@ -9,7 +9,7 @@ If an item is disabled the text color will be changed to the property textcolord
 The background of the items with the "_out" suffixes will be used when an item is disabled.
 If destroylist is set to false, it is your responsibility to manage the ds list, don't forget to destory your lists after the mousemenu has been destroyed or after your game/room ends. (as long as destroylist is set to false, which it is by default)
 
-You can use the uiz_spawnmousemenu(ds list) script to easily spawn this object at the given position. The script will then automatically size and fix everything for you.
+You can use the uiz_spawnMouseMenu(ds list) script to easily spawn this object at the given position. The script will then automatically size and fix everything for you.
 
 This object will try to place itself in the foreground of every other object.
 You are not supposed to give this object a parent.
@@ -31,7 +31,7 @@ You are not supposed to give this object a parent.
 
 ## Functions
 
-* **uiz_spawnmousemenu(ds_list,destroylist,[optional actionlist],[optional openinganimation xfunction,openinganimation yfunction, openinganimation alphafunction, openingtime]):** Spawns in a obj_uiZ_mousemenu object and destroys any that already exist. If have argument 3 or higher filled in you will NEED to fill everything up until argument6 (openingtime). Some optional arguments of this object look like those of the [uiz_animation_setOpeningAnimation](setopeninganimation) function.
+* **uiz_spawnMouseMenu(ds_list,destroylist,[optional actionlist],[optional openinganimation xfunction,openinganimation yfunction, openinganimation alphafunction, openingtime]):** Spawns in a obj_uiZ_mousemenu object and destroys any that already exist. If have argument 3 or higher filled in you will NEED to fill everything up until argument6 (openingtime). Some optional arguments of this object look like those of the [uiz_animation_setOpeningAnimation](setopeninganimation) function.
   * **ds_list:** A ds list containing all items that should be inside the menu.
   * **destroylist:** Boolean value whether the given ds list(s) should be automatically destroyed when the mousemenu get destroyed.
   * **actionlist:** A ds list containing scripts that should be executed when pressing an item on the menu. Leave this at -1 or empty if you don't want this.
@@ -120,7 +120,7 @@ Here is some example code:
 ```javascript
 var a = ds_list_create();
 ds_list_add(a,"hi","how","are","you?")
-uiz_spawnmousemenu(a,true)
+uiz_spawnMouseMenu(a,true)
 ```
 
 <img src="objects/mousemenu.png">

@@ -46,6 +46,9 @@
 [**Positioning and sizing**](Position)
 [**Margins and boundaries**](margins_and_boundaries)
 [**division middles**](getdivisionframes)  
+[**get max and min positions*](getMaxInFrame)  
+[**toDpi*](uiz_toDpi)  
+
 
 ***
 
@@ -235,7 +238,7 @@
 [**uiz_getmaxyinframe**](getmaxyinframe)  
 [**uiz_slickslider_setvalue**](slickslider_setvalue)  
 [**uiz_slider_setvalue**](slider_setvalue)  
-[**uiz_spawnmousemenu**](spawnmousemenui)  
+[**uiz_spawnMouseMenu**](spawnmousemenui)  
 
 ***
 
@@ -276,7 +279,7 @@
 ***
 
 [**uiz_mouse_isonobject_leftcheck**](mouse_inonobject_leftcheck)  
-[**uiz_spawnmousemenu**](spawnmousemenui)  
+[**uiz_spawnMouseMenu**](spawnmousemenui)  
 [**uiz_km_setcolor**](km_setcolor)  
 [**uiz_km_retval**](uiz_km_retval)  
 [**uiz_mouse_isonobject_**](mouse_inonobject)  
@@ -327,21 +330,17 @@
 ***
 
 [**debug messages dbm & sdbm**](dbm)  
- 
-
+[**uiz_countObjects**](uiz_countObjects)  
+[**uiz_deleteFromLists**](deletefromlists)  
+[**uiz_destroyDsList**](destroydslist)  
+[**uiz_dsList_print**](uiz_dsList_print)  
+[**uiz_ellipse_circumference**](uiz_ellipse_circumference)  
 [**uiz_keyToNumber**](keytonumber)  
-
-[**uiz_countobjects**](countobjects)  
-[**uiz_ds_list_resize**](ds_list_resize)  
-[**uiz_randomcolor**](randomcolor)  
-[**uiz_searchinarray**](searchinarray)  
-[**uiz_deletefromlists**](deletefromlists)  
-[**uiz_destroydslist**](destroydslist)  
-[**uiz_getpos x/y _self**](getpos_self)  
-[**uiz_squareinsquare**](squareinsquare)  
-
-[**uiz_reversepos**](reversepos)  
-[**uiz_postypeisvariable**](postypeisvariable)  
+[**uiz_objectsOverlap**](uiz_objectsOverlap)  
+[**uiz_searchInArray**](searchinarray)  
+[**uiz_squareInSquare**](squareinsquare)  
+[**uiz_squaresOverlap**](uiz_squaresOverlap)  
+[**uiz_useAppSurf**](uiz_useAppSurf)  
 
 ***
 
