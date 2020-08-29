@@ -1,27 +1,58 @@
-# uiz_getposx/y
+# uiz_getpos_ x/y
 
-This a generic function used to calculate the position or size of an object. An object calls this function to know it's own size.
+This a generic set of functions used to calculate the position or size of an object. An object calls this function to know it's own size.
 
-This function changes a position/distance from a value and valuetype pair to a usable single pixel value.  
-uiz_getposx(1,fc) will return the objects width and uiz_getposx(0.5,fc) half of the parent's objects width.
-Useful if you are programming your own uiz objects.
 
-## arguments
 
-**uiz_getposx/y(value, valuetype[px dp fc]):**  
+## functions
 
-* **value:** What position/length should be calculated in combination with the valuetype
-* **valuetype:** What type of value the first value is. This accepts:
-  * px
-  * pxmin
-  * dp
-  * dpmin
-  * fc
-  * fcx
-  * fcy
-  * fcm
-  * fcmin
-  * fcmax
+* **pos = uiz_getpos*x/y*(value, valueType[px dp fc]):** This function changes a position/distance from a value and value type pair to a usable single pixel value. uiz_getposx(1,fc) will return the objects width and uiz_getposx(0.5,fc) half of the parent's objects width. Useful if you are programming your own uiZ objects. **Can only be called from a uiZ object.**
+  * **pos:** A value in pixels, coming from the converted value and valueType. This could be interpreted as a position or as a size.
+  * **value:** What position/length should be calculated in combination with the value type
+  * **valueType:** What type of value the first value is. This accepts:
+    * px
+    * pxmin
+    * dp
+    * dpmin
+    * fc
+    * fcx
+    * fcy
+    * fcm
+    * fcmin
+    * fcmax
+
+* **pos = uiz_getpos*x/y*_self(value, valueType[px dp fc]):** Gets a value using getposx/y but uses it's own object as a reference instead of it's parent. uiz_getposx_self(1,fc) will the objects width and uiz_getposx_self(0.5,fc) half of the objects width. Useful if you are programming your own uiz objects. **Can only be called from a uiZ object.**
+  * **pos:** A value in pixels, coming from the converted value and valueType. This could be interpreted as a position or as a size.
+  * **value:** What position/length should be calculated in combination with the value type
+  * **valueType:** What type of value the first value is. This accepts:
+    * px
+    * pxmin
+    * dp
+    * dpmin
+    * fc
+    * fcx
+    * fcy
+    * fcm
+    * fcmin
+    * fcmax
+
+* **value = uiz_pixelsToVal*X/Y*(valueType, valueInPx, instanceid):** Script that takes a pos in pixels (as output by uiz_getpos) and reverts it back to value of given type.
+  * **value:** The value of the provided pixel value in the newly provided unit (valueType).
+  * **valueType:** what type you want to convert to. px, dp, fc, fcx, fcy and fcm are supported.
+  * **value in px:** the value in pixels you want to convert from.
+  * **instanceid:** The object to reverse the values for.
+
+<!-- * **uiz_getpos*x/y*_simple(value, valueType[px dp fc]):** Changes a value from a value and valuetype value to a single pixel value, but only works for a limited set of value types. uiz_getposx_simple(1,fc) will the objects width and uiz_getposx_simple(0.5,fc) half of the parent's objects width. Useful if you are programming your own uiz objects. 
+  * **value:** What position/length should be calculated in combination with the value type
+  * **valueType:** What type of value the first value is. This accepts:
+    * px
+    * dp
+    * fc
+    * fcx
+    * fcy
+    * fcm
+    * fcmin
+    * fcmax -->
 
 ## Value types
 

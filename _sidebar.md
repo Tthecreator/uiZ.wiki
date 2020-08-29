@@ -48,7 +48,7 @@
 [**division middles**](getdivisionframes)  
 [**get max and min positions*](getMaxInFrame)  
 [**toDpi*](uiz_toDpi)  
-
+[**get pos*](getpos)  
 
 ***
 
