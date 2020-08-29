@@ -7,12 +7,13 @@
 [**Welcome**](Home)  
 [**Contact Me**](contact)  
 [**built in object-variables and functions**](builtinvariables)  
+[**uiz_init**](init)  
 [**uiz_c**](uiz_c)  
 [**Game Maker Studio 2.x Importing**](import)  
 [**Containment in general**](containment)  
 [**Tips for color palettes**](colortips)  
 [**Texture modes**](texturemodes)  
-[**Fonts**](font)  
+[**Fonts**](font)
 
 ***
 
@@ -44,6 +45,7 @@
 
 [**Positioning and sizing**](Position)
 [**Margins and boundaries**](margins_and_boundaries)
+[**division middles**](getdivisionframes)  
 
 ***
 
@@ -319,6 +321,34 @@
 </details>
 
 <details><summary>
+<a href="/Tthecreator/uiZ/wiki/General"><b>❓ General</b></a>
+</summary><div class="sum">
+
+***
+
+[**debug messages dbm & sdbm**](dbm)  
+ 
+
+[**uiz_keyToNumber**](keytonumber)  
+
+[**uiz_countobjects**](countobjects)  
+[**uiz_ds_list_resize**](ds_list_resize)  
+[**uiz_randomcolor**](randomcolor)  
+[**uiz_searchinarray**](searchinarray)  
+[**uiz_deletefromlists**](deletefromlists)  
+[**uiz_destroydslist**](destroydslist)  
+[**uiz_getpos x/y _self**](getpos_self)  
+[**uiz_squareinsquare**](squareinsquare)  
+
+[**uiz_reversepos**](reversepos)  
+[**uiz_postypeisvariable**](postypeisvariable)  
+
+***
+
+</div>
+</details>
+
+<details><summary>
 <a href="/Tthecreator/uiZ/wiki/Numbers"><b>📒 Numbers</b></a>
 </summary><div class="sum">
 
@@ -369,34 +399,6 @@
 [**uiz_stringfind**](stringfind)  
 [**uiz_removechar**](removechar)  
 [**uiz_addchar**](addchar)
-
-***
-
-</div>
-</details>
-
-<details><summary>
-<a href="/Tthecreator/uiZ/wiki/General"><b>❓ General</b></a>
-</summary><div class="sum">
-
-***
-
-[**uiz_getpos x/y _simple**](getpos_simple)  
-[**uiz_getpos x/y**](getpos)  
-[**uiz_countobjects**](countobjects)  
-[**uiz_ds_list_resize**](ds_list_resize)  
-[**uiz_randomcolor**](randomcolor)  
-[**sdbm**](sdbm)  
-[**dbm**](dbm)  
-[**uiz_searchinarray**](searchinarray)  
-[**uiz_deletefromlists**](deletefromlists)  
-[**uiz_destroydslist**](destroydslist)  
-[**uiz_getpos x/y _self**](getpos_self)  
-[**uiz_squareinsquare**](squareinsquare)  
-[**uiz_keytonumber**](keytonumber)  
-[**uiz_reversepos**](reversepos)  
-[**uiz_init**](init)  
-[**uiz_postypeisvariable**](postypeisvariable)  
 
 ***
 

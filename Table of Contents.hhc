@@ -74,7 +74,7 @@
 		</OBJECT>
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_getpositionvalue">
+			<param name="Name" value="uiz_getPositionValue">
 			<param name="Local" value="getpositionvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
