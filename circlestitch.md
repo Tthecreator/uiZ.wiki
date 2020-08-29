@@ -20,4 +20,4 @@ Another thing you mustn't forget is to set margin_in correctly. If the border sh
 
 One flaw that _back_circlestitch has is that the edges of your window need to have the same size as the border of your window. What that means is that if the thinkness of your border is 4 pixels, the edge sprites must be the exact corner and also 4 px wide. If you do want a border that extends further then you will have to use_back_circlestitch_specialmargins, as shown below with the top two rows using back_circlestitch and the bottom row using _back_circlestitch_specialmargins.  
 
-<img src="circlestitch.png">
+<img src="backgrounds/circlestitch.png">

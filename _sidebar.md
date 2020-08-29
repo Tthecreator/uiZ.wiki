@@ -144,7 +144,6 @@
 [**back scripts with extra prefixes**](backprefix)  
 [**Background in custom objects**](back)  
 [**uiz_back_circlestitch**](circlestitch)  
-[**uiz_back_circlestitch_specialmargins**](circlestitch_specialmargins)  
 
 ***
 

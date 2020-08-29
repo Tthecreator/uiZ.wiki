@@ -1,4 +1,4 @@
-# uiz_back_spritestich_spcialmargins
+# uiz_back_spritestich_specialmargins
 
 [OBSOLETE]
 
@@ -10,4 +10,4 @@ Now browse to image 6 which should be the bottom-right corner, put on the top ri
 Leave the Left and Top values to 0 but change the Right and Bottom values is such a way that The bounding box is inside the corner,
 but not on the border of the corner itself. Like this:
 
-<img src="../objects/back_circlestitch_specialmargins.png">
+<img src="backgrounds/back_circlestitch_specialmargins.png">
