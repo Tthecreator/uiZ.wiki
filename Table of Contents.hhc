@@ -1015,7 +1015,7 @@
 			<param name="Local" value="uiz_grid_cells.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_setgrid_custom">
+			<param name="Name" value="uiz_setGridObjects_script">
 			<param name="Local" value="setgrid_custom.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
@@ -1023,7 +1023,7 @@
 			<param name="Local" value="setgridobject.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_setgridframes">
+			<param name="Name" value="uiz_setGridObjects_frame">
 			<param name="Local" value="setgridframes.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
@@ -1047,7 +1047,7 @@
 			<param name="Local" value="grid_create.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_gridobject">
+			<param name="Name" value="uiz_gridObject">
 			<param name="Local" value="gridobject.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">

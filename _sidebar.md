@@ -38,7 +38,7 @@
 </details>
 
 <details><summary>
-↕️<a href="/Tthecreator/uiZ/wiki/Position"><b> Positioning</b></a> 
+↕️<a href="/Tthecreator/uiZ/wiki/Position"><b> Positioning</b></a>
 </summary><div class="sum">
 
 ***
@@ -152,6 +152,20 @@
 </div>
 </details>
 
+</details>
+
+<details><summary>
+<b>📇 Structures</b>
+</summary><div class="sum">
+
+***
+
+[**Framesets**](frameset)  
+[**Grids in general**](grids)
+
+***
+
+</div>
 </details>
 
 <details><summary>
@@ -468,44 +482,6 @@
 [**uiz_fixFileName**](fixfilename)  
 [**uiz_checkPath**](checkpath)  
 [**uiz_fixPath**](fixpath)  
-
-***
-
-</div>
-</details>
-
-<details><summary>
-<a href="/Tthecreator/uiZ/wiki/frameset"><b>📇 Frameset</b></a>
-</summary><div class="sum">
-
-***
-
-[**Framesets in general**](frameset)
-
-***
-
-</div>
-</details>
-
-<details><summary>
-<a href="/Tthecreator/uiZ/wiki/grids"><b>📇 Grid</b></a>
-</summary><div class="sum">
-
-***
-
-[**uiz_grid_cells w/h**](uiz_grid_cells)  
-[**uiz_setgrid_custom**](setgrid_custom)  
-[**uiz_setgridobject**](setgridobject)  
-[**uiz_setgridframes**](setgridframes)  
-[**uiz_grid_getminwidth**](grid_getminwidth)  
-[**uiz_grid_getminheight**](grid_getminheight)  
-[**Grids in general**](grids)  
-[**uiz_grid_add row/col**](grid_add)  
-[**uiz_grid_create**](grid_create)  
-[**uiz_gridobject**](gridobject)  
-[**uiz_combinegridcells**](combinegridcells)  
-[**uiz_gridsize_ row/col**](gridsize)  
-[**uiz_resizegrid row/col frames**](uiz_resizegridframes)  
 
 ***
 
