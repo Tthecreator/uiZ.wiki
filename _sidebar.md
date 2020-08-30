@@ -227,42 +227,12 @@
 </details>
 
 <details><summary>
-<a href="/Tthecreator/uiZ/wiki/Other_object_scripts"><b>🎈 Other object scripts</b></a>
+<a href="/Tthecreator/uiZ/wiki/Object_functions"><b>🎈 Your own objects</b></a>
 </summary><div class="sum">
 
 ***
 
-[**uiz_frame_disablescroll_x/y**](frame_disablescroll)  
-[**uiz_tabslider_setvalue**](tabslider_setvalue)  
-[**uiz_sliderstruct_getnewframe**](sliderstruct_getnewframe)  
-[**uiz_sliderframe_setvalue**](sliderframe_setvalue)  
-[**uiz_dropdown_setvalue_listpos**](dropdown_setvalue_listpos)  
-[**uiz_dropdown_setvalue**](dropdown_setvalue)  
-[**uiz_spriteanimationbutton_getintervalue**](uiz_spriteanimationbutton_getintervalue)  
-[**uiz_spriteanimationbutton_getintervalue_animation**](uiz_spriteanimationbutton_getintervalue_animation)  
-[**uiz_spriteanimationbutton_isinanimation**](spriteanimationbutton_isinanimation)  
-[**uiz_getmaxyscrollinframe**](getmaxyscrollinframe)  
-[**uiz_getmaxxscrollinframe**](getmaxxscrollinframe)  
-[**uiz_getminxinframe**](getminxinframe)  
-[**uiz_sliderstruct_docheck**](sliderstruct_docheck)  
-[**uiz_getmaxxinframe**](getmaxxinframe)  
-[**uiz_getminyinframe**](getminyinframe)  
-[**uiz_getmaxyinframe**](getmaxyinframe)  
-[**uiz_slickslider_setvalue**](slickslider_setvalue)  
-[**uiz_slider_setvalue**](slider_setvalue)  
-[**uiz_spawnMouseMenu**](spawnmousemenui)  
-
-***
-
-</div>
-</details>
-
-<details><summary>
-<a href="/Tthecreator/uiZ/wiki/Object_functions"><b>🎈 Object_functions</b></a>
-</summary><div class="sum">
-
-***
-
+[**Your own objects**](Object_functions)  
 [**uiz_beginstep_nomouse**](beginstep_nomouse)  
 [**uiz_beginstep**](beginstep)  
 [**uiz_objinit**](objinit)
@@ -385,7 +355,7 @@
 </details>
 
 <details><summary>
-<a href="/Tthecreator/uiZ/wiki/Strings"><b>📒 Strings</b></a> 
+<a href="/Tthecreator/uiZ/wiki/Strings"><b>📒 Strings</b></a>
 </summary><div class="sum">
 
 ***
