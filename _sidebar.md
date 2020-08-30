@@ -292,6 +292,7 @@
 
 [**Mouse in general**](mouse)  
 [**Freezing the mouse**](freezing)  
+[**uiz_getmouse_**](uiz_getmouse)  
 [**uiz_mouse_isOver_**](mouse_ison)  
 [**uiz_km_retval**](uiz_km_retval)  
 [**uiz_km_setcolor**](km_setcolor)  
