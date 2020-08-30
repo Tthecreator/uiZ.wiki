@@ -45,10 +45,10 @@
 
 [**Positioning and sizing**](Position)
 [**Margins and boundaries**](margins_and_boundaries)
-[**division middles**](getdivisionframes)  
-[**get max and min positions*](getMaxInFrame)  
-[**toDpi*](uiz_toDpi)  
-[**get pos*](getpos)  
+[**Division middles**](getdivisionframes)  
+[**Get max and min positions*](getMaxInFrame)  
+[**Dpi conversion*](uiz_toDpi)  
+[**Get pos*](getpos)  
 
 ***
 
@@ -347,7 +347,8 @@
 [**uiz_countObjects**](uiz_countObjects)  
 [**uiz_deleteFromLists**](deletefromlists)  
 [**uiz_destroyDsList**](destroydslist)  
-[**uiz_dsList_print**](uiz_dsList_print)  
+[**uiz_ds_list_print**](uiz_dsList_print)
+[**uiz_ds_list_resize**](uiz_ds_list_resize)  
 [**uiz_ellipse_circumference**](uiz_ellipse_circumference)  
 [**uiz_keyToNumber**](keytonumber)  
 [**uiz_objectsOverlap**](uiz_objectsOverlap)  
@@ -367,18 +368,16 @@
 
 ***
 
-[**uiz_pxtodp x/y**](pxtodp)  
-[**uiz_getnumbers**](getnumbers)  
-[**uiz_remdecimal**](uiz_remdecimal)  
-[**uiz_spaceareas_format_newlist**](spaceareas_format_newlist)  
-[**uiz_spaceareas_format_changelist**](spaceareas_format_changelist)  
-[**uiz_ds_list_resize**](ds_list_resize)  
-[**uiz_randomcolor**](randomcolor)  
-[**uiz_sc**](sc)  
-[**uiz_sign**](sign)  
+[**uiz_generateRandomDigits**](generaterandomdigits)  
+[**uiz_getNumbers**](getnumbers)  
 [**uiz_positify**](positify)  
-[**uiz_generaterandomdigits**](generaterandomdigits)  
-[**uiz_realgetdecimalpoints**](realgetdecimalpoints)  
+[**uiz_pyth**](uiz_pyth)  
+[**uiz_randomColor**](randomcolor)  
+[**uiz_range_**](uiz_range)  
+[**uiz_realGetDecimalPoints**](realgetdecimalpoints)
+[**uiz_removeDecimals**](uiz_remdecimal)  
+[**uiz_sign**](sign)  
+[**uiz_spaceareas_format_**](spaceareas_format)  
 
 ***
 
