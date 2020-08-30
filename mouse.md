@@ -31,17 +31,7 @@ Every object has their kmouseover variable calculated and set. This value holds 
 
 ## freezing the mouse
 
-**You have to be EXTEMELY careful when freezing the mouse, not correctly unfreezing it can cause issues like the mouse not working anymore.**
-
-Sometimes and object needs to keep a hold of the mouse, even is the mouse is not over the object anymore. For example, sliding a slider all the way to the right might result in the mouse not being over the slider anymore. However in this example you would still want your slider to be in "move with the mouse"-mode. For this you need "mouse freezing".
-
-Using **uiz_mouse_freeze()** (or setting the **global.mousefrozen** variable to true) removes all uiz mousechecks and makes sure that the **"global.mouseover"** variables aren't changed anymore.
-No uiz object (except the caller of _freeze()) will react to the mouse anymore.  
-The mouse needs to be unfrozen by calling **uiz_mouse_unfreeze()** (or by setting **global.mousefrozen** to false) when you're done.
-
-If you have a hard time correctly unfreezing the mouse, or just want to be very sure, you can use **"uiz_setmousesafety()"**.
-This script needs to be called every step while the mouse should be frozen, and if it isn't called anymore then the mouse will automatically unfreeze. This safety feature will generate a warning and it is recommended that you fix your code instead of relying on this last resort.  
-Not calling the script at all will not result in your mouse being automatically unfrozen, only after calling this script once you need to keep calling if every step for the duration of your mouse freeze.
+See [**freezing the mouse**](freezing).
 
 ## Custom mouse sprites
 
@@ -52,6 +42,3 @@ It takes the same constants such as **"window_set_cursor"** (refer to game maker
 You can set a type of sprite for each constants using: **global.uiz_cr_constanct_name.**  
 Uiz reset the mouse to cr_default in the beginning of every step.
 See [**uiz_set_cursor(constant)**](set_cursor) for more info.
-</p>
-</BODY>
-</HTML>

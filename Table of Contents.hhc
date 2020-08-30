@@ -468,7 +468,7 @@
 		</OBJECT>
 	<UL>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_mouse_isonobject_leftcheck">
+			<param name="Name" value="uiz_mouse_isOver_object_leftCheck">
 			<param name="Local" value="mouse_inonobject_leftcheck.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">

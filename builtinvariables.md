@@ -113,7 +113,7 @@ Functions:<br>
 Gives you a value of the left mouse button, with tested occlusion.<br>
 Yes there is supposed to be a K in the front.<br>
 Not supported by every object, check step event for any code.<br>
-The value can also be generated using: "uiz_mouse_isonobject_leftcheck(id)"<br>
+The value can also be generated using: "uiz_mouse_isOver_object_leftCheck(id)"<br>
 0 or uiz_nomouse - mouse not over object.<br>
 1 or uiz_mouseover - mouse over object<br>
 2 or uiz_mouseclick - mouse over object and being pressed<br>
@@ -121,7 +121,7 @@ The value can also be generated using: "uiz_mouse_isonobject_leftcheck(id)"<br>
 4 or uiz_mousereleased - mouse over object and just released(only works for one tick)<br>
 Functions:<br>
 -kmouseover = uiz_getmouseover(instanceid)<br>
--kmouseover=uiz_mouse_isonobject_leftcheck(id)
+-kmouseover=uiz_mouse_isOver_object_leftCheck(id)
 </td></tr>
 
 <tr><td>head_alpha</td><td>

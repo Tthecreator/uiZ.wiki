@@ -1,11 +1,11 @@
 
-<p><b>uiz_km_color(defaultcolor,mouseoncolor,mouseovercolor)
-</b><br>
-Requires you to have kmouseover setup in that object, see "Mouse in general" and/or check your objects step event.<br>
-Sets the color to a different value for when your mouse is over an object, and when it clicks an object, and it has a default value for when the mouse isn't over the object<br>
-Can save some space in your scripts/objects.<br>
-This script calls draw_set_color() and the value it uses depends on the arguments and the state of the mouse.<br>
-</p>
+# uiz_km_setColor(color, onColor, inColor)
 
+Requires you to call this from a uiZ object. Sets the draw color to a different value for when your mouse is over an object, and when it clicks an object. It also has a default value for when the mouse isn't over the object.
 
+## Function
 
+* **uiz_km_setColor(color, onColor, inColor):** Returns one of the arguments depending on the state of the mouse on an object.
+  * **color:** The color to be set when the mouse is **not** hovering over the object.
+  * **onColor:** The color to be set when the mouse is hovering over the object.
+  * **inColor:** The color to be set when the mouse is clicking the object.

@@ -290,15 +290,16 @@
 
 ***
 
-[**uiz_mouse_isonobject_leftcheck**](mouse_inonobject_leftcheck)  
-[**uiz_spawnMouseMenu**](spawnmousemenui)  
-[**uiz_km_setcolor**](km_setcolor)  
-[**uiz_km_retval**](uiz_km_retval)  
-[**uiz_mouse_isonobject_**](mouse_inonobject)  
-[**uiz_mouse_inonframe_**](mouse_isonframe)  
-[**uiz_mouse_ison_**](mouse_ison)  
 [**Mouse in general**](mouse)  
+[**Freezing the mouse**](freezing)  
+[**uiz_mouse_isOver_**](mouse_ison)  
+[**uiz_km_retval**](uiz_km_retval)  
+[**uiz_km_setcolor**](km_setcolor)  
+[**uiz_mouse_getStateWithin**](uiz_mouse_getStateWithin)  
+[**uiz_mouse_isDoubleClick**](uiz_mouse_isDoubleClick)  
+[**uiz_isOverUi**](uiz_isOverUi)  
 [**uiz_set_cursor**](set_cursor)  
+[**mouse menu**](mousemenu)  
 
 ***
 
