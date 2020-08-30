@@ -428,7 +428,7 @@
 </details>
 
 <details><summary>
-<a href="/Tthecreator/uiZ/wiki/Popup"><b>🚩 Popup</b></a>
+<b>🚩 Popup</b>
 </summary><div class="sum">
 
 ***
