@@ -17,7 +17,7 @@ This is a very plug and play object, you can just put it in a good position, and
 
 ## Readable variables
 
-* **scroll:** how far scrolled down the bar has. (a value between 0 and the amount of available pixels to scroll in the frame). You don't have to use "uiz_drawscrollbar_getvalue".
+* **scroll:** how far scrolled down the bar has. (a value between 0 and the amount of available pixels to scroll in the frame). You don't have to use "uiz_drawscrollbar_getValue".
 
 ## Functions
 

@@ -13,7 +13,7 @@ An object version of the uiz_drawscrollbar_horizontal/vertical script.
 
 ## Readable variables
 
-* **scroll:** how far the bar has scrolled down. (a value between 0 and the amount of scrolllines). You don't have to use "uiz_drawscrollbar_getvalue".
+* **scroll:** how far the bar has scrolled down. (a value between 0 and the amount of scrolllines). You don't have to use "uiz_drawscrollbar_getValue".
 
 ## Functions
 
@@ -28,7 +28,7 @@ An object version of the uiz_drawscrollbar_horizontal/vertical script.
   * **lines: How many steps the scrollbar has. If you're drawing out a list, then this would be:**  "(your list size)-(how many list items fit in view without scrolling)"
 * **scroll = uiz_scrollbar_getscroll(instanceid):**
   * **instanceid:** the instance id of the instance you want to modify
-  * **scroll:** how far the bar has scrolled down. (a value between 0 and the amount of scrolllines). You don't have to use "uiz_drawscrollbar_getvalue".
+  * **scroll:** how far the bar has scrolled down. (a value between 0 and the amount of scrolllines). You don't have to use "uiz_drawscrollbar_getValue".
 
 ## Sprite requirements
 

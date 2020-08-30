@@ -233,6 +233,7 @@
 ***
 
 [**Your own objects**](Object_functions)  
+[**Using scrollbars**](Object_scrollbar)  
 [**uiz_beginstep_nomouse**](beginstep_nomouse)  
 [**uiz_beginstep**](beginstep)  
 [**uiz_objinit**](objinit)

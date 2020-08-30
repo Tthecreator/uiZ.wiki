@@ -865,11 +865,11 @@
 			<param name="Local" value="draw_squarebutton.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_drawscrollbar_setvalue">
+			<param name="Name" value="uiz_drawscrollbar_setValue">
 			<param name="Local" value="drawscrollbar_setvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
-			<param name="Name" value="uiz_drawscrollbar_getvalue">
+			<param name="Name" value="uiz_drawscrollbar_getValue">
 			<param name="Local" value="drawscrollbar_getvalue.md">
 			</OBJECT>
 		<LI> <OBJECT type="text/sitemap">
