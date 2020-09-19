@@ -14,8 +14,10 @@
 [**Containment in general**](containment)  
 [**Tips for color palettes**](colortips)  
 [**Texture modes**](texturemodes)  
-[**Fonts**](font)
-[**Snapper**](snapper)
+[**Fonts**](font)  
+[**Snapper**](snapper)  
+[**Type cursor**](typecursor)  
+[**uiz_setEnabled**](setEnabled)
 
 ***
 
@@ -276,6 +278,7 @@
 [**uiz_isOverUi**](uiz_isOverUi)  
 [**uiz_set_cursor**](set_cursor)  
 [**mouse menu**](mousemenu)  
+[**uiz_getMouseOver**](getMouseOver)  
 
 ***
 
