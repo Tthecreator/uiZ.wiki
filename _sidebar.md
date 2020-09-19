@@ -15,6 +15,7 @@
 [**Tips for color palettes**](colortips)  
 [**Texture modes**](texturemodes)  
 [**Fonts**](font)
+[**Snapper**](snapper)
 
 ***
 
