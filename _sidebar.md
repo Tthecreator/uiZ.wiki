@@ -9,6 +9,7 @@
 [**built in object-variables and functions**](builtinvariables)  
 [**uiz_init**](init)  
 [**uiz_c**](uiz_c)  
+[**uiz_update_set**](uiz_update_set)
 [**Game Maker Studio 2.x Importing**](import)  
 [**Containment in general**](containment)  
 [**Tips for color palettes**](colortips)  
@@ -46,9 +47,9 @@
 [**Positioning and sizing**](Position)
 [**Margins and boundaries**](margins_and_boundaries)
 [**Division middles**](getdivisionframes)  
-[**Get max and min positions*](getMaxInFrame)  
-[**Dpi conversion*](uiz_toDpi)  
-[**Get pos*](getpos)  
+[**Get max and min positions**](getMaxInFrame)  
+[**Dpi conversion**](uiz_toDpi)  
+[**Get pos**](getpos)  
 
 ***
 
@@ -56,12 +57,13 @@
 </details>
 
 <details><summary>
-🛠<a href="/Tthecreator/uiZ/wiki/Fixing"><b> Fixing</b></a>
+🛠<a href="/Tthecreator/uiZ/wiki/Fixing"><b> Fixing & Updating</b></a>
 </summary><div class="sum">
 
 ***
 
 [**Fixing in general**](Fixing)  
+[**The uiZ updater**](Updater)  
 
 ***
 
@@ -237,6 +239,7 @@
 [**uiz_beginstep_nomouse**](beginstep_nomouse)  
 [**uiz_beginstep**](beginstep)  
 [**uiz_objinit**](objinit)
+[**uiz_update_event**](uiz_update_event)
 
 ***
 

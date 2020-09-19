@@ -12,6 +12,6 @@ Your own uiZ object can contain the following User Defined events:
 * **User Defined 3:** An event which is continuously fired as long as the mouse is hovering over the object.
 * **User Defined 4:** Works like a step event, but can be enabled or disabled on demand by using the uiz_updater_step() and uiz_updater_unstep() functions. Useful if an object does a temporary animation.
 * **User Defined 5:** Used to run code once in the end step event. Use the function uiz_updater_step_endcheck() to run this event once.
-* **User Defined 6:** Used to run code once in the begin step event. Use the function uiz_updater_step_begincheck() to run this event once.
+* **User Defined 6:** Used to run code once in the begin step event. Use the function uiz_updater_step_beginCheck() to run this event once.
 * **User Defined 7:** Used for scrollbar specific code. If your object uses a scrollbar, then this event is activated when the mouse hovers over your scrollable object. This differs from User Defined 3 in that objects that don't have a scrollbar are ignored. This means that if this object has scrollbars and User Defined 3 is firing, then User Defined 7 is also firing. If User Defined 7 is firing, this doesn't necessarily mean that User Defined 3 is also firing on this object. See obj_uiZ_template_scrollbar for an example.
 * **User Defined 8:** Activated whenever the position or settings of the object change. (called during a "fix")
