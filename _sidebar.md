@@ -10,7 +10,7 @@
 [**uiz_init**](init)  
 [**uiz_c**](uiz_c)  
 [**uiz_update_set**](uiz_update_set)
-[**Game Maker Studio 2.x Importing**](import)  
+[**Alpha**](alpha)
 [**Containment in general**](containment)  
 [**Tips for color palettes**](colortips)  
 [**Texture modes**](texturemodes)  
