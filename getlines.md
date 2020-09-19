@@ -1,8 +1,6 @@
+# uiz_getLines(string)
 
-<p>
-<b>uiz_getlines(string)</b><br>
-returns the amount of lines in a string.<br>
-(Amount of newlines+1)<br>
-</p>
-
-
+* **lines = uiz_getLines(string):** Returns the amount of lines in a string.
+  * **lines:** The amount of lines in the given string. This is equal to (the amount of newline characters + 1).
+  * **string:** The string in which to count lines
+  

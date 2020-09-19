@@ -1,8 +1,7 @@
+# uiz_charIsNumberOrText(char)
 
-<p>
-<b>uiz_charisnumberortext(char)</b><br>
-Requires a string with only one char, and check whether that char is a number or text.<br>
-Will return 1 if a number or text and 0 if not a number.<br>
-Will return 1 in ord ranges $30&lt;=c&lt;=$39 and  $41&lt;=c&lt;=$7a.
-</p>
+## Function
 
+* **return = uiz_charIsNumberOrText(char):** Check whether a certain character is a number(0-9) or letter(A-Z and a-z).
+  * **return:** Returns true if the given char is a number or letter. Returns false when the char is neither a number nor a letter.
+  * **char:** The char to check.
