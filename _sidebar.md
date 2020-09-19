@@ -395,21 +395,6 @@
 </details>
 
 <details><summary>
-<a href="/Tthecreator/uiZ/wiki/Windows_os"><b>💻 Windows (os)</b></a>
-</summary><div class="sum">
-
-***
-
-[**uiz_window_center**](window_center)  
-[**uiz_resetwindowsize**](resetwindowsize)  
-[**uiz_setwindowsize**](setwindowsize)
-
-***
-
-</div>
-</details>
-
-<details><summary>
 <a href="/Tthecreator/uiZ/wiki/Draw"><b>✏️ Draw</b></a>
 </summary><div class="sum">
 
@@ -458,6 +443,20 @@
 [**uiz_fixFileName**](fixfilename)  
 [**uiz_checkPath**](checkpath)  
 [**uiz_fixPath**](fixpath)  
+
+***
+
+</div>
+</details>
+
+<details><summary>
+<a href="/Tthecreator/uiZ/wiki/Windows_os"><b>💻 Windows (os)</b></a>
+</summary><div class="sum">
+
+***
+
+[**uiz_window_center**](window_center)  
+[**uiz_setWindowSize**](setwindowsize)
 
 ***
 
