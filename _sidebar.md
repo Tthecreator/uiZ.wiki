@@ -25,7 +25,7 @@
 
 </details>
 
-<details><summary><a href="/Tthecreator/uiZ/Tutorials"><b>📃Tutorials</b></summary><div style="margin-left: 40px;">
+<details><summary><a href="/Tthecreator/uiZ/wiki/Tutorials"><b>📃Tutorials</b></summary><div style="margin-left: 40px;">
 
 ***
 
