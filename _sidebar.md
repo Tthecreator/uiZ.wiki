@@ -211,7 +211,7 @@
 [**obj_uiZ_stringbox**](stringbox)  
 [**obj_uiZ_sliderstruct**](sliderstruct)  
 [**obj_uiZ_surfacecanvas**](surfacecanvas)  
-[**obj_uiZ_sprite**](sprite)
+[**obj_uiZ_sprite**](sprite)  
 [**obj_uiZ_square**](square)  
 [**obj_uiZ_squarebutton**](squarebutton)  
 [**obj_uiZ_swipicon**](swipicon)  
@@ -306,9 +306,10 @@
 
 ***
 
+[**Animations in general**](animation)  
+[**Animation constants**](animation_constants)  
 [**uiz_animation_setOpeningAnimation**](setopeninganimation)  
 [**uiz_animation_objectresize**](animation_objectresize)
-[**Animations in general**](animation)  
 
 ***
 
