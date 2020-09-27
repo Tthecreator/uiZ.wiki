@@ -232,15 +232,15 @@ The following drag scripts have been implemented:
 ``` javascript
 uiz_xml_init()
 //create xml
-folders=uiz_xml_loadstring('
-<C name="C:\">
+folders=uiz_xml_loadstring(@"
+<C name=\42C:\42>
 <some_folder>
  <workfolder/>
 </some_folder>
-<video'+"'"+'s>
+<video's>
  <fun/>
  <random/>
-</video'+"'"+'s>
+</video's>
 <system_files>
  <important/>
  <viruses/>
@@ -253,7 +253,7 @@ folders=uiz_xml_loadstring('
  <tentacle/>
 </homework>
 </C>
-')
+")
 folderview=uiz_c(obj_uiZ_treelist);
 uiz_setParent(folderview,win);
 folderview.posinframey=uiz_fill;
