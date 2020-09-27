@@ -14,7 +14,7 @@ Looks a little bit different from the obj_uiZ_slider, as it doesn't use a square
 * **sliderthicknesstype[dp]:**  The type of thickness of sliderthickness.
 * **slidermargin[4]:** the distance between the top of the object, and the top of the slider knob. Also the distance between the bottom of the object, and the bottom of the slider knob.
 * **slidermargintype[px]:**  The type of distance of slidermargin.
-* **linecolor[c_blue]:** The color of the horizontal line.
+* **linecolor[$d1bc71]:** The color of the horizontal line.
 * **linemargin[3]:** A pixel value which defines the distance between the left and right edges of the object and the line.
 * **animation[uiz_acceldecel]:** The animation which plays when you click somewhere on the line.
 * **animationtime[0.5]:** The time in seconds the animation takes.
@@ -45,7 +45,7 @@ Looks a little bit different from the obj_uiZ_slider, as it doesn't use a square
   * **margin:** the distance between the top of the object, and the top of the slider knob. Also the distance between the bottom of the object, and the bottom of the slider knob.
   * **type:**  The type of distance of slidermargin.
   * **linemargin:** A pixel value which defines the distance between the left and right edges of the object and the line.
-* **uiz_slickslider_setcolor(instanceid,linecolor[c_blue]):**
+* **uiz_slickslider_setcolor(instanceid,linecolor[$d1bc71]):**
   * **instanceid:** the instance id of the instance you want to modify
   * **linecolor:** The color of the horizontal line.
 * **uiz_slickslider_setanimation(instanceid,animation[uiz_acceldecel],time[0.5]):**
