@@ -10,14 +10,14 @@ Doesn't support decimals.
 
 * **digits[3]:** Amount of digits.
 * **base[10]:** The base in which this object should count. Set this to 16 to support hexadecimal numbers to be shown.
-* **sprite[spr_uiZ_win31_counter]:** What sprite to use.
+* **sprite[spr_uiZ_counter]:** What sprite to use.
 * **value[0]:** The value on the display.
 * **color[c_white]:** The color blend of the sprite(s).
 <i>This object has a background, and all its associated variables about which you can learn more <a href="backgrounds.md">here</a></i>
 
 ## Functions
 
-* **uiz_spritecounter_settings(instanceid,sprite[spr_uiZ_win31_counter],color[c_white],digits[3],base[10]):**
+* **uiz_spritecounter_settings(instanceid,sprite[spr_uiZ_counter],color[c_white],digits[3],base[10]):**
   * **instanceid:** the instance id of the instance you want to modify
   * **sprite:** What sprite to use.
   * **color:** The color blend of the sprite(s).
