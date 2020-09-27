@@ -7,10 +7,10 @@ It is made to give structure to your ui objects, by giving the ability to "slide
 This object has some strict requirements of how it should be set up. It should follow these rules:
 
 * This menu can be either on the left, right, top or bottom side of another frame,object or screen and nowhere else. To do this you either need to:
-    1. Make posinframex=uiz_snapleft; and posinframey=uiz_fill; or,
-    1. Make posinframex=uiz_snapright; and posinframey=uiz_fill; or,
-    1. Make posinframey=uiz_snaptop; and posinframex=uiz_fill; or,
-    1. Make posinframey=uiz_snapbottom; and posinframex=uiz_fill;
+    1. uiz_position_t(sf, uiz_snapleft, uiz_fill); or,
+    1. uiz_position_t(sf, uiz_snapright, uiz_fill); or,
+    1. uiz_position_t(sf, uiz_fill, uiz_snaptop); or,
+    1. uiz_position_t(sf, uiz_fill, uiz_snapbottom);
 * The setpointx and setpointy variables **must** remain **untouched**.
 * The frame,object or window this object is in must be bigger than the size of the menu.
 * The frame,object or window this object is in must be bigger than the size of the mouse grabbing point.
@@ -67,3 +67,24 @@ This object has some strict requirements of how it should be set up. It should f
 * **value=uiz_sliderframe_getextended(instanceid):**
   * **value:** Boolean value of whether the slider has been extended.
   * **instanceid:** the instance id of the instance you want to modify
+
+## Example
+
+The following code will put a slideframe in a window. The slideframe is filled with a gradient square. To test the example, drag the mouse from the left side of the window to the right. Don't drag the window border (and resize the window), but go a few pixels to the right.
+
+```javascript
+uiz_init();
+var w = uiz_window_create(0.5, fc, 0.5, fc);
+uiz_fix(w);
+
+var sf = uiz_c(obj_uiZ_slideframe);
+uiz_setParent(sf, w);
+uiz_position_t(sf, uiz_snapleft, uiz_fill);
+uiz_size_w(sf, 0.5, fc);
+uiz_fix(sf);
+
+var o = uiz_c(obj_uiZ_gradientsquare);
+uiz_setParent(o, sf);
+uiz_position_t(o, uiz_fill, uiz_fill);
+uiz_fix(o);
+```
