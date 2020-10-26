@@ -57,8 +57,8 @@ square=uiz_c(obj_uiZ_square)
 //set the parent
 uiz_setParent(square,gradient)
 //setup some variables
-uiz_position(gradient, 25,px, 25,px);
-uiz_size(gradient, 40,px, 50,px);
+uiz_position(square, 25,px, 25,px);
+uiz_size(square, 40,px, 50,px);
 //fix our square object.
 uiz_fix(square)
 ```
