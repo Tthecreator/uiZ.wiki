@@ -54,8 +54,37 @@ Has some variants that also check if a certain button has been pressed.
   * **return:** Returns if the mouse is over a [**obj_uiZ_frame**](frame) or [**obj_uiZ_slideframe**](sliderframe) object and has just released the right mouse button.
   * **instanceid:** What instance to check the mouse for.
 
-* **isOver = uiz_mouse_isOver_object(instanceid):** Checks if the mouse is over a non frame or window like object.
+* **isOver = uiz_mouse_isOver_canvas(instanceid):** Checks if the mouse is over a [**obj_uiZ_canvas**](canvas) object.
   * **isOver:** A boolean value for if the mouse is hovering over the frame or not. This returns true even when there is another non-frame object in front of the frame.
+  * **instanceid:** What instance to check the mouse for.
+
+* **return = uiz_mouse_isOver_canvas_leftCheck(instanceid):**
+  * **return:** Returns the state of the mouse of a [**obj_uiZ_canvas**](canvas) object. These states are available:
+    * **uiz_nomouse:** The mouse is not clicking the canvas nor hovering over it.
+    * **uiz_mouseover:** The mouse is hovering over the canvas but not clicking it.
+    * **uiz_mousepressed:** The mouse is hovering over the canvas and has just been clicked. (only counts for one single step)
+    * **uiz_mouseclick:** The mouse is hovering over the canvas and holding the mouse button.
+    * **uiz_mousereleased:** The mouse is hovering over the canvas and has just been released. (only counts for one single step)
+  * **instanceid:** What instance to check the mouse for.
+
+* **return = uiz_mouse_isOver_canvas_pressingLeft(instanceid):**
+  * **return:** Returns if the mouse is over a [**obj_uiZ_canvas**](canvas) object and is pressing the left mouse button.
+  * **instanceid:** What instance to check the mouse for.
+
+* **return = uiz_mouse_isOver_canvas_pressingRight(instanceid):**
+  * **return:** Returns if the mouse is over a [**obj_uiZ_canvas**](canvas) object and is pressing the right mouse button.
+  * **instanceid:** What instance to check the mouse for.
+
+* **return = uiz_mouse_isOver_canvas_releasedLeft(instanceid):**
+  * **return:** Returns if the mouse is over a [**obj_uiZ_canvas**](canvas) object and has just released the left mouse button.
+  * **instanceid:** What instance to check the mouse for.
+
+* **return = uiz_mouse_isOver_canvas_releasedRight(instanceid):**
+  * **return:** Returns if the mouse is over a [**obj_uiZ_canvas**](canvas) object and has just released the right mouse button.
+  * **instanceid:** What instance to check the mouse for.
+
+* **isOver = uiz_mouse_isOver_object(instanceid):** Checks if the mouse is over a non frame, canvas or window like object.
+  * **isOver:** A boolean value for if the mouse is hovering over the object or not. This returns true even when there is another non-frame object in front of the frame.
   * **instanceid:** What instance to check the mouse for.
 
 * **return = uiz_mouse_isOver_object_leftCheck(instanceid):**
