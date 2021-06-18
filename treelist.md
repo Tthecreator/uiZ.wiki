@@ -70,6 +70,8 @@ The following attributes can be added to tags:
 * **uiz_treelist_setxml(instanceid,xml handle[0]):**
   * **instanceid:** the instance id of the instance you want to modify
   * **usexml[0]:** The reference to the xml file used by this treelist. Use a function like uiz_xml_loadstring or uiz_xml_loadfile to get a reference. See the example below to understand how to do this.
+* **uiz_treelist_emptyXml(instanceid):** Create a new empty xml document and use that for this object. Warning: This does not destroy earlier set xml files. Use this together with *uiz_treelist_setXMLSettings* if you don't want to use any xml function.
+  * **instanceid:** the instance id of the instance you want to modify
 * **uiz_treelist_setmargin(instanceid, margin):**
   * **instanceid:** the instance id of the instance you want to modify
   * **margin[1]:** The margins used in multiple places.
