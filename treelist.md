@@ -67,9 +67,12 @@ The following attributes can be added to tags:
 
 ## Functions
 
-* **uiz_treelist_setxml(instanceid,xml handle[0]):**
+* **uiz_treelist_setxml(instanceid,xml handle[-1]):**
   * **instanceid:** the instance id of the instance you want to modify
-  * **usexml[0]:** The reference to the xml file used by this treelist. Use a function like uiz_xml_loadstring or uiz_xml_loadfile to get a reference. See the example below to understand how to do this.
+  * **usexml[-1]:** The reference to the xml file used by this treelist. Use a function like uiz_xml_loadstring or uiz_xml_loadfile to get a reference. See the example below to understand how to do this.
+* **xmlReference = uiz_treelist_getxml(instanceid):**
+  * **xmlReference:** A reference to an xml file usable by xml functions.
+  * **instanceid:** the instance id of the instance you want to get the xml file of.
 * **uiz_treelist_emptyXml(instanceid):** Create a new empty xml document and use that for this object. Warning: This does not destroy earlier set xml files. Use this together with *uiz_treelist_setXMLSettings* if you don't want to use any xml function.
   * **instanceid:** the instance id of the instance you want to modify
 * **uiz_treelist_setmargin(instanceid, margin):**
@@ -167,6 +170,11 @@ If recursive mode is enabled however, all children are deleted.
   * **indentLevel:** Optional parameter. How far the item should be indented. This is basically how deep should it be in the structure. 0 means that your item is placed at the root. Be careful with this argument. If unsure, use *"uiz_treelist_item_get_indentLevel(handle)"*. If this argument is omitted the indent of the item already at the destinationHandle is used. If isOffset is set to true, this argument will act as offset to the default indentLevel, instead of an overriding absolute value.
   * **isOffset:** If this argument is true the default indentLevel is used, but indentLevel given by argument is added (or subtracted) from the default indentLevel.
 * **uiz_treelist_moveEntry(instanceid, itemHandle, destinationHandle, [indentLevel], [isOffset]):** Moves an entry and all its children from item to destination. For a list of arguments, see *"uiz_treelist_moveEntry"*.
+* **handle = uiz_treelist_handle_getRoot():** Returns a handle to the first node in the treelist. No arguments needed.
+  * **handle:** The return value. This handle refers to the first found tree list entry. Always returns 0.
+* **handle = uiz_treelist_handle_getRootEnd(instanceid):** Returns a handle beyond the last node in the treelist.
+  * **handle:** The return value. This handle refers to the very end of the treelist. It doesn't actually point to a valid position in the treelist, but rather 1 entry beyond the last item in the treelist.
+  * **instanceid:** the instance id of the instance you want to modify
 * **handle = uiz_treelist_handle_getByName(instanceid, itemName):** Returns a handle to the first occurring tree list entry with the given name.
   * **handle:** The return value. This handle refers to the found tree list entry with the given name. Returns -1 if no item was found.
   * **instanceid:** the instance id of the instance you want to modify
