@@ -214,6 +214,33 @@ If recursive mode is enabled however, all children are deleted.
     * **uiz_treelist_boxState_extended:** A - box is drawn, the children are visible.
   * **instanceid:** the instance id of the instance you want to modify
   * **itemHandle:** The handle to a node from which you want to read data.
+* **uiz_treelist_item_set_name(treelist, itemHandle, name):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **itemHandle:** The handle to a node to which you want to write data.
+  * **name:** A string containing the name of the item (what text is displayed to the user in the tree).
+* **uiz_treelist_item_set_sprite(treelist, itemHandle, sprite):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **itemHandle:** The handle to a node from which you want to read data.
+  * **sprite:** What sprite should be used for the given item. -1 means there is no sprite used.
+* **uiz_treelist_item_set_sprite(treelist, itemHandle, spriteImg):**
+  * **instanceid:** the instance id of the instance you want to modify
+  * **itemHandle:** The handle to a node from which you want to read data.
+  * **spriteImg:** What sprite image should be used for the given item.
+* **uiz_treelist_item_set_indentLevel(treelist, itemHandle, indentLevel):** Sets how many levels this treelist is indented. This is equal to the amount of parents this item has. An item at the root of the tree has an indentLevel of 0. Be careful when using this function, as improper use may result to unexpected behavior.
+  * **instanceid:** the instance id of the instance you want to modify
+  * **itemHandle:** The handle to a node from which you want to read data.
+  * **indentLevel:** What the indent level of the given item should be.
+* **uiz_treelist_item_set_enabled(treelist, itemHandle, enabled):**  
+  * **instanceid:** the instance id of the instance you want to modify
+  * **itemHandle:** The handle to a node from which you want to read data.
+  * **enabled:** A boolean on whether the given item should be enabled or disabled.
+* **boxState = uiz_treelist_item_set_boxState(treelist, itemHandle):** Returns the state of the little +/- box used to expand/collapse items.
+  * **boxState:** This function can return the following states:
+    * **uiz_treelist_boxState_noBox:** no box is drawn
+    * **uiz_treelist_boxState_collapsed:** a + box is drawn, the children are not visible
+    * **uiz_treelist_boxState_extended:** A - box is drawn, the children are visible.
+  * **instanceid:** the instance id of the instance you want to modify
+  * **itemHandle:** The handle to a node from which you want to read data.
 
 ## click/dragScripts
 
