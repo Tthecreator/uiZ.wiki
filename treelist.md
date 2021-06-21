@@ -32,9 +32,9 @@ You may see multiple references to "tree list item handle". Every entry in your 
 * **hierarchyLineMinWidth[1]:** The minimum thickness of the hierarchy lines, used for items far away from the root of the tree structure.
 * **hierarchyLineDecreaseWidth[1]:** By how much the width of the hierarchy lines should decrease for each level of depth in the tree structure.
 * **hierarchyLineColor[c_black]:** What color the hierarchy lines should have.
-* **scrollbarwidth[16]:** The width of the scrollbar. (Only appears when items don't fit on screen)
-* **scrollbarwidthtype[px]:** The type of width of the scrollbar. (Only appears when items don't fit on screen)
-* **scrollbarsprite[spr_uiZ_scrollbar]:** The sprite to use for the scroll bar, see uiz_drawscrollbar_ for more information.
+* **scrollbarwidth[.16]:** The width of the scrollbar. (Only appears when items don't fit on screen)
+* **scrollbarwidthtype[dp]:** The type of width of the scrollbar. (Only appears when items don't fit on screen)
+* **scrollbarsprite[spr_uiZ_scrollbar_16]:** The sprite to use for the scroll bar, see uiz_drawscrollbar_ for more information.
 * **scrollbarbacktextmode[uiz_texturemode_fill]:** How to draw the background. You can choose from uiz_texturemode_fill, texturemode_tile and texturemode_tilefit. See uiz_drawscrollbar_ for more information.
 * **scrollbarcolor[c_white]:** The color blend of the scrollbar.
 * **onDragScript[uiz_treelist_clickScript_switch_node]:** What script to call when the user drags a tree item over an other tree item. The arguments given to this script are:
@@ -112,9 +112,9 @@ The following attributes can be added to tags:
   * **hierarchyLineColor[c_black]:** What color the hierarchy lines should have.
 * **uiz_treelist_setscrollbarsettings(instanceid, width, widthtype, sprite,texturemode, color):**
   * **instanceid:** the instance id of the instance you want to modify
-  * **width[16]:** The width of the scrollbar. (Only appears when items don't fit on screen)
-  * **widthtype[px]:** The type of width of the scrollbar. (Only appears when items don't fit on screen)
-  * **sprite[spr_uiZ_scrollbar]:** The sprite to use for the scroll bar, see uiz_drawscrollbar_ for more information.
+  * **width[.16]:** The width of the scrollbar. (Only appears when items don't fit on screen)
+  * **widthtype[dp]:** The type of width of the scrollbar. (Only appears when items don't fit on screen)
+  * **sprite[spr_uiZ_scrollbar_16]:** The sprite to use for the scroll bar, see uiz_drawscrollbar_ for more information.
   * **texturemode[uiz_texturemode_fill]:** How to draw the background. You can choose from uiz_texturemode_fill, texturemode_tile and texturemode_tilefit. See uiz_drawscrollbar_ for more information.
   * **color[c_white]:** The color blend of the scrollbar.
 * **uiz_treelist_onDrag(instanceid, dragScript):** Set what has to happen when the user drags a tree item over another tree item.
